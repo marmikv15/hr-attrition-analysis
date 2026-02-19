@@ -1,0 +1,488 @@
+EmployeeID,Department,JobRole,MonthlyIncome,YearsAtCompany,OverTime,JobSatisfaction,Attrition_Risk_Score
+EMP-00279,Sales,Sales Executive,13006,1,No,2,0.89
+EMP-00898,Sales,Manager,14055,7,Yes,2,0.88
+EMP-00471,Sales,Human Resources,2832,39,Yes,3,0.88
+EMP-00769,Research & Development,Sales Representative,16150,14,Yes,1,0.88
+EMP-00365,Sales,Manager,13544,12,Yes,1,0.88
+EMP-00577,Research & Development,Laboratory Technician,5102,27,No,1,0.88
+EMP-00728,Sales,Laboratory Technician,19015,35,Yes,3,0.87
+EMP-00530,Research & Development,Healthcare Representative,16700,24,No,2,0.87
+EMP-00409,Sales,Sales Executive,13411,7,No,1,0.87
+EMP-00153,Research & Development,Sales Representative,13363,15,Yes,1,0.87
+EMP-01160,Sales,Sales Representative,8624,20,No,2,0.87
+EMP-01265,Research & Development,Sales Representative,3886,29,No,2,0.87
+EMP-00116,Sales,Human Resources,13213,37,No,1,0.86
+EMP-01020,Research & Development,Research Director,5979,23,Yes,2,0.86
+EMP-01023,Research & Development,Research Director,14248,23,No,2,0.86
+EMP-00975,Research & Development,Research Director,18885,16,Yes,1,0.86
+EMP-00958,Sales,Research Scientist,6266,13,Yes,2,0.86
+EMP-01130,Research & Development,Sales Executive,5023,28,No,1,0.86
+EMP-00170,Research & Development,Sales Executive,12665,3,Yes,2,0.86
+EMP-01274,Sales,Healthcare Representative,6724,29,Yes,4,0.86
+EMP-00899,Research & Development,Manager,17080,37,Yes,2,0.86
+EMP-00890,Sales,Sales Executive,4094,32,No,1,0.86
+EMP-01305,Research & Development,Sales Executive,8637,29,No,1,0.86
+EMP-00019,Sales,Sales Executive,13473,1,Yes,3,0.86
+EMP-00325,Research & Development,Healthcare Representative,17627,21,Yes,4,0.86
+EMP-00455,Research & Development,Laboratory Technician,14091,25,No,1,0.86
+EMP-00536,Sales,Sales Executive,2845,36,No,1,0.86
+EMP-00699,Research & Development,Sales Representative,12036,1,No,2,0.85
+EMP-00474,Sales,Research Director,1432,0,Yes,2,0.85
+EMP-00805,Research & Development,Research Scientist,14579,37,Yes,1,0.85
+EMP-00809,Research & Development,Research Director,10784,1,No,1,0.85
+EMP-00276,Sales,Human Resources,7475,26,Yes,3,0.85
+EMP-00467,Research & Development,Sales Executive,11264,13,No,3,0.85
+EMP-00402,Human Resources,Manager,14936,34,No,2,0.85
+EMP-00046,Human Resources,Human Resources,1093,20,Yes,1,0.85
+EMP-00496,Sales,Human Resources,3963,35,Yes,2,0.85
+EMP-00538,Sales,Human Resources,17766,1,Yes,1,0.85
+EMP-00901,Human Resources,Research Scientist,8368,0,No,1,0.85
+EMP-01015,Human Resources,Healthcare Representative,2079,17,No,2,0.85
+EMP-00252,Research & Development,Sales Representative,16588,10,No,2,0.84
+EMP-00247,Sales,Sales Representative,15746,36,Yes,1,0.84
+EMP-00248,Sales,Research Scientist,4003,33,No,2,0.84
+EMP-01278,Research & Development,Manufacturing Director,7553,29,No,1,0.84
+EMP-00764,Research & Development,Human Resources,1897,32,No,3,0.84
+EMP-00832,Human Resources,Human Resources,12179,16,No,1,0.84
+EMP-01341,Human Resources,Sales Executive,7026,34,No,1,0.84
+EMP-01442,Research & Development,Healthcare Representative,14145,8,No,1,0.84
+EMP-00635,Research & Development,Manufacturing Director,15260,28,No,1,0.84
+EMP-01079,Sales,Sales Representative,17864,9,Yes,1,0.84
+EMP-00274,Sales,Sales Representative,13388,0,No,1,0.84
+EMP-01016,Research & Development,Manufacturing Director,13510,35,Yes,1,0.84
+EMP-00174,Sales,Manufacturing Director,9812,4,Yes,4,0.84
+EMP-01037,Research & Development,Research Director,1526,20,No,4,0.83
+EMP-01446,Research & Development,Laboratory Technician,7185,2,Yes,4,0.83
+EMP-00869,Sales,Laboratory Technician,9186,10,No,2,0.83
+EMP-01147,Research & Development,Sales Representative,15184,30,Yes,2,0.83
+EMP-00224,Research & Development,Manufacturing Director,1909,37,No,2,0.83
+EMP-01144,Research & Development,Manager,2391,26,No,1,0.83
+EMP-01217,Human Resources,Manufacturing Director,15150,1,Yes,1,0.83
+EMP-01222,Sales,Manufacturing Director,3083,27,Yes,3,0.83
+EMP-01254,Human Resources,Research Director,19177,38,Yes,2,0.83
+EMP-00243,Sales,Manufacturing Director,7330,12,Yes,1,0.83
+EMP-00767,Research & Development,Manager,3686,22,No,2,0.83
+EMP-00435,Sales,Sales Executive,15641,12,Yes,2,0.83
+EMP-00301,Sales,Research Scientist,2800,0,Yes,4,0.83
+EMP-00705,Research & Development,Healthcare Representative,16471,21,No,2,0.83
+EMP-00493,Research & Development,Manufacturing Director,5515,36,No,2,0.83
+EMP-00642,Research & Development,Sales Representative,11825,27,No,2,0.83
+EMP-00763,Sales,Manager,14964,32,Yes,1,0.82
+EMP-01332,Research & Development,Sales Representative,14301,25,No,1,0.82
+EMP-01467,Research & Development,Research Director,5541,11,No,2,0.82
+EMP-00361,Research & Development,Sales Representative,3586,23,Yes,3,0.82
+EMP-00415,Sales,Manufacturing Director,14528,38,No,4,0.82
+EMP-00021,Sales,Research Director,13222,3,No,1,0.82
+EMP-01418,Research & Development,Healthcare Representative,17243,26,No,1,0.82
+EMP-01398,Research & Development,Manufacturing Director,18494,15,Yes,3,0.82
+EMP-00631,Sales,Research Scientist,1777,9,Yes,3,0.82
+EMP-00346,Research & Development,Manager,1148,38,Yes,2,0.82
+EMP-00297,Research & Development,Healthcare Representative,7038,25,No,1,0.82
+EMP-00760,Research & Development,Research Director,6873,0,Yes,3,0.82
+EMP-00209,Research & Development,Manager,16704,37,Yes,1,0.82
+EMP-01011,Sales,Research Scientist,6901,13,Yes,1,0.82
+EMP-00979,Research & Development,Research Director,1502,7,Yes,4,0.82
+EMP-00914,Sales,Human Resources,19526,4,No,1,0.82
+EMP-00278,Sales,Sales Executive,15728,29,Yes,1,0.82
+EMP-00674,Research & Development,Manufacturing Director,13500,5,Yes,2,0.82
+EMP-00695,Sales,Human Resources,5150,27,No,4,0.82
+EMP-00818,Sales,Sales Representative,3627,19,No,3,0.82
+EMP-01105,Sales,Research Director,1565,15,Yes,4,0.81
+EMP-00909,Research & Development,Laboratory Technician,2728,27,No,2,0.81
+EMP-00895,Sales,Manager,13047,32,Yes,3,0.81
+EMP-00135,Sales,Manufacturing Director,14603,16,No,1,0.81
+EMP-01216,Research & Development,Laboratory Technician,10696,11,Yes,1,0.81
+EMP-01291,Sales,Sales Executive,19248,19,Yes,2,0.81
+EMP-01299,Research & Development,Sales Representative,19899,25,No,1,0.81
+EMP-01319,Research & Development,Laboratory Technician,8607,37,No,2,0.81
+EMP-00945,Research & Development,Manager,1358,33,Yes,2,0.81
+EMP-01138,Research & Development,Sales Representative,1390,34,Yes,2,0.81
+EMP-00111,Research & Development,Research Scientist,18325,12,Yes,2,0.81
+EMP-00870,Research & Development,Healthcare Representative,4983,37,No,1,0.81
+EMP-00741,Research & Development,Sales Executive,1916,37,No,2,0.81
+EMP-00639,Sales,Research Director,13878,1,Yes,2,0.81
+EMP-00671,Research & Development,Sales Representative,8396,36,Yes,2,0.81
+EMP-00724,Research & Development,Human Resources,10916,8,Yes,2,0.81
+EMP-00729,Human Resources,Research Director,7452,8,Yes,1,0.81
+EMP-00323,Research & Development,Sales Executive,5477,26,Yes,1,0.81
+EMP-00715,Sales,Research Scientist,5001,13,Yes,1,0.81
+EMP-00880,Research & Development,Manager,4563,33,Yes,3,0.81
+EMP-00507,Sales,Human Resources,1636,23,No,1,0.81
+EMP-00448,Research & Development,Laboratory Technician,14269,16,No,2,0.81
+EMP-00477,Human Resources,Human Resources,7411,6,No,2,0.81
+EMP-00484,Research & Development,Sales Executive,19480,9,No,1,0.81
+EMP-00425,Research & Development,Manufacturing Director,16524,21,No,2,0.81
+EMP-01440,Research & Development,Human Resources,9419,13,Yes,1,0.81
+EMP-00433,Research & Development,Laboratory Technician,15080,5,Yes,1,0.81
+EMP-01390,Sales,Research Scientist,8507,29,No,1,0.81
+EMP-00053,Research & Development,Human Resources,5947,31,No,2,0.81
+EMP-01219,Research & Development,Manager,2909,35,No,1,0.8
+EMP-00186,Research & Development,Manager,13516,0,No,2,0.8
+EMP-00050,Research & Development,Healthcare Representative,17218,1,No,1,0.8
+EMP-00164,Human Resources,Manager,1012,20,Yes,1,0.8
+EMP-01175,Sales,Research Director,5578,0,Yes,2,0.8
+EMP-00475,Research & Development,Sales Executive,5151,39,Yes,3,0.8
+EMP-00486,Research & Development,Manager,13603,17,Yes,2,0.8
+EMP-01213,Research & Development,Manager,7572,5,Yes,3,0.8
+EMP-01101,Sales,Manager,5833,39,No,4,0.8
+EMP-00546,Sales,Manager,18263,0,No,2,0.8
+EMP-00384,Research & Development,Human Resources,11245,2,Yes,2,0.8
+EMP-00452,Research & Development,Sales Representative,14261,12,No,3,0.8
+EMP-00704,Human Resources,Research Scientist,6080,37,Yes,1,0.8
+EMP-01143,Sales,Research Scientist,1233,24,Yes,1,0.8
+EMP-01091,Research & Development,Manufacturing Director,17538,20,Yes,4,0.8
+EMP-00096,Research & Development,Sales Executive,1957,16,No,2,0.8
+EMP-01375,Research & Development,Human Resources,6957,35,No,1,0.8
+EMP-01374,Research & Development,Sales Executive,10650,35,No,2,0.8
+EMP-01232,Research & Development,Research Scientist,7852,5,No,1,0.8
+EMP-01246,Sales,Laboratory Technician,12696,7,No,2,0.8
+EMP-00097,Sales,Manager,8146,30,Yes,3,0.8
+EMP-00987,Human Resources,Sales Representative,5114,33,No,1,0.8
+EMP-00967,Sales,Research Scientist,9864,38,Yes,1,0.8
+EMP-00939,Research & Development,Healthcare Representative,2284,5,Yes,3,0.8
+EMP-00888,Research & Development,Laboratory Technician,3114,26,No,2,0.8
+EMP-00963,Sales,Manufacturing Director,9911,19,No,1,0.8
+EMP-00718,Research & Development,Sales Representative,7391,27,No,4,0.8
+EMP-00736,Research & Development,Research Scientist,8973,19,Yes,1,0.8
+EMP-00259,Research & Development,Laboratory Technician,18357,2,Yes,2,0.8
+EMP-00261,Research & Development,Sales Representative,6494,18,No,2,0.8
+EMP-01455,Research & Development,Sales Executive,13175,25,Yes,2,0.8
+EMP-01229,Sales,Research Director,12744,23,Yes,4,0.79
+EMP-01087,Sales,Manager,2883,30,Yes,1,0.79
+EMP-00658,Sales,Laboratory Technician,16225,6,Yes,1,0.79
+EMP-01140,Sales,Sales Executive,8634,18,No,1,0.79
+EMP-01121,Sales,Manufacturing Director,13288,32,Yes,1,0.79
+EMP-00592,Research & Development,Healthcare Representative,13671,19,No,1,0.79
+EMP-00187,Sales,Research Scientist,14886,8,No,1,0.79
+EMP-01172,Sales,Human Resources,4088,6,Yes,1,0.79
+EMP-00515,Research & Development,Research Scientist,6323,2,Yes,1,0.79
+EMP-00022,Human Resources,Sales Representative,9444,28,No,1,0.79
+EMP-00430,Sales,Sales Executive,18472,28,No,1,0.79
+EMP-00147,Research & Development,Research Director,15392,13,No,1,0.79
+EMP-00128,Research & Development,Research Director,2543,27,No,1,0.79
+EMP-00645,Sales,Research Scientist,3176,21,Yes,1,0.79
+EMP-00344,Research & Development,Laboratory Technician,6372,23,Yes,3,0.79
+EMP-00298,Sales,Manufacturing Director,16082,25,No,2,0.79
+EMP-00330,Sales,Healthcare Representative,1603,39,No,2,0.79
+EMP-00634,Human Resources,Human Resources,14817,18,Yes,1,0.79
+EMP-01059,Research & Development,Human Resources,9007,0,No,3,0.79
+EMP-00725,Research & Development,Sales Executive,7806,25,No,3,0.79
+EMP-00353,Sales,Sales Representative,6692,27,Yes,1,0.79
+EMP-00596,Research & Development,Laboratory Technician,10341,34,No,2,0.79
+EMP-01322,Research & Development,Manager,13563,27,No,1,0.79
+EMP-01320,Sales,Sales Representative,5019,15,No,1,0.79
+EMP-01000,Sales,Sales Representative,16445,20,No,2,0.79
+EMP-00802,Sales,Research Scientist,17226,9,Yes,1,0.79
+EMP-00878,Research & Development,Sales Representative,10954,7,Yes,1,0.79
+EMP-00953,Research & Development,Manager,10628,14,Yes,3,0.79
+EMP-01034,Sales,Manufacturing Director,6137,26,Yes,3,0.79
+EMP-00424,Research & Development,Sales Representative,19074,23,Yes,2,0.79
+EMP-00288,Research & Development,Healthcare Representative,14839,19,Yes,2,0.79
+EMP-01380,Research & Development,Sales Executive,19214,14,Yes,4,0.79
+EMP-00281,Research & Development,Research Scientist,1446,28,No,1,0.79
+EMP-00253,Research & Development,Sales Executive,2789,32,Yes,2,0.79
+EMP-01271,Sales,Human Resources,10638,11,Yes,4,0.79
+EMP-00892,Human Resources,Manufacturing Director,6052,27,Yes,1,0.79
+EMP-00054,Human Resources,Human Resources,7651,27,Yes,2,0.78
+EMP-01010,Sales,Manufacturing Director,2095,1,No,2,0.78
+EMP-01012,Sales,Manager,9215,37,Yes,2,0.78
+EMP-00921,Research & Development,Healthcare Representative,5637,18,Yes,3,0.78
+EMP-00796,Sales,Laboratory Technician,15746,22,Yes,2,0.78
+EMP-01369,Sales,Manager,2055,19,No,1,0.78
+EMP-00303,Human Resources,Research Director,6958,0,No,1,0.78
+EMP-01008,Research & Development,Sales Representative,14882,21,No,3,0.78
+EMP-01004,Research & Development,Sales Executive,19767,1,No,2,0.78
+EMP-01014,Research & Development,Manufacturing Director,15123,6,No,1,0.78
+EMP-00413,Research & Development,Laboratory Technician,16234,23,No,1,0.78
+EMP-00584,Research & Development,Research Director,5865,16,No,1,0.78
+EMP-00016,Human Resources,Healthcare Representative,12294,28,No,1,0.78
+EMP-00463,Research & Development,Sales Executive,16261,34,No,4,0.78
+EMP-00023,Sales,Sales Representative,9210,24,No,1,0.78
+EMP-01205,Research & Development,Laboratory Technician,19570,4,Yes,2,0.78
+EMP-01459,Research & Development,Human Resources,15986,26,Yes,2,0.78
+EMP-01463,Sales,Manufacturing Director,18821,28,No,2,0.78
+EMP-00460,Research & Development,Research Scientist,1713,0,No,1,0.78
+EMP-01100,Research & Development,Laboratory Technician,3015,34,No,2,0.78
+EMP-00665,Research & Development,Sales Representative,11415,37,Yes,2,0.78
+EMP-01161,Research & Development,Manufacturing Director,15961,32,No,3,0.78
+EMP-00576,Sales,Human Resources,18682,19,Yes,2,0.78
+EMP-00531,Research & Development,Research Scientist,14769,15,Yes,3,0.78
+EMP-00307,Research & Development,Human Resources,1179,30,No,1,0.78
+EMP-00491,Human Resources,Manager,15267,39,Yes,2,0.77
+EMP-00500,Research & Development,Research Scientist,18360,10,Yes,1,0.77
+EMP-00555,Research & Development,Sales Executive,19806,10,No,2,0.77
+EMP-00018,Research & Development,Sales Representative,8849,5,Yes,2,0.77
+EMP-01201,Sales,Healthcare Representative,10624,12,No,1,0.77
+EMP-00450,Sales,Healthcare Representative,8002,13,No,1,0.77
+EMP-00670,Sales,Human Resources,11516,5,No,1,0.77
+EMP-00668,Research & Development,Manufacturing Director,8400,1,No,3,0.77
+EMP-00492,Research & Development,Research Director,10581,12,Yes,1,0.77
+EMP-00489,Sales,Sales Representative,2975,16,No,3,0.77
+EMP-00505,Research & Development,Research Scientist,17630,7,No,1,0.77
+EMP-01137,Research & Development,Research Director,4215,26,Yes,3,0.77
+EMP-00289,Sales,Laboratory Technician,13856,7,Yes,3,0.77
+EMP-00938,Research & Development,Healthcare Representative,12616,36,Yes,2,0.77
+EMP-00860,Sales,Healthcare Representative,8205,3,No,1,0.77
+EMP-00465,Research & Development,Healthcare Representative,15574,2,No,1,0.77
+EMP-00232,Research & Development,Healthcare Representative,2695,10,No,1,0.77
+EMP-01307,Research & Development,Sales Representative,9907,18,Yes,4,0.77
+EMP-00829,Research & Development,Manager,17840,38,No,2,0.77
+EMP-00826,Human Resources,Healthcare Representative,3708,3,Yes,4,0.77
+EMP-01334,Sales,Research Director,12141,1,No,2,0.77
+EMP-00911,Sales,Manufacturing Director,13043,15,No,4,0.77
+EMP-01381,Research & Development,Laboratory Technician,4395,35,No,1,0.77
+EMP-01267,Research & Development,Sales Representative,9953,18,No,2,0.77
+EMP-01361,Research & Development,Healthcare Representative,13894,10,No,1,0.77
+EMP-00194,Sales,Manager,8522,12,Yes,4,0.77
+EMP-00106,Human Resources,Sales Executive,17172,24,No,1,0.77
+EMP-00887,Sales,Manufacturing Director,4629,31,Yes,2,0.77
+EMP-00308,Sales,Manufacturing Director,4873,15,No,3,0.77
+EMP-00732,Sales,Research Scientist,5019,31,No,3,0.77
+EMP-00627,Research & Development,Research Director,10553,35,No,2,0.77
+EMP-01236,Research & Development,Research Director,9630,30,No,3,0.76
+EMP-00316,Research & Development,Research Scientist,6344,15,Yes,1,0.76
+EMP-00354,Research & Development,Research Scientist,5218,26,Yes,2,0.76
+EMP-00799,Research & Development,Sales Representative,16321,17,No,4,0.76
+EMP-00663,Human Resources,Manufacturing Director,19138,6,Yes,1,0.76
+EMP-01364,Sales,Sales Representative,16226,22,No,3,0.76
+EMP-01383,Sales,Manufacturing Director,4044,5,No,4,0.76
+EMP-01313,Research & Development,Manager,10046,13,No,1,0.76
+EMP-00865,Research & Development,Healthcare Representative,2854,7,Yes,3,0.76
+EMP-00989,Sales,Human Resources,4367,16,No,1,0.76
+EMP-00956,Sales,Research Scientist,8032,30,Yes,2,0.76
+EMP-00997,Sales,Research Director,6302,17,No,1,0.76
+EMP-00641,Research & Development,Sales Executive,2986,38,Yes,4,0.76
+EMP-00740,Research & Development,Research Director,17911,15,No,3,0.76
+EMP-00919,Research & Development,Research Scientist,4542,33,No,1,0.76
+EMP-00780,Sales,Research Scientist,19157,23,No,2,0.76
+EMP-00777,Research & Development,Research Director,7616,11,Yes,1,0.76
+EMP-00412,Research & Development,Sales Executive,8928,14,No,4,0.76
+EMP-00485,Sales,Manufacturing Director,19066,23,No,2,0.76
+EMP-00469,Research & Development,Sales Executive,9652,25,No,3,0.76
+EMP-01228,Research & Development,Laboratory Technician,4751,10,Yes,4,0.76
+EMP-00129,Research & Development,Sales Executive,1271,19,Yes,3,0.76
+EMP-00451,Research & Development,Research Director,7131,19,Yes,2,0.76
+EMP-00422,Research & Development,Sales Executive,8523,35,Yes,2,0.76
+EMP-00583,Research & Development,Manufacturing Director,3646,0,No,1,0.76
+EMP-00498,Research & Development,Research Director,14866,35,Yes,4,0.76
+EMP-00558,Research & Development,Sales Executive,19880,31,Yes,3,0.76
+EMP-00594,Research & Development,Research Director,5092,0,Yes,1,0.76
+EMP-00553,Sales,Human Resources,17464,14,No,1,0.76
+EMP-00386,Human Resources,Manufacturing Director,18064,2,No,1,0.76
+EMP-00192,Research & Development,Sales Executive,16870,9,No,1,0.76
+EMP-00028,Sales,Research Director,9190,35,Yes,1,0.76
+EMP-00172,Research & Development,Healthcare Representative,1652,29,No,4,0.76
+EMP-00479,Sales,Manager,1256,26,No,1,0.76
+EMP-01157,Sales,Human Resources,1799,26,No,3,0.76
+EMP-01082,Sales,Human Resources,3793,39,Yes,2,0.76
+EMP-01163,Sales,Human Resources,9232,33,Yes,4,0.76
+EMP-01106,Sales,Sales Representative,8412,38,No,2,0.76
+EMP-01166,Research & Development,Manager,6229,29,No,1,0.76
+EMP-01115,Research & Development,Human Resources,11051,12,Yes,3,0.75
+EMP-01458,Research & Development,Human Resources,8441,18,No,4,0.75
+EMP-01200,Research & Development,Sales Executive,15935,24,No,2,0.75
+EMP-01171,Research & Development,Sales Executive,14785,12,No,1,0.75
+EMP-00682,Sales,Laboratory Technician,19166,12,No,2,0.75
+EMP-00700,Research & Development,Sales Executive,7468,29,Yes,4,0.75
+EMP-01064,Human Resources,Sales Representative,10255,1,No,1,0.75
+EMP-00029,Sales,Sales Executive,16248,31,Yes,3,0.75
+EMP-00013,Research & Development,Manager,3465,28,No,2,0.75
+EMP-00035,Sales,Laboratory Technician,8060,0,No,4,0.75
+EMP-01249,Research & Development,Human Resources,2463,12,No,4,0.75
+EMP-01392,Sales,Laboratory Technician,13118,28,No,1,0.75
+EMP-01377,Sales,Sales Representative,10411,27,No,3,0.75
+EMP-01331,Research & Development,Sales Executive,6355,3,No,1,0.75
+EMP-01389,Human Resources,Sales Representative,17528,9,Yes,2,0.75
+EMP-00226,Research & Development,Research Scientist,1372,36,No,3,0.75
+EMP-00904,Research & Development,Sales Representative,9055,30,Yes,4,0.75
+EMP-01336,Research & Development,Sales Executive,12284,34,No,3,0.75
+EMP-00212,Research & Development,Research Scientist,2195,20,No,2,0.75
+EMP-00738,Sales,Healthcare Representative,12136,22,No,2,0.75
+EMP-00838,Research & Development,Laboratory Technician,5299,29,Yes,2,0.75
+EMP-00774,Research & Development,Laboratory Technician,3515,38,No,4,0.75
+EMP-00857,Sales,Manager,18336,37,Yes,4,0.75
+EMP-00925,Sales,Research Scientist,16247,17,No,3,0.75
+EMP-01165,Sales,Human Resources,14262,1,Yes,2,0.75
+EMP-01169,Research & Development,Research Scientist,5261,16,Yes,4,0.75
+EMP-01061,Sales,Laboratory Technician,3328,7,Yes,4,0.75
+EMP-00392,Human Resources,Sales Representative,12885,23,Yes,4,0.75
+EMP-00026,Sales,Healthcare Representative,1002,25,No,2,0.75
+EMP-00719,Sales,Manager,17450,17,No,1,0.75
+EMP-00621,Sales,Human Resources,9848,6,No,2,0.75
+EMP-00629,Research & Development,Research Scientist,15635,31,Yes,4,0.75
+EMP-00613,Sales,Human Resources,11474,35,No,2,0.75
+EMP-00213,Research & Development,Sales Executive,2244,39,No,2,0.75
+EMP-00739,Sales,Sales Representative,2184,16,No,4,0.75
+EMP-00942,Sales,Human Resources,6607,21,Yes,1,0.75
+EMP-00382,Sales,Sales Executive,12735,22,No,4,0.75
+EMP-00524,Research & Development,Manager,4614,2,No,1,0.74
+EMP-00025,Research & Development,Healthcare Representative,17091,2,No,2,0.74
+EMP-00004,Research & Development,Laboratory Technician,5491,15,Yes,3,0.74
+EMP-00143,Sales,Research Director,18114,19,No,1,0.74
+EMP-00163,Human Resources,Manufacturing Director,7152,25,No,1,0.74
+EMP-00693,Research & Development,Human Resources,16856,22,No,1,0.74
+EMP-00687,Sales,Manager,17312,18,No,1,0.74
+EMP-01072,Research & Development,Human Resources,5355,6,No,2,0.74
+EMP-01096,Research & Development,Manager,2892,20,No,4,0.74
+EMP-01168,Research & Development,Laboratory Technician,14747,10,Yes,4,0.74
+EMP-01167,Research & Development,Sales Executive,19799,21,Yes,3,0.74
+EMP-00548,Research & Development,Healthcare Representative,15106,15,Yes,3,0.74
+EMP-00513,Sales,Human Resources,12351,11,Yes,2,0.74
+EMP-00589,Sales,Manufacturing Director,12343,31,Yes,2,0.74
+EMP-00610,Sales,Research Director,1565,6,Yes,3,0.74
+EMP-00305,Research & Development,Laboratory Technician,8436,1,No,4,0.74
+EMP-01024,Sales,Sales Representative,1419,6,Yes,2,0.74
+EMP-00369,Research & Development,Sales Representative,16012,34,No,2,0.74
+EMP-00293,Sales,Sales Representative,3801,29,No,1,0.74
+EMP-00295,Sales,Research Director,7981,25,Yes,2,0.74
+EMP-00605,Research & Development,Laboratory Technician,4888,24,Yes,4,0.74
+EMP-00929,Research & Development,Manufacturing Director,2004,12,No,2,0.74
+EMP-01022,Research & Development,Research Director,10001,30,No,3,0.74
+EMP-01046,Research & Development,Research Director,12704,15,No,3,0.74
+EMP-00334,Research & Development,Manager,6192,37,No,3,0.74
+EMP-00720,Sales,Laboratory Technician,15908,15,No,2,0.74
+EMP-01293,Sales,Manufacturing Director,3409,39,No,4,0.74
+EMP-00755,Research & Development,Healthcare Representative,1690,26,Yes,4,0.74
+EMP-00216,Research & Development,Research Scientist,12662,11,Yes,4,0.74
+EMP-00204,Research & Development,Sales Representative,2409,4,No,1,0.74
+EMP-00199,Research & Development,Human Resources,11055,15,No,1,0.74
+EMP-00206,Research & Development,Manager,17365,27,No,1,0.74
+EMP-01408,Sales,Sales Representative,12528,25,Yes,2,0.74
+EMP-00099,Sales,Research Director,2312,21,Yes,3,0.74
+EMP-01350,Research & Development,Manager,7999,20,Yes,4,0.74
+EMP-00063,Research & Development,Human Resources,1244,11,No,3,0.74
+EMP-00067,Research & Development,Manufacturing Director,8737,26,Yes,4,0.74
+EMP-00060,Sales,Manufacturing Director,16835,7,No,2,0.73
+EMP-00251,Sales,Human Resources,14739,34,No,4,0.73
+EMP-00210,Research & Development,Manufacturing Director,18807,1,No,2,0.73
+EMP-00200,Sales,Healthcare Representative,13676,39,No,2,0.73
+EMP-01396,Sales,Manufacturing Director,6756,3,No,1,0.73
+EMP-01345,Research & Development,Research Director,16580,31,Yes,2,0.73
+EMP-00590,Research & Development,Sales Executive,18824,8,No,2,0.73
+EMP-01099,Sales,Laboratory Technician,14418,22,No,2,0.73
+EMP-00015,Research & Development,Laboratory Technician,16669,4,No,2,0.73
+EMP-01425,Research & Development,Manufacturing Director,1770,17,No,4,0.73
+EMP-00157,Sales,Healthcare Representative,5136,30,No,2,0.73
+EMP-00910,Research & Development,Human Resources,8632,3,No,2,0.73
+EMP-00779,Sales,Laboratory Technician,5370,31,No,2,0.73
+EMP-00746,Research & Development,Sales Representative,6206,13,Yes,3,0.73
+EMP-00336,Research & Development,Healthcare Representative,10850,29,No,2,0.73
+EMP-00785,Research & Development,Research Director,5184,33,Yes,4,0.73
+EMP-01089,Research & Development,Human Resources,9209,12,No,3,0.73
+EMP-00662,Human Resources,Sales Executive,7129,11,No,1,0.73
+EMP-00646,Research & Development,Human Resources,19722,35,No,1,0.73
+EMP-00607,Research & Development,Sales Executive,14873,24,Yes,1,0.73
+EMP-00603,Sales,Manufacturing Director,19565,3,No,3,0.73
+EMP-00370,Research & Development,Research Scientist,10735,18,No,2,0.73
+EMP-00482,Human Resources,Sales Representative,7889,15,No,1,0.73
+EMP-00171,Research & Development,Research Scientist,12314,8,No,1,0.73
+EMP-00675,Research & Development,Sales Executive,12545,25,No,4,0.72
+EMP-00317,Human Resources,Research Director,5507,5,No,4,0.72
+EMP-00175,Sales,Human Resources,4790,22,No,3,0.72
+EMP-01164,Research & Development,Manufacturing Director,4367,8,Yes,1,0.72
+EMP-00542,Research & Development,Sales Executive,11088,37,Yes,3,0.72
+EMP-00706,Research & Development,Manager,15893,4,No,1,0.72
+EMP-00743,Sales,Healthcare Representative,4319,18,No,2,0.72
+EMP-01041,Research & Development,Research Scientist,19038,37,No,4,0.72
+EMP-01055,Sales,Research Director,1684,11,No,1,0.72
+EMP-01028,Sales,Sales Representative,11715,4,Yes,3,0.72
+EMP-01238,Research & Development,Manufacturing Director,1444,25,No,1,0.72
+EMP-00239,Research & Development,Manager,9855,38,Yes,3,0.72
+EMP-01287,Research & Development,Research Director,8942,30,No,4,0.72
+EMP-01290,Research & Development,Manager,19296,0,No,2,0.72
+EMP-01179,Research & Development,Sales Representative,3978,34,Yes,3,0.72
+EMP-00049,Research & Development,Research Scientist,10967,18,Yes,1,0.72
+EMP-00393,Research & Development,Manager,10228,23,No,2,0.72
+EMP-00154,Sales,Human Resources,12795,26,No,4,0.72
+EMP-00383,Research & Development,Sales Executive,17679,9,No,2,0.72
+EMP-00066,Sales,Sales Representative,10597,35,No,4,0.71
+EMP-00681,Sales,Manager,15318,38,Yes,1,0.71
+EMP-00532,Sales,Manager,7963,13,No,1,0.71
+EMP-00256,Research & Development,Manufacturing Director,6872,13,No,4,0.71
+EMP-00359,Research & Development,Manager,12009,37,No,4,0.71
+EMP-01441,Research & Development,Laboratory Technician,3881,36,No,2,0.71
+EMP-01431,Research & Development,Healthcare Representative,14273,29,No,4,0.71
+EMP-01120,Sales,Manager,18573,19,No,3,0.71
+EMP-00573,Research & Development,Healthcare Representative,3022,16,No,2,0.71
+EMP-01191,Research & Development,Healthcare Representative,8145,25,No,1,0.71
+EMP-00701,Research & Development,Sales Representative,15021,16,No,3,0.71
+EMP-01325,Sales,Healthcare Representative,1922,14,No,2,0.71
+EMP-00249,Research & Development,Laboratory Technician,8195,22,No,4,0.71
+EMP-01310,Research & Development,Sales Representative,19913,39,No,4,0.71
+EMP-01414,Sales,Manager,18743,5,Yes,2,0.71
+EMP-00950,Sales,Sales Executive,13773,1,No,4,0.71
+EMP-00294,Sales,Sales Representative,14895,26,No,1,0.71
+EMP-00913,Sales,Research Scientist,16732,19,No,4,0.71
+EMP-00787,Research & Development,Manufacturing Director,13674,1,No,2,0.71
+EMP-01317,Sales,Sales Executive,14465,13,No,3,0.71
+EMP-01279,Research & Development,Manager,8378,35,Yes,2,0.71
+EMP-01395,Sales,Healthcare Representative,18177,4,No,4,0.71
+EMP-00057,Research & Development,Research Director,9959,39,No,3,0.7
+EMP-00591,Research & Development,Human Resources,1765,29,No,3,0.7
+EMP-01204,Research & Development,Research Director,4109,7,No,4,0.7
+EMP-00080,Sales,Sales Executive,4374,20,No,2,0.7
+EMP-00335,Human Resources,Manager,3015,22,No,2,0.7
+EMP-00737,Sales,Sales Executive,10697,31,No,1,0.7
+EMP-00272,Sales,Manufacturing Director,5394,39,Yes,3,0.7
+EMP-00416,Research & Development,Research Scientist,14313,2,No,3,0.7
+EMP-01453,Human Resources,Human Resources,16355,13,No,2,0.7
+EMP-01074,Research & Development,Laboratory Technician,18715,39,Yes,2,0.7
+EMP-01123,Human Resources,Sales Executive,7884,14,Yes,4,0.7
+EMP-00299,Sales,Sales Representative,15648,35,No,3,0.7
+EMP-01454,Research & Development,Sales Representative,9594,18,No,2,0.7
+EMP-01352,Research & Development,Manager,3970,33,Yes,1,0.7
+EMP-00847,Research & Development,Sales Executive,18845,39,No,4,0.7
+EMP-00771,Sales,Laboratory Technician,10663,29,No,2,0.7
+EMP-00087,Sales,Research Director,11503,26,No,3,0.7
+EMP-01152,Research & Development,Sales Representative,13879,30,No,3,0.7
+EMP-00072,Research & Development,Research Director,8310,25,No,1,0.69
+EMP-00551,Research & Development,Manufacturing Director,2359,8,No,2,0.69
+EMP-00461,Sales,Manufacturing Director,5593,25,Yes,4,0.69
+EMP-00283,Research & Development,Human Resources,4239,19,No,1,0.69
+EMP-00568,Research & Development,Research Scientist,6546,17,Yes,3,0.69
+EMP-00619,Research & Development,Manager,5311,36,No,2,0.69
+EMP-01447,Research & Development,Manager,9656,39,No,1,0.69
+EMP-00917,Research & Development,Sales Representative,1253,23,No,4,0.69
+EMP-00744,Research & Development,Sales Executive,18790,29,No,3,0.69
+EMP-00503,Research & Development,Human Resources,2193,9,No,2,0.68
+EMP-01245,Research & Development,Research Scientist,5008,33,No,2,0.68
+EMP-00582,Sales,Research Scientist,3620,31,No,3,0.68
+EMP-00908,Sales,Healthcare Representative,19055,38,Yes,3,0.68
+EMP-00266,Research & Development,Healthcare Representative,8689,17,No,4,0.68
+EMP-00533,Sales,Laboratory Technician,8838,12,No,4,0.68
+EMP-00136,Research & Development,Research Director,10937,21,No,4,0.67
+EMP-00241,Research & Development,Human Resources,11839,25,No,2,0.67
+EMP-00916,Research & Development,Laboratory Technician,7184,19,No,3,0.67
+EMP-01036,Sales,Manager,1591,3,No,1,0.67
+EMP-01019,Research & Development,Human Resources,5888,29,No,3,0.67
+EMP-00871,Research & Development,Research Director,7684,20,No,4,0.67
+EMP-00442,Sales,Manufacturing Director,14017,26,No,3,0.67
+EMP-01424,Sales,Research Director,12228,21,No,3,0.67
+EMP-00231,Sales,Manufacturing Director,16462,16,No,2,0.66
+EMP-00427,Sales,Laboratory Technician,11973,26,No,4,0.66
+EMP-00151,Sales,Human Resources,19542,21,No,1,0.66
+EMP-01139,Sales,Healthcare Representative,1232,5,No,3,0.66
+EMP-00928,Research & Development,Sales Executive,7476,14,No,4,0.66
+EMP-00271,Human Resources,Sales Executive,12330,11,No,4,0.66
+EMP-00255,Research & Development,Manufacturing Director,5838,8,No,1,0.66
+EMP-00183,Research & Development,Healthcare Representative,11237,4,No,3,0.65
+EMP-00812,Research & Development,Sales Representative,14939,9,Yes,3,0.65
+EMP-00220,Research & Development,Manufacturing Director,3402,14,No,1,0.65
+EMP-00823,Human Resources,Laboratory Technician,4130,30,No,4,0.65
+EMP-00949,Research & Development,Manufacturing Director,19928,32,No,3,0.65
+EMP-00441,Sales,Human Resources,14879,29,No,2,0.65
+EMP-00039,Research & Development,Healthcare Representative,10491,21,No,1,0.65
+EMP-00342,Sales,Healthcare Representative,16545,3,No,3,0.65
+EMP-00341,Research & Development,Manager,14147,8,No,2,0.65
+EMP-00070,Research & Development,Manager,9333,0,No,4,0.64
+EMP-00624,Sales,Healthcare Representative,17940,2,No,4,0.64
+EMP-00677,Human Resources,Sales Executive,5695,36,No,1,0.64
+EMP-00664,Human Resources,Research Director,19848,14,No,4,0.64
+EMP-00132,Research & Development,Research Director,12580,17,No,3,0.63
+EMP-00134,Sales,Manager,13045,10,No,4,0.63
+EMP-00855,Sales,Sales Representative,18073,30,No,1,0.63
+EMP-00563,Sales,Manufacturing Director,14908,7,No,4,0.63
+EMP-00654,Research & Development,Research Scientist,11524,11,No,3,0.62
+EMP-01338,Research & Development,Human Resources,2384,21,No,4,0.62
+EMP-01348,Research & Development,Manager,1493,8,No,4,0.61
+EMP-01142,Human Resources,Sales Representative,11916,0,No,4,0.61

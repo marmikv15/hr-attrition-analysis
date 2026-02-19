@@ -1,0 +1,1471 @@
+EmployeeID,Age,Department,JobRole,Gender,MaritalStatus,MonthlyIncome,JobLevel,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,TotalWorkingYears,TrainingTimesLastYear,WorkLifeBalance,JobSatisfaction,EnvironmentSatisfaction,OverTime,BusinessTravel,DistanceFromHome,NumCompaniesWorked,StockOptionLevel,JobInvolvement,Attrition,Attrition_Binary,Attrition_Risk_Score,Risk_Category
+EMP-00001,56,Research & Development,Human Resources,Female,Divorced,8086,1,2,9,0,35,0,1,3,1,Yes,Travel_Rarely,24,8,0,4,No,0,0.09,Low Risk
+EMP-00002,46,Research & Development,Human Resources,Male,Single,3317,5,26,18,12,14,5,1,3,4,No,Travel_Rarely,24,2,1,4,No,0,0.14,Low Risk
+EMP-00003,32,Research & Development,Sales Executive,Male,Married,4621,3,16,19,8,37,3,1,3,1,Yes,Non-Travel,2,4,0,3,No,0,0.16,Low Risk
+EMP-00004,25,Research & Development,Laboratory Technician,Male,Single,5491,2,15,16,10,21,4,1,3,4,Yes,Travel_Rarely,14,9,2,1,Yes,1,0.74,High Risk
+EMP-00005,38,Research & Development,Human Resources,Male,Divorced,16916,2,5,19,0,31,1,2,4,3,No,Travel_Rarely,13,5,1,3,No,0,0.08,Low Risk
+EMP-00006,56,Sales,Research Scientist,Male,Married,16248,5,6,15,8,19,0,3,3,1,No,Travel_Frequently,24,8,3,2,No,0,0.1,Low Risk
+EMP-00007,36,Sales,Manufacturing Director,Female,Single,3511,2,13,4,0,35,4,2,1,4,Yes,Non-Travel,5,7,0,3,No,0,0.1,Low Risk
+EMP-00008,40,Sales,Manufacturing Director,Female,Married,10546,5,37,2,1,32,0,4,4,2,No,Travel_Rarely,2,1,2,3,No,0,0.06,Low Risk
+EMP-00009,28,Sales,Research Scientist,Male,Married,16612,3,39,14,1,14,3,4,3,3,No,Travel_Rarely,23,1,2,1,No,0,0.09,Low Risk
+EMP-00010,28,Sales,Laboratory Technician,Male,Divorced,8848,2,14,1,13,2,4,4,4,4,No,Travel_Rarely,23,4,1,4,No,0,0.08,Low Risk
+EMP-00011,41,Human Resources,Laboratory Technician,Male,Married,15274,1,32,12,5,28,3,4,4,3,No,Travel_Rarely,19,4,1,2,No,0,0.07,Low Risk
+EMP-00012,53,Sales,Sales Executive,Male,Married,18677,5,26,7,6,26,4,4,4,2,No,Travel_Frequently,17,4,1,2,No,0,0.11,Low Risk
+EMP-00013,57,Research & Development,Manager,Male,Divorced,3465,2,28,16,10,4,1,3,2,2,No,Travel_Rarely,11,3,3,2,Yes,1,0.75,High Risk
+EMP-00014,41,Sales,Research Director,Female,Married,17304,3,36,3,0,30,6,2,3,4,No,Travel_Rarely,16,7,3,3,No,0,0.07,Low Risk
+EMP-00015,20,Research & Development,Laboratory Technician,Male,Single,16669,3,4,18,2,21,2,4,2,4,No,Travel_Rarely,20,4,3,1,Yes,1,0.73,High Risk
+EMP-00016,39,Human Resources,Healthcare Representative,Male,Divorced,12294,1,28,8,1,34,6,1,1,2,No,Travel_Rarely,18,0,0,3,Yes,1,0.78,High Risk
+EMP-00017,19,Research & Development,Sales Executive,Male,Married,4175,3,31,14,7,6,2,3,1,4,No,Travel_Rarely,20,9,3,4,No,0,0.12,Low Risk
+EMP-00018,41,Research & Development,Sales Representative,Female,Married,8849,3,5,8,8,5,6,1,2,2,Yes,Travel_Rarely,8,4,1,1,Yes,1,0.77,High Risk
+EMP-00019,47,Sales,Sales Executive,Female,Single,13473,2,1,8,12,25,0,3,3,1,Yes,Travel_Frequently,2,0,2,2,Yes,1,0.86,High Risk
+EMP-00020,55,Research & Development,Human Resources,Female,Married,10425,5,5,13,1,0,5,3,4,4,Yes,Travel_Rarely,17,3,2,3,No,0,0.2,Low Risk
+EMP-00021,19,Sales,Research Director,Female,Divorced,13222,4,3,15,1,18,4,1,1,3,No,Non-Travel,11,0,1,1,Yes,1,0.82,High Risk
+EMP-00022,38,Human Resources,Sales Representative,Male,Single,9444,3,28,16,9,6,3,1,1,2,No,Travel_Rarely,14,5,3,3,Yes,1,0.79,High Risk
+EMP-00023,50,Sales,Sales Representative,Male,Married,9210,3,24,12,14,35,5,4,1,1,No,Travel_Rarely,16,5,3,1,Yes,1,0.78,High Risk
+EMP-00024,29,Research & Development,Healthcare Representative,Female,Married,3759,4,8,8,8,11,1,1,3,4,No,Travel_Rarely,15,0,1,2,No,0,0.13,Low Risk
+EMP-00025,39,Research & Development,Healthcare Representative,Male,Divorced,17091,3,2,14,13,19,1,2,2,2,No,Travel_Rarely,15,7,2,4,Yes,1,0.74,High Risk
+EMP-00026,42,Sales,Healthcare Representative,Male,Married,1002,2,25,6,3,22,1,3,2,1,No,Travel_Rarely,3,3,0,4,Yes,1,0.75,High Risk
+EMP-00027,44,Sales,Sales Executive,Male,Single,18643,2,26,0,4,24,2,3,3,4,No,Travel_Rarely,26,1,2,3,No,0,0.11,Low Risk
+EMP-00028,59,Sales,Research Director,Male,Divorced,9190,4,35,0,12,29,3,4,1,2,Yes,Travel_Frequently,7,0,3,2,Yes,1,0.76,High Risk
+EMP-00029,45,Sales,Sales Executive,Male,Married,16248,3,31,4,10,28,1,3,3,2,Yes,Travel_Frequently,29,2,2,3,Yes,1,0.75,High Risk
+EMP-00030,33,Research & Development,Manufacturing Director,Male,Single,6773,3,0,8,8,30,1,1,3,2,No,Travel_Rarely,12,6,3,3,No,0,0.11,Low Risk
+EMP-00031,32,Sales,Human Resources,Female,Single,13786,5,15,11,5,17,6,3,2,4,No,Travel_Rarely,22,9,2,1,No,0,0.2,Low Risk
+EMP-00032,20,Research & Development,Human Resources,Male,Married,19952,3,10,5,9,18,0,3,3,1,No,Travel_Frequently,22,9,1,1,No,0,0.13,Low Risk
+EMP-00033,54,Sales,Healthcare Representative,Male,Single,16037,2,25,12,11,3,4,1,3,2,Yes,Travel_Rarely,23,7,3,1,No,0,0.13,Low Risk
+EMP-00034,24,Research & Development,Manufacturing Director,Male,Single,2885,1,39,7,8,0,4,1,1,1,Yes,Non-Travel,24,4,0,2,No,0,0.12,Low Risk
+EMP-00035,38,Sales,Laboratory Technician,Male,Divorced,8060,1,0,14,8,14,4,3,4,1,No,Travel_Frequently,3,6,0,2,Yes,1,0.75,High Risk
+EMP-00036,26,Sales,Laboratory Technician,Male,Single,17331,1,25,5,6,7,5,2,1,3,No,Travel_Rarely,19,1,1,3,No,0,0.08,Low Risk
+EMP-00037,56,Sales,Healthcare Representative,Male,Married,8844,1,27,5,13,14,6,1,2,1,No,Travel_Rarely,10,3,2,1,No,0,0.17,Low Risk
+EMP-00038,35,Research & Development,Sales Executive,Male,Single,14450,3,8,3,11,14,6,2,4,1,No,Travel_Rarely,29,5,1,2,No,0,0.12,Low Risk
+EMP-00039,21,Research & Development,Healthcare Representative,Male,Married,10491,3,21,10,9,38,0,2,1,1,No,Travel_Frequently,8,4,1,3,Yes,1,0.65,High Risk
+EMP-00040,42,Research & Development,Manager,Male,Married,19722,5,7,17,8,21,2,4,3,1,No,Travel_Rarely,16,5,0,2,No,0,0.11,Low Risk
+EMP-00041,31,Sales,Sales Representative,Male,Single,10268,3,26,2,4,17,5,2,3,1,No,Travel_Frequently,16,1,0,3,No,0,0.13,Low Risk
+EMP-00042,26,Research & Development,Human Resources,Male,Married,10139,1,38,2,4,15,0,4,4,4,No,Travel_Rarely,12,6,3,4,No,0,0.11,Low Risk
+EMP-00043,43,Research & Development,Laboratory Technician,Male,Single,7791,4,18,11,11,1,1,2,4,3,No,Travel_Rarely,29,7,3,1,No,0,0.12,Low Risk
+EMP-00044,19,Sales,Research Scientist,Male,Divorced,8171,4,24,5,7,35,3,4,3,2,No,Travel_Rarely,29,8,3,4,No,0,0.12,Low Risk
+EMP-00045,37,Research & Development,Laboratory Technician,Female,Divorced,18253,2,37,5,9,19,5,1,2,3,No,Travel_Rarely,23,5,1,3,No,0,0.09,Low Risk
+EMP-00046,45,Human Resources,Human Resources,Male,Married,1093,2,20,7,3,15,5,3,1,3,Yes,Travel_Rarely,26,6,1,3,Yes,1,0.85,High Risk
+EMP-00047,24,Sales,Sales Representative,Male,Married,3987,3,23,14,8,2,1,3,3,2,No,Travel_Rarely,5,0,3,1,No,0,0.08,Low Risk
+EMP-00048,25,Research & Development,Human Resources,Male,Single,13847,4,23,17,6,29,1,4,1,1,No,Travel_Rarely,20,8,0,1,No,0,0.13,Low Risk
+EMP-00049,52,Research & Development,Research Scientist,Female,Married,10967,1,18,19,6,1,3,1,1,2,Yes,Travel_Rarely,6,5,0,3,Yes,1,0.72,High Risk
+EMP-00050,31,Research & Development,Healthcare Representative,Female,Married,17218,1,1,15,12,34,4,4,1,1,No,Travel_Rarely,25,3,2,2,Yes,1,0.8,High Risk
+EMP-00051,34,Sales,Manufacturing Director,Female,Single,11452,1,13,5,14,25,5,4,1,2,Yes,Travel_Rarely,6,9,3,1,No,0,0.14,Low Risk
+EMP-00052,53,Sales,Research Scientist,Female,Married,9627,3,31,16,2,4,0,1,2,4,No,Travel_Rarely,8,8,1,3,No,0,0.16,Low Risk
+EMP-00053,57,Research & Development,Human Resources,Male,Single,5947,3,31,8,3,1,2,2,2,3,No,Travel_Rarely,17,0,2,1,Yes,1,0.81,High Risk
+EMP-00054,21,Human Resources,Human Resources,Female,Married,7651,5,27,18,6,19,1,2,2,1,Yes,Travel_Frequently,12,1,2,1,Yes,1,0.78,High Risk
+EMP-00055,19,Research & Development,Manager,Male,Single,4144,1,38,17,10,33,1,1,3,3,No,Travel_Frequently,22,2,2,4,No,0,0.05,Low Risk
+EMP-00056,23,Research & Development,Manager,Male,Married,17460,1,39,4,10,33,2,4,3,1,No,Travel_Rarely,14,0,3,4,No,0,0.05,Low Risk
+EMP-00057,59,Research & Development,Research Director,Male,Single,9959,3,39,5,13,19,0,3,3,2,No,Travel_Rarely,2,1,3,2,Yes,1,0.7,High Risk
+EMP-00058,21,Research & Development,Manager,Male,Single,9297,3,12,11,4,24,1,4,2,2,No,Travel_Frequently,19,1,3,1,No,0,0.14,Low Risk
+EMP-00059,46,Research & Development,Sales Executive,Female,Married,7694,5,11,10,11,19,2,2,1,2,No,Travel_Frequently,6,6,0,3,No,0,0.22,Low Risk
+EMP-00060,35,Sales,Manufacturing Director,Male,Divorced,16835,5,7,15,2,24,6,1,2,4,No,Travel_Frequently,18,9,2,3,Yes,1,0.73,High Risk
+EMP-00061,43,Research & Development,Sales Representative,Female,Divorced,4346,2,14,19,0,13,1,1,3,2,No,Travel_Rarely,4,5,0,1,No,0,0.05,Low Risk
+EMP-00062,51,Research & Development,Research Scientist,Male,Single,12340,4,25,16,6,38,4,1,4,2,Yes,Travel_Rarely,22,8,3,1,No,0,0.13,Low Risk
+EMP-00063,27,Research & Development,Human Resources,Male,Single,1244,1,11,19,5,11,4,2,3,4,No,Travel_Rarely,5,4,0,2,Yes,1,0.74,High Risk
+EMP-00064,53,Sales,Research Director,Male,Divorced,3625,1,26,8,9,4,1,4,1,3,Yes,Travel_Frequently,6,8,0,2,No,0,0.12,Low Risk
+EMP-00065,31,Sales,Research Director,Male,Married,4849,5,17,0,14,1,6,1,2,3,No,Travel_Rarely,15,9,1,2,No,0,0.2,Low Risk
+EMP-00066,48,Sales,Sales Representative,Female,Single,10597,5,35,2,6,15,1,3,4,1,No,Travel_Rarely,6,8,3,3,Yes,1,0.71,High Risk
+EMP-00067,32,Research & Development,Manufacturing Director,Male,Divorced,8737,2,26,8,14,29,4,1,4,3,Yes,Travel_Frequently,8,1,2,4,Yes,1,0.74,High Risk
+EMP-00068,25,Human Resources,Research Scientist,Male,Divorced,15024,4,8,18,13,37,6,4,1,1,No,Travel_Rarely,9,8,3,2,No,0,0.09,Low Risk
+EMP-00069,31,Sales,Laboratory Technician,Female,Divorced,13000,2,38,12,1,23,1,2,2,1,Yes,Travel_Rarely,21,2,0,3,No,0,0.08,Low Risk
+EMP-00070,40,Research & Development,Manager,Male,Divorced,9333,4,0,13,12,29,6,3,4,3,No,Travel_Rarely,22,2,3,2,Yes,1,0.64,High Risk
+EMP-00071,57,Research & Development,Healthcare Representative,Female,Divorced,18276,1,6,19,11,36,0,3,3,3,No,Travel_Rarely,6,8,3,3,No,0,0.14,Low Risk
+EMP-00072,38,Research & Development,Research Director,Male,Single,8310,2,25,18,3,38,0,1,1,4,No,Travel_Rarely,22,6,1,1,Yes,1,0.69,High Risk
+EMP-00073,33,Sales,Manager,Male,Single,3399,5,6,6,1,10,3,4,4,1,No,Travel_Rarely,2,7,1,3,No,0,0.05,Low Risk
+EMP-00074,35,Research & Development,Manager,Male,Married,5640,2,6,3,7,13,0,1,1,3,No,Travel_Rarely,16,6,3,1,No,0,0.15,Low Risk
+EMP-00075,41,Research & Development,Sales Executive,Male,Married,11391,2,7,11,6,22,5,3,2,3,No,Travel_Rarely,20,8,1,3,No,0,0.14,Low Risk
+EMP-00076,43,Sales,Manufacturing Director,Male,Married,18853,1,15,13,0,15,6,1,2,4,No,Travel_Rarely,1,7,0,4,No,0,0.07,Low Risk
+EMP-00077,42,Sales,Healthcare Representative,Female,Married,11892,5,2,1,1,20,5,4,2,3,No,Travel_Rarely,28,3,0,3,No,0,0.1,Low Risk
+EMP-00078,58,Research & Development,Laboratory Technician,Female,Married,12197,5,9,0,1,3,5,2,3,2,No,Travel_Rarely,16,1,0,1,No,0,0.12,Low Risk
+EMP-00079,46,Human Resources,Human Resources,Female,Married,14050,3,6,17,3,32,1,3,4,2,No,Travel_Rarely,1,4,1,4,No,0,0.03,Low Risk
+EMP-00080,32,Sales,Sales Executive,Male,Single,4374,3,20,19,2,13,1,4,2,1,No,Travel_Rarely,1,1,3,3,Yes,1,0.7,High Risk
+EMP-00081,18,Research & Development,Manager,Male,Single,13911,3,36,7,0,18,2,1,3,4,No,Travel_Rarely,7,3,0,3,No,0,0.03,Low Risk
+EMP-00082,42,Human Resources,Manager,Male,Married,9847,1,30,2,11,4,6,3,2,3,No,Travel_Rarely,16,1,2,2,No,0,0.13,Low Risk
+EMP-00083,24,Research & Development,Healthcare Representative,Male,Married,15785,2,22,5,13,35,5,1,2,1,No,Travel_Rarely,17,4,0,4,No,0,0.13,Low Risk
+EMP-00084,26,Human Resources,Healthcare Representative,Female,Single,11960,5,26,12,1,30,5,1,4,3,Yes,Travel_Rarely,16,5,3,1,No,0,0.07,Low Risk
+EMP-00085,41,Research & Development,Healthcare Representative,Male,Married,14535,5,21,8,10,17,0,2,3,2,No,Travel_Rarely,16,0,0,4,No,0,0.07,Low Risk
+EMP-00086,18,Research & Development,Manager,Male,Married,9234,2,38,8,8,30,4,1,2,3,No,Travel_Frequently,6,7,2,1,No,0,0.07,Low Risk
+EMP-00087,25,Sales,Research Director,Male,Married,11503,5,26,19,12,29,6,1,3,3,No,Travel_Rarely,18,1,0,2,Yes,1,0.7,High Risk
+EMP-00088,41,Sales,Research Scientist,Female,Single,6122,2,3,8,0,20,4,4,3,3,No,Travel_Rarely,22,4,0,2,No,0,0.03,Low Risk
+EMP-00089,28,Research & Development,Manager,Male,Married,10852,1,23,14,8,29,6,1,2,2,No,Travel_Rarely,22,7,3,1,No,0,0.15,Low Risk
+EMP-00090,34,Research & Development,Sales Executive,Male,Single,6387,1,22,12,6,3,6,2,2,2,No,Travel_Frequently,28,4,0,1,No,0,0.16,Low Risk
+EMP-00091,25,Sales,Manufacturing Director,Male,Divorced,8631,1,18,15,1,4,3,1,1,4,No,Travel_Rarely,27,2,0,1,No,0,0.13,Low Risk
+EMP-00092,52,Research & Development,Laboratory Technician,Male,Single,8226,2,2,1,1,9,2,1,4,2,No,Travel_Rarely,3,5,1,2,No,0,0.19,Low Risk
+EMP-00093,52,Research & Development,Human Resources,Male,Married,6108,2,26,13,4,26,4,1,2,1,Yes,Travel_Rarely,8,0,3,4,No,0,0.22,Low Risk
+EMP-00094,50,Research & Development,Laboratory Technician,Male,Single,19608,4,2,5,12,15,3,3,1,3,No,Travel_Rarely,27,0,3,2,No,0,0.14,Low Risk
+EMP-00095,22,Research & Development,Manager,Female,Married,3110,5,27,1,4,29,0,2,4,2,No,Non-Travel,4,7,3,3,No,0,0.05,Low Risk
+EMP-00096,59,Research & Development,Sales Executive,Male,Married,1957,5,16,7,3,12,2,3,2,1,No,Travel_Rarely,29,6,3,2,Yes,1,0.8,High Risk
+EMP-00097,56,Sales,Manager,Female,Single,8146,4,30,3,11,35,2,2,3,2,Yes,Travel_Frequently,23,9,0,3,Yes,1,0.8,High Risk
+EMP-00098,58,Sales,Manufacturing Director,Female,Married,1560,4,9,13,9,20,5,2,4,3,Yes,Travel_Rarely,4,9,2,3,No,0,0.16,Low Risk
+EMP-00099,45,Sales,Research Director,Female,Single,2312,1,21,10,9,39,6,4,3,1,Yes,Travel_Rarely,17,2,2,2,Yes,1,0.74,High Risk
+EMP-00100,24,Sales,Human Resources,Male,Single,19205,4,29,13,12,14,6,3,1,2,Yes,Travel_Rarely,22,7,1,2,No,0,0.13,Low Risk
+EMP-00101,26,Research & Development,Manufacturing Director,Male,Married,12595,2,20,11,11,19,1,2,2,2,No,Travel_Rarely,5,7,0,2,No,0,0.12,Low Risk
+EMP-00102,25,Research & Development,Manager,Female,Single,6374,3,35,15,2,19,6,2,1,1,No,Travel_Rarely,25,0,3,4,No,0,0.19,Low Risk
+EMP-00103,29,Sales,Sales Executive,Female,Divorced,3651,2,22,5,3,4,6,4,2,4,No,Travel_Rarely,14,9,3,2,No,0,0.07,Low Risk
+EMP-00104,51,Research & Development,Manufacturing Director,Male,Married,11006,4,37,19,9,31,6,3,2,1,No,Travel_Rarely,15,6,2,1,No,0,0.03,Low Risk
+EMP-00105,50,Sales,Sales Representative,Female,Married,10933,5,11,0,3,5,5,1,3,1,No,Travel_Frequently,25,1,1,2,No,0,0.13,Low Risk
+EMP-00106,40,Human Resources,Sales Executive,Male,Single,17172,2,24,11,1,29,0,4,1,1,No,Travel_Rarely,12,1,0,3,Yes,1,0.77,High Risk
+EMP-00107,41,Human Resources,Research Director,Male,Married,3877,5,19,6,4,25,6,2,3,1,No,Travel_Rarely,27,1,1,4,No,0,0.07,Low Risk
+EMP-00108,54,Sales,Manager,Male,Married,5083,2,6,7,14,36,5,3,3,2,No,Travel_Rarely,13,4,0,4,No,0,0.06,Low Risk
+EMP-00109,52,Research & Development,Healthcare Representative,Male,Single,1745,5,28,8,4,12,2,2,3,1,No,Travel_Rarely,24,6,1,3,No,0,0.1,Low Risk
+EMP-00110,57,Sales,Human Resources,Male,Divorced,9749,2,28,1,4,28,5,4,1,1,No,Travel_Rarely,23,3,1,4,No,0,0.1,Low Risk
+EMP-00111,39,Research & Development,Research Scientist,Female,Single,18325,5,12,16,10,4,6,4,2,3,Yes,Travel_Frequently,18,3,3,4,Yes,1,0.81,High Risk
+EMP-00112,44,Research & Development,Healthcare Representative,Male,Divorced,19680,3,2,19,14,24,3,3,2,2,No,Non-Travel,14,8,2,1,No,0,0.17,Low Risk
+EMP-00113,52,Sales,Manager,Male,Single,18323,1,1,12,10,12,5,4,1,3,No,Travel_Rarely,24,9,3,1,No,0,0.18,Low Risk
+EMP-00114,18,Research & Development,Sales Representative,Male,Divorced,18994,2,15,4,9,23,4,4,2,2,No,Travel_Rarely,19,8,2,4,No,0,0.12,Low Risk
+EMP-00115,52,Sales,Healthcare Representative,Male,Married,2725,3,29,9,0,30,0,1,1,4,No,Travel_Rarely,22,6,1,2,No,0,0.06,Low Risk
+EMP-00116,54,Sales,Human Resources,Male,Single,13213,1,37,11,5,19,0,2,1,4,No,Travel_Frequently,26,9,0,4,Yes,1,0.86,High Risk
+EMP-00117,31,Research & Development,Sales Executive,Female,Single,10528,2,5,16,10,7,2,1,2,2,Yes,Travel_Rarely,7,3,3,1,No,0,0.27,Low Risk
+EMP-00118,20,Sales,Sales Representative,Female,Married,15162,3,6,5,1,8,5,1,4,4,No,Travel_Rarely,28,7,0,4,No,0,0.1,Low Risk
+EMP-00119,18,Research & Development,Sales Representative,Female,Divorced,9853,3,4,2,6,20,2,3,3,4,Yes,Non-Travel,6,9,3,2,No,0,0.11,Low Risk
+EMP-00120,22,Research & Development,Manufacturing Director,Female,Single,8187,3,6,14,3,19,2,4,1,2,No,Travel_Frequently,5,2,3,2,No,0,0.15,Low Risk
+EMP-00121,43,Human Resources,Human Resources,Male,Single,1032,4,33,6,14,14,3,2,1,1,No,Travel_Rarely,4,2,3,1,No,0,0.11,Low Risk
+EMP-00122,31,Sales,Healthcare Representative,Male,Married,15893,5,31,5,4,25,1,2,4,3,Yes,Non-Travel,18,6,0,4,No,0,0.12,Low Risk
+EMP-00123,56,Research & Development,Manufacturing Director,Male,Married,15408,1,12,3,4,10,2,2,1,2,No,Travel_Rarely,25,8,3,1,No,0,0.16,Low Risk
+EMP-00124,44,Research & Development,Sales Representative,Male,Married,16160,5,29,18,4,36,1,4,1,2,Yes,Travel_Rarely,14,3,3,3,No,0,0.3,Low Risk
+EMP-00125,26,Research & Development,Manufacturing Director,Female,Married,4414,5,24,4,1,10,1,2,2,2,Yes,Travel_Rarely,16,3,3,1,No,0,0.17,Low Risk
+EMP-00126,32,Human Resources,Laboratory Technician,Male,Single,18540,5,20,2,4,26,0,2,2,3,No,Travel_Frequently,23,0,0,1,No,0,0.15,Low Risk
+EMP-00127,32,Research & Development,Human Resources,Male,Divorced,13120,3,20,8,2,29,4,4,4,2,Yes,Travel_Rarely,23,0,3,1,No,0,0.12,Low Risk
+EMP-00128,43,Research & Development,Research Director,Female,Married,2543,5,27,5,3,18,4,3,1,3,No,Travel_Rarely,20,2,0,4,Yes,1,0.79,High Risk
+EMP-00129,59,Research & Development,Sales Executive,Female,Single,1271,4,19,12,12,33,5,2,3,3,Yes,Non-Travel,14,6,2,3,Yes,1,0.76,High Risk
+EMP-00130,30,Human Resources,Sales Representative,Female,Married,6295,2,33,19,1,37,3,4,2,4,Yes,Travel_Rarely,5,8,3,4,No,0,0.09,Low Risk
+EMP-00131,49,Human Resources,Human Resources,Male,Married,15963,3,4,3,3,22,3,1,3,1,No,Travel_Frequently,22,3,1,2,No,0,0.11,Low Risk
+EMP-00132,56,Research & Development,Research Director,Male,Single,12580,1,17,1,12,0,4,4,3,4,No,Travel_Rarely,28,1,2,3,Yes,1,0.63,High Risk
+EMP-00133,49,Research & Development,Research Director,Male,Married,13597,2,38,3,8,2,5,1,4,2,Yes,Travel_Rarely,11,5,0,1,No,0,0.1,Low Risk
+EMP-00134,21,Sales,Manager,Male,Single,13045,2,10,7,7,2,6,4,4,2,No,Travel_Rarely,12,5,1,1,Yes,1,0.63,High Risk
+EMP-00135,47,Sales,Manufacturing Director,Male,Married,14603,2,16,12,12,27,4,2,1,3,No,Travel_Frequently,18,8,0,1,Yes,1,0.81,High Risk
+EMP-00136,54,Research & Development,Research Director,Male,Divorced,10937,5,21,9,13,13,5,3,4,4,No,Travel_Rarely,4,3,0,4,Yes,1,0.67,High Risk
+EMP-00137,40,Sales,Laboratory Technician,Female,Single,15830,5,36,17,14,29,5,3,2,3,Yes,Travel_Rarely,13,7,3,2,No,0,0.14,Low Risk
+EMP-00138,56,Research & Development,Human Resources,Male,Married,7722,3,19,8,10,4,5,2,1,4,No,Travel_Rarely,20,2,1,3,No,0,0.14,Low Risk
+EMP-00139,32,Sales,Research Scientist,Female,Divorced,9201,5,5,0,11,14,5,1,1,4,No,Travel_Frequently,28,1,0,3,No,0,0.16,Low Risk
+EMP-00140,46,Sales,Research Scientist,Female,Divorced,5144,5,33,12,2,37,0,4,3,4,Yes,Travel_Rarely,13,8,2,4,No,0,0.22,Low Risk
+EMP-00141,53,Research & Development,Sales Representative,Male,Married,6606,5,13,17,0,13,0,2,3,4,No,Travel_Rarely,4,5,3,2,No,0,0.08,Low Risk
+EMP-00142,30,Human Resources,Manufacturing Director,Female,Married,7766,3,22,14,0,13,4,4,3,4,No,Travel_Rarely,23,7,2,3,No,0,0.04,Low Risk
+EMP-00143,49,Sales,Research Director,Male,Married,18114,3,19,1,5,7,5,2,1,1,No,Travel_Frequently,29,9,2,4,Yes,1,0.74,High Risk
+EMP-00144,24,Research & Development,Human Resources,Male,Divorced,16928,4,12,10,2,7,2,2,4,2,No,Travel_Rarely,23,8,3,2,No,0,0.04,Low Risk
+EMP-00145,39,Research & Development,Sales Representative,Female,Divorced,2648,4,31,13,3,18,5,4,4,4,No,Travel_Rarely,7,0,0,2,No,0,0.03,Low Risk
+EMP-00146,45,Sales,Healthcare Representative,Male,Single,3130,4,25,14,0,31,2,3,4,4,No,Non-Travel,23,0,2,3,No,0,0.06,Low Risk
+EMP-00147,19,Research & Development,Research Director,Female,Married,15392,4,13,13,7,30,0,3,1,3,No,Travel_Frequently,2,4,0,3,Yes,1,0.79,High Risk
+EMP-00148,59,Research & Development,Manufacturing Director,Male,Married,11588,2,35,15,0,28,5,1,1,2,No,Travel_Rarely,21,8,0,2,No,0,0.11,Low Risk
+EMP-00149,23,Sales,Research Scientist,Male,Divorced,5366,2,7,14,4,10,1,4,1,2,No,Non-Travel,26,6,3,3,No,0,0.11,Low Risk
+EMP-00150,45,Human Resources,Manager,Male,Married,2506,4,39,18,5,12,4,1,1,2,No,Travel_Rarely,18,6,2,4,No,0,0.1,Low Risk
+EMP-00151,45,Sales,Human Resources,Male,Married,19542,4,21,8,14,26,5,2,1,4,No,Travel_Rarely,21,1,2,2,Yes,1,0.66,High Risk
+EMP-00152,37,Research & Development,Sales Executive,Male,Divorced,16222,1,21,4,1,18,3,1,4,3,No,Travel_Rarely,28,2,3,3,No,0,0.12,Low Risk
+EMP-00153,47,Research & Development,Sales Representative,Female,Single,13363,2,15,4,6,25,2,2,1,2,Yes,Travel_Rarely,6,3,0,3,Yes,1,0.87,High Risk
+EMP-00154,28,Sales,Human Resources,Female,Single,12795,1,26,10,6,36,6,4,4,3,No,Travel_Frequently,16,1,0,4,Yes,1,0.72,High Risk
+EMP-00155,45,Research & Development,Human Resources,Female,Married,10858,1,9,19,0,8,6,4,1,1,No,Travel_Rarely,3,9,3,3,No,0,0.05,Low Risk
+EMP-00156,42,Human Resources,Laboratory Technician,Male,Married,13616,5,24,3,3,27,5,4,4,1,No,Travel_Rarely,22,8,0,3,No,0,0.05,Low Risk
+EMP-00157,56,Sales,Healthcare Representative,Female,Single,5136,3,30,19,11,31,1,4,2,3,No,Travel_Rarely,15,4,0,3,Yes,1,0.73,High Risk
+EMP-00158,50,Research & Development,Research Director,Female,Single,14478,2,20,17,12,2,2,1,2,4,No,Travel_Rarely,21,6,2,1,No,0,0.15,Low Risk
+EMP-00159,18,Research & Development,Research Director,Female,Married,12161,4,26,2,3,31,1,2,4,2,Yes,Travel_Rarely,20,8,0,4,No,0,0.1,Low Risk
+EMP-00160,44,Research & Development,Manufacturing Director,Male,Divorced,3689,4,16,3,4,4,6,3,2,1,No,Travel_Rarely,10,4,0,4,No,0,0.1,Low Risk
+EMP-00161,30,Research & Development,Sales Executive,Female,Married,3810,3,32,13,0,7,4,4,2,1,Yes,Travel_Rarely,9,5,0,1,No,0,0.13,Low Risk
+EMP-00162,58,Sales,Sales Executive,Female,Married,12663,2,30,6,0,13,6,4,4,3,No,Travel_Frequently,11,3,0,4,No,0,0.05,Low Risk
+EMP-00163,20,Human Resources,Manufacturing Director,Male,Single,7152,4,25,7,6,2,4,2,1,4,No,Travel_Rarely,14,7,3,3,Yes,1,0.74,High Risk
+EMP-00164,56,Human Resources,Manager,Female,Married,1012,4,20,15,8,23,4,3,1,3,Yes,Travel_Rarely,24,0,3,3,Yes,1,0.8,High Risk
+EMP-00165,23,Research & Development,Research Director,Male,Married,12162,5,35,19,0,12,0,4,4,3,No,Travel_Rarely,12,0,3,3,No,0,0.03,Low Risk
+EMP-00166,25,Research & Development,Manager,Male,Married,8999,1,0,14,1,28,6,3,3,3,No,Travel_Rarely,7,4,0,4,No,0,0.08,Low Risk
+EMP-00167,44,Research & Development,Human Resources,Male,Single,8219,4,3,6,5,7,6,4,3,3,No,Non-Travel,11,9,3,4,No,0,0.12,Low Risk
+EMP-00168,26,Research & Development,Human Resources,Male,Single,6328,2,3,16,14,30,1,1,2,3,No,Travel_Frequently,17,8,1,2,No,0,0.19,Low Risk
+EMP-00169,54,Research & Development,Research Scientist,Male,Single,4621,3,25,11,14,25,5,1,3,4,Yes,Travel_Rarely,25,1,1,1,No,0,0.22,Low Risk
+EMP-00170,50,Research & Development,Sales Executive,Female,Married,12665,5,3,17,5,17,3,3,2,3,Yes,Travel_Rarely,9,2,1,4,Yes,1,0.86,High Risk
+EMP-00171,59,Research & Development,Research Scientist,Male,Divorced,12314,2,8,13,1,17,3,2,1,4,No,Travel_Rarely,22,7,2,2,Yes,1,0.73,High Risk
+EMP-00172,41,Research & Development,Healthcare Representative,Female,Divorced,1652,5,29,14,8,6,4,2,4,2,No,Travel_Rarely,23,4,0,1,Yes,1,0.76,High Risk
+EMP-00173,32,Research & Development,Manufacturing Director,Female,Married,17182,1,3,14,3,37,3,1,1,2,No,Travel_Rarely,13,2,2,1,No,0,0.12,Low Risk
+EMP-00174,49,Sales,Manufacturing Director,Male,Divorced,9812,4,4,4,12,15,2,2,4,2,Yes,Travel_Frequently,16,5,3,3,Yes,1,0.84,High Risk
+EMP-00175,49,Sales,Human Resources,Female,Divorced,4790,2,22,15,6,32,1,2,3,2,No,Travel_Frequently,3,5,0,3,Yes,1,0.72,High Risk
+EMP-00176,41,Research & Development,Research Director,Female,Single,16659,3,15,4,5,2,1,2,1,1,No,Travel_Rarely,5,4,1,2,No,0,0.2,Low Risk
+EMP-00177,58,Research & Development,Manager,Female,Married,2645,1,21,1,10,37,1,3,1,4,No,Travel_Frequently,23,4,0,2,No,0,0.21,Low Risk
+EMP-00178,29,Research & Development,Sales Executive,Female,Divorced,11435,1,36,19,12,3,2,3,2,2,Yes,Travel_Frequently,17,5,2,3,No,0,0.12,Low Risk
+EMP-00179,56,Research & Development,Research Scientist,Female,Married,4688,5,7,8,10,35,5,2,4,1,No,Travel_Frequently,28,1,3,3,No,0,0.1,Low Risk
+EMP-00180,19,Research & Development,Manager,Female,Divorced,8689,1,32,8,2,3,0,1,3,4,Yes,Non-Travel,1,5,3,1,No,0,0.21,Low Risk
+EMP-00181,20,Research & Development,Research Scientist,Male,Divorced,2379,2,37,3,7,8,2,2,1,1,Yes,Travel_Rarely,21,1,2,1,No,0,0.22,Low Risk
+EMP-00182,54,Sales,Healthcare Representative,Female,Married,5243,5,15,14,6,39,1,4,4,1,No,Travel_Rarely,9,2,0,4,No,0,0.07,Low Risk
+EMP-00183,34,Research & Development,Healthcare Representative,Female,Divorced,11237,1,4,10,8,16,1,1,3,3,No,Travel_Frequently,23,1,2,3,Yes,1,0.65,High Risk
+EMP-00184,19,Research & Development,Manager,Male,Married,17330,3,15,0,2,16,6,3,1,1,No,Travel_Frequently,17,0,3,1,No,0,0.14,Low Risk
+EMP-00185,19,Research & Development,Manager,Male,Married,6611,2,6,17,0,32,1,4,4,1,No,Non-Travel,29,0,1,2,No,0,0.04,Low Risk
+EMP-00186,45,Research & Development,Manager,Female,Single,13516,3,0,0,1,19,5,2,2,4,No,Travel_Rarely,13,8,3,1,Yes,1,0.8,High Risk
+EMP-00187,40,Sales,Research Scientist,Male,Single,14886,3,8,7,11,13,3,2,1,1,No,Travel_Rarely,15,3,3,3,Yes,1,0.79,High Risk
+EMP-00188,54,Sales,Laboratory Technician,Female,Married,14716,5,17,15,10,21,0,1,4,3,No,Travel_Rarely,28,4,0,1,No,0,0.18,Low Risk
+EMP-00189,49,Sales,Manager,Male,Married,6912,4,2,17,14,26,2,1,3,2,No,Travel_Rarely,21,9,1,3,No,0,0.17,Low Risk
+EMP-00190,50,Research & Development,Research Director,Male,Single,7449,5,23,8,11,2,1,2,3,2,Yes,Travel_Rarely,8,6,3,1,No,0,0.25,Low Risk
+EMP-00191,18,Sales,Sales Executive,Male,Single,2725,2,27,11,0,23,6,2,2,4,Yes,Travel_Rarely,8,1,1,4,No,0,0.09,Low Risk
+EMP-00192,36,Research & Development,Sales Executive,Male,Single,16870,2,9,18,10,29,6,1,1,4,No,Travel_Rarely,28,9,2,4,Yes,1,0.76,High Risk
+EMP-00193,19,Research & Development,Research Scientist,Female,Married,10304,5,8,17,4,7,4,4,2,1,No,Travel_Rarely,2,8,0,2,No,0,0.16,Low Risk
+EMP-00194,43,Sales,Manager,Female,Divorced,8522,4,12,4,14,21,0,3,4,4,Yes,Travel_Rarely,23,3,1,2,Yes,1,0.77,High Risk
+EMP-00195,49,Research & Development,Human Resources,Female,Divorced,14663,5,34,1,9,24,6,1,3,1,No,Travel_Rarely,10,9,1,3,No,0,0.08,Low Risk
+EMP-00196,23,Sales,Manufacturing Director,Male,Married,5784,2,22,6,13,9,4,4,2,4,No,Travel_Rarely,5,9,0,3,No,0,0.14,Low Risk
+EMP-00197,49,Research & Development,Laboratory Technician,Male,Divorced,10472,4,16,9,1,28,0,2,1,2,No,Travel_Rarely,16,0,2,3,No,0,0.15,Low Risk
+EMP-00198,21,Sales,Research Director,Female,Married,18616,2,6,14,2,39,1,3,4,2,Yes,Non-Travel,25,7,1,1,No,0,0.09,Low Risk
+EMP-00199,28,Research & Development,Human Resources,Female,Married,11055,4,15,6,7,0,0,4,1,2,No,Travel_Rarely,19,3,0,1,Yes,1,0.74,High Risk
+EMP-00200,34,Sales,Healthcare Representative,Male,Married,13676,4,39,4,14,20,0,3,2,2,No,Travel_Rarely,1,6,3,1,Yes,1,0.73,High Risk
+EMP-00201,55,Human Resources,Human Resources,Male,Single,8446,5,35,14,9,38,1,3,3,1,No,Travel_Frequently,13,2,0,2,No,0,0.12,Low Risk
+EMP-00202,41,Research & Development,Research Scientist,Male,Divorced,5725,5,19,19,13,23,5,3,3,1,Yes,Travel_Rarely,4,8,3,3,No,0,0.13,Low Risk
+EMP-00203,22,Research & Development,Laboratory Technician,Female,Married,15769,5,23,19,4,8,6,4,2,1,Yes,Travel_Frequently,7,4,1,1,No,0,0.1,Low Risk
+EMP-00204,51,Research & Development,Sales Representative,Female,Married,2409,4,4,14,3,25,4,4,1,2,No,Travel_Rarely,1,4,1,2,Yes,1,0.74,High Risk
+EMP-00205,23,Research & Development,Sales Representative,Male,Married,9205,4,5,9,4,8,5,2,1,3,No,Non-Travel,2,2,1,4,No,0,0.12,Low Risk
+EMP-00206,39,Research & Development,Manager,Male,Married,17365,2,27,13,9,19,4,3,1,2,No,Travel_Rarely,16,8,2,3,Yes,1,0.74,High Risk
+EMP-00207,28,Research & Development,Manager,Female,Single,1256,3,4,9,5,34,3,1,1,2,No,Non-Travel,14,2,2,4,No,0,0.13,Low Risk
+EMP-00208,33,Research & Development,Research Scientist,Male,Married,19105,5,38,16,11,35,6,1,3,3,No,Travel_Frequently,5,1,3,2,No,0,0.15,Low Risk
+EMP-00209,50,Research & Development,Manager,Male,Single,16704,2,37,13,6,35,4,1,1,3,Yes,Travel_Rarely,25,8,0,3,Yes,1,0.82,High Risk
+EMP-00210,26,Research & Development,Manufacturing Director,Male,Married,18807,2,1,1,13,8,4,4,2,4,No,Travel_Rarely,14,8,3,1,Yes,1,0.73,High Risk
+EMP-00211,23,Sales,Laboratory Technician,Male,Married,3990,1,38,15,12,21,0,2,2,2,Yes,Travel_Rarely,17,9,0,2,No,0,0.14,Low Risk
+EMP-00212,33,Research & Development,Research Scientist,Male,Married,2195,5,20,12,8,0,3,4,2,3,No,Travel_Rarely,12,3,1,4,Yes,1,0.75,High Risk
+EMP-00213,46,Research & Development,Sales Executive,Female,Married,2244,2,39,8,0,4,1,3,2,4,No,Travel_Rarely,20,3,0,4,Yes,1,0.75,High Risk
+EMP-00214,20,Research & Development,Healthcare Representative,Female,Married,12415,1,36,6,3,8,1,1,1,3,No,Non-Travel,12,9,2,4,No,0,0.12,Low Risk
+EMP-00215,37,Research & Development,Research Scientist,Female,Married,7766,5,17,15,11,36,2,4,3,3,Yes,Travel_Rarely,3,5,0,2,No,0,0.08,Low Risk
+EMP-00216,53,Research & Development,Research Scientist,Female,Married,12662,4,11,9,11,37,3,1,4,4,Yes,Travel_Rarely,21,8,0,2,Yes,1,0.74,High Risk
+EMP-00217,36,Human Resources,Sales Representative,Male,Married,17210,1,16,8,8,18,0,4,1,2,No,Travel_Frequently,21,7,1,3,No,0,0.13,Low Risk
+EMP-00218,43,Sales,Research Director,Female,Married,18690,4,36,6,4,7,2,1,4,4,No,Travel_Rarely,26,9,1,3,No,0,0.06,Low Risk
+EMP-00219,20,Research & Development,Research Director,Male,Divorced,11313,3,37,15,7,31,2,3,3,2,No,Travel_Rarely,2,2,2,4,No,0,0.1,Low Risk
+EMP-00220,36,Research & Development,Manufacturing Director,Female,Single,3402,3,14,8,11,12,1,1,1,3,No,Travel_Frequently,21,5,0,2,Yes,1,0.65,High Risk
+EMP-00221,37,Research & Development,Sales Executive,Female,Married,17880,3,6,16,0,19,4,3,4,4,No,Travel_Frequently,25,6,0,3,No,0,0.03,Low Risk
+EMP-00222,49,Research & Development,Sales Representative,Male,Divorced,14275,3,13,19,3,35,0,3,3,1,No,Travel_Rarely,21,5,0,2,No,0,0.09,Low Risk
+EMP-00223,24,Sales,Sales Executive,Male,Married,15915,2,0,6,11,36,3,4,4,3,Yes,Non-Travel,15,2,1,1,No,0,0.08,Low Risk
+EMP-00224,58,Research & Development,Manufacturing Director,Male,Single,1909,3,37,10,13,29,2,4,2,4,No,Travel_Rarely,11,8,2,2,Yes,1,0.83,High Risk
+EMP-00225,50,Research & Development,Research Director,Male,Married,16806,2,2,7,11,9,0,4,2,3,No,Travel_Rarely,10,3,0,4,No,0,0.15,Low Risk
+EMP-00226,57,Research & Development,Research Scientist,Male,Single,1372,2,36,6,8,30,1,3,3,4,No,Travel_Rarely,18,1,0,2,Yes,1,0.75,High Risk
+EMP-00227,56,Research & Development,Manager,Female,Single,2344,5,30,18,12,24,2,2,3,2,No,Travel_Rarely,23,8,0,4,No,0,0.13,Low Risk
+EMP-00228,35,Research & Development,Manager,Female,Divorced,9515,2,12,19,0,28,2,2,4,1,Yes,Travel_Rarely,22,2,0,3,No,0,0.17,Low Risk
+EMP-00229,57,Research & Development,Human Resources,Male,Married,3431,2,17,11,0,23,5,3,3,3,Yes,Travel_Rarely,23,5,2,3,No,0,0.16,Low Risk
+EMP-00230,18,Research & Development,Healthcare Representative,Male,Single,11585,3,16,6,3,38,1,3,2,1,Yes,Travel_Frequently,24,4,2,3,No,0,0.08,Low Risk
+EMP-00231,28,Sales,Manufacturing Director,Male,Divorced,16462,2,16,7,13,20,5,4,2,2,No,Travel_Rarely,26,1,2,1,Yes,1,0.66,High Risk
+EMP-00232,45,Research & Development,Healthcare Representative,Female,Divorced,2695,4,10,6,2,8,1,4,1,4,No,Travel_Frequently,21,0,1,4,Yes,1,0.77,High Risk
+EMP-00233,42,Sales,Healthcare Representative,Male,Married,2907,3,19,5,6,1,1,4,4,1,No,Travel_Rarely,2,8,0,1,No,0,0.13,Low Risk
+EMP-00234,40,Research & Development,Research Director,Male,Single,18164,1,9,8,10,3,5,2,3,4,Yes,Non-Travel,7,2,0,1,No,0,0.14,Low Risk
+EMP-00235,48,Research & Development,Research Director,Male,Divorced,2019,3,28,12,2,7,6,2,3,2,Yes,Travel_Rarely,7,6,0,3,No,0,0.18,Low Risk
+EMP-00236,47,Research & Development,Research Scientist,Male,Married,12457,2,33,6,0,31,0,3,3,3,Yes,Travel_Rarely,24,8,0,4,No,0,0.12,Low Risk
+EMP-00237,59,Research & Development,Sales Representative,Male,Married,2403,4,16,7,11,13,0,2,4,2,No,Travel_Rarely,7,8,3,2,No,0,0.14,Low Risk
+EMP-00238,52,Sales,Research Director,Female,Divorced,18810,3,12,16,14,12,6,4,2,1,Yes,Travel_Frequently,26,9,2,2,No,0,0.15,Low Risk
+EMP-00239,24,Research & Development,Manager,Male,Married,9855,4,38,16,10,20,0,4,3,1,Yes,Travel_Frequently,23,5,3,4,Yes,1,0.72,High Risk
+EMP-00240,33,Sales,Healthcare Representative,Female,Single,6868,1,26,15,9,23,4,4,3,1,No,Travel_Rarely,14,7,3,2,No,0,0.07,Low Risk
+EMP-00241,43,Research & Development,Human Resources,Male,Married,11839,1,25,1,1,17,2,4,2,4,No,Travel_Rarely,29,8,1,3,Yes,1,0.67,High Risk
+EMP-00242,19,Research & Development,Laboratory Technician,Female,Single,1010,5,27,7,9,39,0,4,3,3,No,Travel_Rarely,25,2,1,3,No,0,0.09,Low Risk
+EMP-00243,18,Sales,Manufacturing Director,Female,Married,7330,5,12,16,12,25,4,1,1,1,Yes,Non-Travel,24,5,0,1,Yes,1,0.83,High Risk
+EMP-00244,29,Research & Development,Human Resources,Male,Married,16061,3,11,12,3,31,2,3,2,1,No,Non-Travel,2,4,3,3,No,0,0.08,Low Risk
+EMP-00245,22,Research & Development,Manager,Male,Single,10230,5,27,17,0,32,0,3,2,1,No,Non-Travel,2,6,3,2,No,0,0.1,Low Risk
+EMP-00246,54,Research & Development,Research Director,Male,Married,8464,4,1,9,0,30,1,2,2,2,Yes,Travel_Frequently,23,6,2,1,No,0,0.19,Low Risk
+EMP-00247,49,Sales,Sales Representative,Female,Married,15746,5,36,1,11,17,6,4,1,1,Yes,Non-Travel,26,8,3,4,Yes,1,0.84,High Risk
+EMP-00248,26,Sales,Research Scientist,Male,Married,4003,4,33,1,13,34,3,1,2,2,No,Travel_Rarely,15,0,1,4,Yes,1,0.84,High Risk
+EMP-00249,58,Research & Development,Laboratory Technician,Female,Married,8195,5,22,13,7,11,0,4,4,1,No,Travel_Frequently,11,5,3,1,Yes,1,0.71,High Risk
+EMP-00250,52,Research & Development,Sales Executive,Male,Married,14662,5,28,15,6,24,3,4,4,2,Yes,Travel_Rarely,29,4,1,3,No,0,0.11,Low Risk
+EMP-00251,36,Sales,Human Resources,Female,Divorced,14739,5,34,6,13,30,0,2,4,4,No,Non-Travel,10,3,0,1,Yes,1,0.73,High Risk
+EMP-00252,33,Research & Development,Sales Representative,Female,Single,16588,2,10,11,7,9,1,1,2,4,No,Travel_Rarely,3,9,1,1,Yes,1,0.84,High Risk
+EMP-00253,20,Research & Development,Sales Executive,Female,Married,2789,2,32,13,12,33,6,1,2,2,Yes,Travel_Rarely,17,0,0,3,Yes,1,0.79,High Risk
+EMP-00254,37,Sales,Laboratory Technician,Male,Divorced,8598,5,10,3,3,2,6,3,2,3,No,Travel_Rarely,9,3,2,4,No,0,0.06,Low Risk
+EMP-00255,41,Research & Development,Manufacturing Director,Male,Married,5838,4,8,3,5,38,3,4,1,3,No,Travel_Rarely,15,9,0,1,Yes,1,0.66,High Risk
+EMP-00256,50,Research & Development,Manufacturing Director,Female,Married,6872,3,13,17,14,7,4,1,4,2,No,Travel_Rarely,14,6,3,4,Yes,1,0.71,High Risk
+EMP-00257,41,Human Resources,Healthcare Representative,Male,Divorced,12367,1,8,2,12,31,1,3,3,4,No,Travel_Rarely,19,3,1,2,No,0,0.04,Low Risk
+EMP-00258,28,Sales,Laboratory Technician,Male,Single,5299,2,38,0,2,28,3,1,3,2,Yes,Travel_Rarely,17,0,0,3,No,0,0.1,Low Risk
+EMP-00259,25,Research & Development,Laboratory Technician,Male,Single,18357,5,2,16,10,21,3,4,2,3,Yes,Travel_Rarely,22,9,0,2,Yes,1,0.8,High Risk
+EMP-00260,53,Research & Development,Sales Executive,Male,Married,8083,1,28,6,12,19,5,3,1,2,No,Travel_Rarely,20,0,0,4,No,0,0.18,Low Risk
+EMP-00261,55,Research & Development,Sales Representative,Male,Single,6494,2,18,15,7,5,5,1,2,4,No,Travel_Rarely,17,0,0,2,Yes,1,0.8,High Risk
+EMP-00262,57,Research & Development,Sales Executive,Male,Divorced,12317,3,35,4,3,28,1,2,3,3,No,Non-Travel,16,9,0,2,No,0,0.12,Low Risk
+EMP-00263,37,Research & Development,Research Scientist,Male,Single,4129,4,31,18,2,16,1,1,4,3,No,Travel_Frequently,20,4,0,2,No,0,0.09,Low Risk
+EMP-00264,52,Research & Development,Manufacturing Director,Female,Divorced,1104,5,6,6,3,30,1,4,3,1,No,Travel_Rarely,8,6,1,1,No,0,0.08,Low Risk
+EMP-00265,42,Research & Development,Manufacturing Director,Female,Divorced,8433,3,27,13,5,33,2,2,4,1,No,Travel_Frequently,27,8,3,1,No,0,0.08,Low Risk
+EMP-00266,52,Research & Development,Healthcare Representative,Female,Single,8689,2,17,1,10,37,4,1,4,3,No,Travel_Frequently,7,7,3,3,Yes,1,0.68,High Risk
+EMP-00267,42,Research & Development,Research Scientist,Female,Married,4567,5,4,2,6,36,0,1,1,3,No,Travel_Rarely,12,1,0,4,No,0,0.2,Low Risk
+EMP-00268,46,Research & Development,Manufacturing Director,Male,Single,18565,1,22,16,6,3,5,3,3,2,No,Travel_Rarely,1,8,1,4,No,0,0.04,Low Risk
+EMP-00269,35,Research & Development,Sales Executive,Male,Married,5644,4,21,15,13,1,6,4,2,4,Yes,Travel_Rarely,26,3,0,3,No,0,0.13,Low Risk
+EMP-00270,35,Sales,Research Scientist,Male,Single,15966,2,25,7,14,11,6,1,1,3,No,Travel_Rarely,12,9,2,4,No,0,0.14,Low Risk
+EMP-00271,19,Human Resources,Sales Executive,Male,Divorced,12330,4,11,17,11,34,3,1,4,4,No,Travel_Frequently,25,4,3,4,Yes,1,0.66,High Risk
+EMP-00272,52,Sales,Manufacturing Director,Female,Divorced,5394,5,39,14,3,5,5,1,3,3,Yes,Travel_Rarely,6,4,0,2,Yes,1,0.7,High Risk
+EMP-00273,33,Sales,Manufacturing Director,Male,Single,4534,3,18,6,7,7,0,4,2,4,No,Travel_Rarely,16,3,1,2,No,0,0.13,Low Risk
+EMP-00274,58,Sales,Sales Representative,Male,Single,13388,4,0,8,6,20,1,2,1,1,No,Non-Travel,18,5,3,4,Yes,1,0.84,High Risk
+EMP-00275,53,Research & Development,Human Resources,Male,Married,12319,1,2,5,1,34,6,4,2,3,No,Travel_Rarely,19,0,1,3,No,0,0.15,Low Risk
+EMP-00276,50,Sales,Human Resources,Male,Single,7475,2,26,17,12,14,5,3,3,2,Yes,Travel_Frequently,23,1,2,3,Yes,1,0.85,High Risk
+EMP-00277,21,Sales,Healthcare Representative,Female,Divorced,19158,1,17,17,7,6,4,3,2,4,No,Travel_Rarely,3,3,0,4,No,0,0.05,Low Risk
+EMP-00278,50,Sales,Sales Executive,Male,Married,15728,4,29,13,8,14,4,4,1,3,Yes,Travel_Rarely,29,3,2,3,Yes,1,0.82,High Risk
+EMP-00279,31,Sales,Sales Executive,Female,Married,13006,3,1,13,4,5,2,1,2,1,No,Travel_Rarely,3,7,3,3,Yes,1,0.89,High Risk
+EMP-00280,38,Research & Development,Manager,Male,Divorced,17150,3,4,13,14,16,5,1,3,1,Yes,Travel_Rarely,5,8,0,2,No,0,0.09,Low Risk
+EMP-00281,37,Research & Development,Research Scientist,Male,Married,1446,1,28,3,3,3,1,2,1,1,No,Travel_Rarely,3,3,3,3,Yes,1,0.79,High Risk
+EMP-00282,25,Research & Development,Research Director,Female,Divorced,1108,5,32,3,3,21,3,4,4,1,No,Travel_Rarely,19,5,0,1,No,0,0.09,Low Risk
+EMP-00283,24,Research & Development,Human Resources,Male,Divorced,4239,5,19,14,12,31,2,4,1,3,No,Travel_Rarely,27,3,1,2,Yes,1,0.69,High Risk
+EMP-00284,20,Research & Development,Manufacturing Director,Female,Single,6931,3,29,14,3,21,1,1,3,2,No,Travel_Rarely,5,3,3,1,No,0,0.13,Low Risk
+EMP-00285,34,Sales,Healthcare Representative,Female,Single,5053,1,4,17,5,26,2,3,2,4,No,Travel_Rarely,14,8,2,4,No,0,0.14,Low Risk
+EMP-00286,50,Sales,Research Director,Female,Divorced,14746,1,20,13,10,14,5,3,4,2,Yes,Travel_Frequently,21,3,2,3,No,0,0.25,Low Risk
+EMP-00287,29,Human Resources,Laboratory Technician,Female,Divorced,2245,1,14,0,3,21,0,2,4,4,Yes,Travel_Rarely,16,5,1,1,No,0,0.13,Low Risk
+EMP-00288,39,Research & Development,Healthcare Representative,Male,Single,14839,4,19,9,6,27,6,2,2,2,Yes,Travel_Rarely,28,8,1,3,Yes,1,0.79,High Risk
+EMP-00289,39,Sales,Laboratory Technician,Female,Divorced,13856,5,7,19,6,37,5,3,3,3,Yes,Travel_Rarely,25,2,2,1,Yes,1,0.77,High Risk
+EMP-00290,47,Research & Development,Laboratory Technician,Male,Married,6105,5,30,9,4,8,1,4,1,3,No,Travel_Rarely,1,6,1,2,No,0,0.1,Low Risk
+EMP-00291,55,Sales,Laboratory Technician,Female,Single,3922,4,11,9,12,33,3,2,3,4,No,Travel_Rarely,17,6,0,4,No,0,0.09,Low Risk
+EMP-00292,55,Research & Development,Sales Representative,Female,Divorced,3513,2,20,1,4,35,3,1,4,3,Yes,Travel_Rarely,11,0,2,1,No,0,0.17,Low Risk
+EMP-00293,25,Sales,Sales Representative,Female,Single,3801,4,29,7,14,8,1,4,1,4,No,Travel_Frequently,9,1,3,2,Yes,1,0.74,High Risk
+EMP-00294,44,Sales,Sales Representative,Female,Divorced,14895,1,26,0,9,14,2,1,1,2,No,Travel_Rarely,21,4,2,4,Yes,1,0.71,High Risk
+EMP-00295,44,Sales,Research Director,Male,Single,7981,4,25,0,7,19,4,2,2,3,Yes,Travel_Rarely,4,7,1,1,Yes,1,0.74,High Risk
+EMP-00296,51,Human Resources,Healthcare Representative,Female,Married,9221,1,32,3,6,7,1,3,3,3,No,Travel_Rarely,2,5,0,1,No,0,0.07,Low Risk
+EMP-00297,38,Research & Development,Healthcare Representative,Female,Single,7038,3,25,6,13,27,6,2,1,4,No,Travel_Frequently,28,6,3,2,Yes,1,0.82,High Risk
+EMP-00298,47,Sales,Manufacturing Director,Female,Married,16082,1,25,8,6,18,5,3,2,4,No,Travel_Rarely,9,2,2,4,Yes,1,0.79,High Risk
+EMP-00299,50,Sales,Sales Representative,Female,Married,15648,5,35,15,5,15,3,4,3,4,No,Travel_Rarely,22,5,2,4,Yes,1,0.7,High Risk
+EMP-00300,45,Research & Development,Manufacturing Director,Male,Single,1364,4,39,4,6,10,0,2,4,4,No,Travel_Rarely,25,8,3,2,No,0,0.12,Low Risk
+EMP-00301,50,Sales,Research Scientist,Male,Married,2800,1,0,1,6,7,3,2,4,1,Yes,Travel_Rarely,5,2,0,3,Yes,1,0.83,High Risk
+EMP-00302,22,Sales,Manufacturing Director,Male,Married,15110,2,14,10,9,32,4,2,3,4,No,Travel_Rarely,4,5,1,2,No,0,0.11,Low Risk
+EMP-00303,36,Human Resources,Research Director,Female,Single,6958,3,0,17,13,9,3,4,1,1,No,Travel_Frequently,23,6,1,4,Yes,1,0.78,High Risk
+EMP-00304,21,Sales,Human Resources,Male,Divorced,10096,2,10,18,1,17,4,1,1,2,No,Travel_Rarely,5,4,1,2,No,0,0.13,Low Risk
+EMP-00305,52,Research & Development,Laboratory Technician,Male,Married,8436,2,1,12,13,34,6,1,4,4,No,Travel_Rarely,24,9,1,3,Yes,1,0.74,High Risk
+EMP-00306,34,Human Resources,Sales Representative,Male,Married,13638,2,0,10,9,2,1,3,4,1,No,Non-Travel,24,7,3,2,No,0,0.09,Low Risk
+EMP-00307,45,Research & Development,Human Resources,Female,Married,1179,3,30,19,1,39,3,2,1,1,No,Travel_Rarely,29,7,0,2,Yes,1,0.78,High Risk
+EMP-00308,47,Sales,Manufacturing Director,Male,Married,4873,3,15,18,13,26,2,1,3,1,No,Travel_Rarely,18,5,0,1,Yes,1,0.77,High Risk
+EMP-00309,46,Sales,Laboratory Technician,Male,Single,18570,3,21,16,9,27,5,4,4,3,No,Travel_Rarely,13,6,2,3,No,0,0.05,Low Risk
+EMP-00310,23,Research & Development,Healthcare Representative,Male,Married,16455,3,17,4,6,5,2,2,1,1,No,Travel_Rarely,5,2,2,4,No,0,0.14,Low Risk
+EMP-00311,52,Research & Development,Sales Executive,Male,Married,18157,2,16,12,13,13,5,3,3,4,No,Travel_Rarely,26,6,0,3,No,0,0.1,Low Risk
+EMP-00312,58,Research & Development,Laboratory Technician,Male,Married,13797,5,29,19,9,6,3,1,2,4,No,Travel_Rarely,24,6,2,4,No,0,0.16,Low Risk
+EMP-00313,54,Sales,Research Director,Male,Divorced,5460,5,9,0,6,9,6,4,3,4,No,Non-Travel,19,3,0,4,No,0,0.14,Low Risk
+EMP-00314,41,Research & Development,Research Director,Male,Married,16316,3,34,9,6,14,3,4,1,1,No,Travel_Frequently,23,9,3,1,No,0,0.16,Low Risk
+EMP-00315,46,Human Resources,Manufacturing Director,Female,Single,1352,4,20,7,4,30,5,3,3,1,Yes,Travel_Frequently,3,3,3,3,No,0,0.19,Low Risk
+EMP-00316,48,Research & Development,Research Scientist,Female,Single,6344,1,15,7,0,28,6,1,1,3,Yes,Travel_Rarely,22,2,1,1,Yes,1,0.76,High Risk
+EMP-00317,52,Human Resources,Research Director,Male,Single,5507,4,5,18,13,16,0,2,4,2,No,Travel_Rarely,18,9,0,2,Yes,1,0.72,High Risk
+EMP-00318,50,Research & Development,Research Director,Female,Single,5830,4,2,5,1,28,6,4,2,3,No,Travel_Rarely,6,6,3,3,No,0,0.14,Low Risk
+EMP-00319,38,Research & Development,Manufacturing Director,Male,Married,12220,4,20,11,12,14,3,3,4,4,Yes,Travel_Rarely,6,4,0,2,No,0,0.09,Low Risk
+EMP-00320,49,Research & Development,Laboratory Technician,Female,Single,1117,5,12,6,8,25,0,4,4,4,No,Travel_Frequently,24,2,2,3,No,0,0.09,Low Risk
+EMP-00321,40,Sales,Research Scientist,Female,Single,17865,1,17,15,7,11,0,4,1,4,No,Travel_Rarely,5,5,0,4,No,0,0.1,Low Risk
+EMP-00322,50,Sales,Human Resources,Male,Single,5287,4,23,8,7,24,5,1,1,3,Yes,Travel_Frequently,1,5,1,2,No,0,0.16,Low Risk
+EMP-00323,20,Research & Development,Sales Executive,Male,Single,5477,3,26,9,9,4,0,1,1,4,Yes,Travel_Rarely,8,5,1,3,Yes,1,0.81,High Risk
+EMP-00324,35,Sales,Sales Representative,Male,Single,7533,5,3,9,0,3,0,2,1,4,No,Travel_Rarely,28,1,3,3,No,0,0.17,Low Risk
+EMP-00325,42,Research & Development,Healthcare Representative,Male,Single,17627,3,21,9,5,30,1,4,4,4,Yes,Travel_Rarely,25,9,2,2,Yes,1,0.86,High Risk
+EMP-00326,59,Human Resources,Research Director,Female,Married,13755,3,23,19,14,2,6,3,1,1,No,Travel_Rarely,1,6,2,1,No,0,0.2,Low Risk
+EMP-00327,48,Research & Development,Manufacturing Director,Male,Married,1865,4,39,15,14,2,2,4,1,2,No,Travel_Frequently,21,6,0,3,No,0,0.19,Low Risk
+EMP-00328,20,Sales,Sales Representative,Male,Single,12173,3,9,0,8,25,0,3,4,1,No,Non-Travel,28,9,2,1,No,0,0.04,Low Risk
+EMP-00329,57,Sales,Healthcare Representative,Male,Married,6329,1,1,16,14,16,2,4,2,1,No,Travel_Rarely,6,3,1,1,No,0,0.13,Low Risk
+EMP-00330,41,Sales,Healthcare Representative,Male,Married,1603,3,39,13,7,9,0,3,2,2,No,Travel_Rarely,20,5,3,1,Yes,1,0.79,High Risk
+EMP-00331,49,Research & Development,Human Resources,Male,Single,6756,4,5,18,2,1,2,4,3,2,No,Travel_Rarely,14,3,3,1,No,0,0.05,Low Risk
+EMP-00332,39,Research & Development,Human Resources,Male,Single,12254,3,17,16,3,23,3,4,4,3,No,Travel_Rarely,11,3,3,1,No,0,0.02,Low Risk
+EMP-00333,40,Human Resources,Human Resources,Female,Married,5018,5,16,13,14,10,3,2,1,2,No,Travel_Rarely,2,5,2,4,No,0,0.18,Low Risk
+EMP-00334,19,Research & Development,Manager,Male,Married,6192,5,37,7,2,23,2,1,3,3,No,Travel_Frequently,21,8,2,1,Yes,1,0.74,High Risk
+EMP-00335,44,Human Resources,Manager,Male,Single,3015,5,22,8,5,34,6,1,2,3,No,Travel_Rarely,4,6,1,4,Yes,1,0.7,High Risk
+EMP-00336,59,Research & Development,Healthcare Representative,Female,Single,10850,2,29,7,13,22,0,3,2,1,No,Travel_Rarely,13,1,0,3,Yes,1,0.73,High Risk
+EMP-00337,19,Sales,Human Resources,Male,Divorced,4380,5,20,12,8,31,1,4,4,4,No,Travel_Frequently,7,5,0,4,No,0,0.1,Low Risk
+EMP-00338,43,Research & Development,Research Director,Female,Single,4770,5,9,16,14,22,6,4,1,1,Yes,Travel_Rarely,6,4,3,4,No,0,0.17,Low Risk
+EMP-00339,34,Research & Development,Sales Representative,Female,Single,6829,2,12,18,7,33,2,1,1,1,Yes,Travel_Rarely,3,5,3,1,No,0,0.18,Low Risk
+EMP-00340,57,Sales,Sales Representative,Male,Divorced,2613,5,11,6,14,18,6,3,3,2,No,Travel_Rarely,9,7,2,3,No,0,0.1,Low Risk
+EMP-00341,50,Research & Development,Manager,Male,Divorced,14147,4,8,16,14,1,4,2,2,2,No,Travel_Rarely,14,7,3,3,Yes,1,0.65,High Risk
+EMP-00342,26,Sales,Healthcare Representative,Male,Married,16545,5,3,0,12,1,1,2,3,3,No,Travel_Rarely,20,2,1,3,Yes,1,0.65,High Risk
+EMP-00343,56,Research & Development,Manufacturing Director,Male,Married,19263,5,38,4,9,14,4,2,3,3,No,Travel_Rarely,11,8,1,2,No,0,0.12,Low Risk
+EMP-00344,46,Research & Development,Laboratory Technician,Male,Single,6372,2,23,5,3,20,2,4,3,3,Yes,Non-Travel,5,5,3,4,Yes,1,0.79,High Risk
+EMP-00345,59,Research & Development,Laboratory Technician,Male,Single,11538,4,33,1,14,34,0,3,1,2,No,Non-Travel,14,6,3,1,No,0,0.16,Low Risk
+EMP-00346,43,Research & Development,Manager,Male,Married,1148,3,38,15,1,4,6,1,2,3,Yes,Travel_Frequently,19,8,3,2,Yes,1,0.82,High Risk
+EMP-00347,52,Research & Development,Manufacturing Director,Male,Single,2754,1,4,4,12,26,6,4,3,3,No,Travel_Rarely,8,6,3,1,No,0,0.08,Low Risk
+EMP-00348,42,Research & Development,Manager,Female,Married,8378,4,14,4,7,23,4,4,2,2,No,Travel_Frequently,27,9,3,2,No,0,0.12,Low Risk
+EMP-00349,41,Research & Development,Laboratory Technician,Male,Divorced,14591,3,3,11,7,6,6,2,2,4,No,Travel_Rarely,7,8,1,3,No,0,0.12,Low Risk
+EMP-00350,30,Research & Development,Manufacturing Director,Male,Divorced,10371,4,38,2,13,5,2,3,3,1,No,Travel_Rarely,27,0,0,2,No,0,0.05,Low Risk
+EMP-00351,24,Sales,Human Resources,Male,Single,13779,3,7,15,11,32,1,3,3,2,Yes,Travel_Rarely,27,0,1,3,No,0,0.13,Low Risk
+EMP-00352,53,Research & Development,Healthcare Representative,Female,Married,10795,3,23,5,10,16,0,2,4,3,No,Travel_Rarely,7,2,1,2,No,0,0.11,Low Risk
+EMP-00353,37,Sales,Sales Representative,Male,Married,6692,4,27,14,5,29,4,2,1,1,Yes,Travel_Rarely,24,8,3,1,Yes,1,0.79,High Risk
+EMP-00354,18,Research & Development,Research Scientist,Female,Divorced,5218,2,26,14,13,7,6,2,2,2,Yes,Travel_Rarely,23,0,0,1,Yes,1,0.76,High Risk
+EMP-00355,25,Research & Development,Healthcare Representative,Male,Single,5803,4,0,15,7,39,2,4,3,1,Yes,Non-Travel,3,0,3,2,No,0,0.07,Low Risk
+EMP-00356,33,Research & Development,Human Resources,Female,Single,19761,4,33,19,8,6,0,4,3,1,No,Travel_Rarely,3,4,1,4,No,0,0.07,Low Risk
+EMP-00357,31,Research & Development,Laboratory Technician,Male,Single,12672,3,16,12,12,5,0,4,2,4,Yes,Non-Travel,18,7,0,4,No,0,0.14,Low Risk
+EMP-00358,29,Human Resources,Human Resources,Male,Married,4182,1,36,11,0,3,3,1,3,3,No,Travel_Rarely,13,1,2,2,No,0,0.07,Low Risk
+EMP-00359,40,Research & Development,Manager,Male,Single,12009,3,37,9,8,0,0,1,4,2,No,Travel_Rarely,1,3,3,4,Yes,1,0.71,High Risk
+EMP-00360,32,Human Resources,Manufacturing Director,Male,Divorced,15328,5,25,13,1,14,2,3,2,3,No,Travel_Rarely,5,5,2,1,No,0,0.07,Low Risk
+EMP-00361,45,Research & Development,Sales Representative,Male,Married,3586,4,23,1,13,30,1,2,3,4,Yes,Travel_Rarely,28,0,2,4,Yes,1,0.82,High Risk
+EMP-00362,51,Sales,Research Director,Male,Single,3648,4,38,2,12,24,5,2,2,4,Yes,Travel_Rarely,4,3,2,2,No,0,0.14,Low Risk
+EMP-00363,19,Sales,Manager,Female,Married,8313,2,20,8,0,32,3,4,3,2,No,Travel_Rarely,16,3,2,4,No,0,0.03,Low Risk
+EMP-00364,49,Research & Development,Healthcare Representative,Female,Single,19101,3,29,10,7,34,2,1,3,2,No,Travel_Rarely,15,8,0,2,No,0,0.1,Low Risk
+EMP-00365,40,Sales,Manager,Male,Divorced,13544,2,12,10,7,4,2,2,1,4,Yes,Travel_Rarely,29,8,3,1,Yes,1,0.88,High Risk
+EMP-00366,39,Research & Development,Healthcare Representative,Male,Divorced,8407,4,36,9,10,4,2,3,2,2,No,Travel_Frequently,27,5,0,3,No,0,0.13,Low Risk
+EMP-00367,42,Research & Development,Research Director,Male,Divorced,18254,3,2,13,3,35,4,2,1,1,No,Travel_Rarely,18,7,3,1,No,0,0.12,Low Risk
+EMP-00368,39,Research & Development,Sales Executive,Female,Divorced,16234,3,31,8,7,16,6,4,3,1,No,Travel_Rarely,17,9,3,1,No,0,0.06,Low Risk
+EMP-00369,39,Research & Development,Sales Representative,Male,Single,16012,5,34,19,6,13,4,4,2,4,No,Travel_Frequently,14,3,3,2,Yes,1,0.74,High Risk
+EMP-00370,59,Research & Development,Research Scientist,Female,Single,10735,5,18,9,12,28,1,1,2,3,No,Travel_Rarely,14,9,0,1,Yes,1,0.73,High Risk
+EMP-00371,23,Research & Development,Human Resources,Male,Married,14425,1,13,8,1,7,2,3,4,2,No,Travel_Frequently,19,7,1,1,No,0,0.05,Low Risk
+EMP-00372,32,Research & Development,Sales Executive,Male,Divorced,16698,5,21,4,4,33,6,3,4,2,No,Travel_Frequently,29,2,2,4,No,0,0.03,Low Risk
+EMP-00373,54,Research & Development,Manager,Female,Single,16321,3,16,7,13,39,4,2,3,1,No,Non-Travel,6,1,1,2,No,0,0.17,Low Risk
+EMP-00374,50,Research & Development,Human Resources,Female,Single,13646,5,3,10,9,0,4,3,3,2,No,Travel_Rarely,13,5,1,4,No,0,0.07,Low Risk
+EMP-00375,25,Sales,Sales Executive,Male,Divorced,5893,1,39,0,3,28,4,2,3,3,No,Travel_Rarely,18,4,1,2,No,0,0.1,Low Risk
+EMP-00376,22,Human Resources,Manufacturing Director,Male,Single,10476,4,18,9,2,35,1,2,3,2,No,Travel_Rarely,26,7,2,4,No,0,0.02,Low Risk
+EMP-00377,56,Research & Development,Manufacturing Director,Female,Married,18270,5,36,0,0,36,1,1,4,2,Yes,Travel_Rarely,15,0,1,4,No,0,0.11,Low Risk
+EMP-00378,21,Research & Development,Human Resources,Male,Married,19642,3,1,6,4,28,2,3,2,1,Yes,Travel_Rarely,29,9,2,3,No,0,0.16,Low Risk
+EMP-00379,23,Sales,Healthcare Representative,Female,Single,5382,4,14,13,9,4,3,4,1,2,No,Travel_Rarely,23,2,2,1,No,0,0.16,Low Risk
+EMP-00380,49,Research & Development,Healthcare Representative,Male,Single,2785,3,1,4,7,31,2,2,2,4,No,Travel_Frequently,27,6,2,4,No,0,0.17,Low Risk
+EMP-00381,47,Sales,Manager,Female,Divorced,14030,4,10,16,11,23,4,2,2,4,No,Travel_Rarely,7,9,3,3,No,0,0.16,Low Risk
+EMP-00382,52,Sales,Sales Executive,Female,Married,12735,3,22,5,8,18,5,2,4,3,No,Travel_Frequently,27,3,3,4,Yes,1,0.75,High Risk
+EMP-00383,57,Research & Development,Sales Executive,Male,Divorced,17679,5,9,15,6,11,6,3,2,3,No,Travel_Frequently,19,9,1,4,Yes,1,0.72,High Risk
+EMP-00384,33,Research & Development,Human Resources,Female,Married,11245,5,2,10,11,0,4,3,2,3,Yes,Travel_Rarely,17,4,3,3,Yes,1,0.8,High Risk
+EMP-00385,30,Research & Development,Laboratory Technician,Male,Single,3597,1,4,9,10,6,0,3,3,3,No,Travel_Rarely,9,7,2,3,Yes,1,0.6,Medium Risk
+EMP-00386,59,Human Resources,Manufacturing Director,Male,Married,18064,4,2,14,0,16,5,2,1,1,No,Travel_Rarely,11,0,3,3,Yes,1,0.76,High Risk
+EMP-00387,47,Research & Development,Sales Executive,Male,Married,1324,1,37,6,0,33,5,4,2,2,No,Non-Travel,5,0,2,1,No,0,0.11,Low Risk
+EMP-00388,36,Research & Development,Human Resources,Male,Single,16160,2,12,1,14,6,6,4,2,1,No,Travel_Rarely,2,6,0,1,No,0,0.09,Low Risk
+EMP-00389,34,Sales,Research Director,Female,Divorced,13614,5,18,11,0,16,2,3,1,3,Yes,Travel_Rarely,15,8,3,4,No,0,0.1,Low Risk
+EMP-00390,36,Research & Development,Research Scientist,Male,Single,1986,4,39,18,1,2,4,4,3,2,No,Travel_Rarely,24,3,1,1,No,0,0.09,Low Risk
+EMP-00391,45,Research & Development,Research Director,Male,Single,1760,1,34,11,0,28,4,2,4,4,No,Non-Travel,12,7,0,3,No,0,0.13,Low Risk
+EMP-00392,43,Human Resources,Sales Representative,Male,Single,12885,1,23,15,3,21,3,3,4,1,Yes,Travel_Frequently,10,9,0,2,Yes,1,0.75,High Risk
+EMP-00393,54,Research & Development,Manager,Male,Married,10228,2,23,5,9,37,0,3,2,2,No,Travel_Rarely,10,6,3,1,Yes,1,0.72,High Risk
+EMP-00394,43,Research & Development,Sales Executive,Male,Married,18290,1,16,2,8,28,2,2,3,4,No,Travel_Rarely,20,1,3,3,No,0,0.12,Low Risk
+EMP-00395,40,Sales,Sales Representative,Female,Married,6499,3,39,1,11,4,1,3,4,4,No,Travel_Rarely,11,4,1,3,No,0,0.1,Low Risk
+EMP-00396,26,Research & Development,Sales Representative,Female,Married,1364,5,9,19,3,29,2,2,4,3,No,Travel_Rarely,10,8,0,3,No,0,0.13,Low Risk
+EMP-00397,29,Research & Development,Human Resources,Female,Divorced,9027,1,1,4,12,22,5,3,4,4,No,Travel_Frequently,28,8,2,3,No,0,0.05,Low Risk
+EMP-00398,18,Sales,Sales Executive,Male,Single,14532,1,22,10,3,20,2,4,4,4,No,Travel_Frequently,7,2,3,4,No,0,0.1,Low Risk
+EMP-00399,18,Sales,Research Scientist,Male,Single,15408,2,5,2,6,25,3,3,4,3,Yes,Travel_Frequently,14,2,0,3,No,0,0.11,Low Risk
+EMP-00400,51,Research & Development,Human Resources,Male,Single,17105,3,1,2,13,20,2,3,2,2,No,Travel_Rarely,13,1,0,3,No,0,0.08,Low Risk
+EMP-00401,49,Sales,Human Resources,Male,Single,8939,1,20,4,10,19,3,3,4,2,Yes,Travel_Rarely,5,6,2,4,No,0,0.18,Low Risk
+EMP-00402,42,Human Resources,Manager,Male,Married,14936,5,34,10,8,22,5,1,2,3,No,Travel_Rarely,29,5,0,1,Yes,1,0.85,High Risk
+EMP-00403,57,Research & Development,Manager,Male,Married,10261,5,28,2,6,3,3,4,1,1,No,Travel_Rarely,19,4,3,2,No,0,0.16,Low Risk
+EMP-00404,18,Sales,Manufacturing Director,Male,Divorced,16863,1,6,12,0,20,6,2,1,3,No,Travel_Rarely,10,6,2,4,No,0,0.03,Low Risk
+EMP-00405,33,Research & Development,Manufacturing Director,Female,Single,13561,3,28,7,0,20,6,1,3,2,No,Travel_Frequently,8,3,3,4,No,0,0.06,Low Risk
+EMP-00406,56,Research & Development,Healthcare Representative,Male,Single,11447,5,36,19,3,0,4,4,2,1,Yes,Travel_Rarely,18,4,1,1,No,0,0.15,Low Risk
+EMP-00407,22,Research & Development,Laboratory Technician,Male,Married,15172,5,22,9,3,14,1,3,3,3,No,Travel_Rarely,1,8,0,1,No,0,0.07,Low Risk
+EMP-00408,39,Sales,Sales Executive,Male,Single,12878,3,32,1,0,16,5,3,1,2,No,Travel_Rarely,5,8,3,3,No,0,0.07,Low Risk
+EMP-00409,46,Sales,Sales Executive,Male,Married,13411,3,7,3,5,13,3,2,1,2,No,Travel_Rarely,11,3,3,1,Yes,1,0.87,High Risk
+EMP-00410,20,Research & Development,Sales Representative,Female,Divorced,6448,1,11,17,9,18,0,2,1,2,No,Travel_Rarely,20,5,1,2,No,0,0.16,Low Risk
+EMP-00411,29,Research & Development,Sales Executive,Male,Married,3107,4,9,18,1,33,5,4,1,4,No,Travel_Rarely,11,1,0,4,No,0,0.13,Low Risk
+EMP-00412,43,Research & Development,Sales Executive,Male,Married,8928,2,14,3,10,5,0,4,4,4,No,Travel_Rarely,16,2,3,2,Yes,1,0.76,High Risk
+EMP-00413,33,Research & Development,Laboratory Technician,Male,Married,16234,4,23,19,4,5,1,2,1,1,No,Travel_Rarely,10,8,2,3,Yes,1,0.78,High Risk
+EMP-00414,54,Research & Development,Manufacturing Director,Male,Single,17310,4,25,8,7,4,3,4,4,1,No,Travel_Rarely,15,5,3,2,No,0,0.06,Low Risk
+EMP-00415,39,Sales,Manufacturing Director,Male,Married,14528,5,38,15,14,6,5,2,4,1,No,Travel_Frequently,7,7,3,3,Yes,1,0.82,High Risk
+EMP-00416,46,Research & Development,Research Scientist,Female,Single,14313,3,2,5,2,32,5,3,3,4,No,Travel_Frequently,15,4,3,2,Yes,1,0.7,High Risk
+EMP-00417,31,Human Resources,Sales Executive,Female,Single,2559,5,1,3,8,12,1,2,4,1,No,Travel_Rarely,29,1,3,4,No,0,0.06,Low Risk
+EMP-00418,45,Research & Development,Laboratory Technician,Female,Married,19125,2,5,8,6,0,4,1,3,2,Yes,Travel_Frequently,25,6,0,2,No,0,0.17,Low Risk
+EMP-00419,22,Research & Development,Manufacturing Director,Male,Divorced,16167,1,20,12,8,12,0,2,4,2,Yes,Travel_Rarely,16,5,3,1,No,0,0.23,Low Risk
+EMP-00420,47,Sales,Laboratory Technician,Female,Married,16343,2,8,8,0,26,5,2,4,1,No,Travel_Frequently,6,1,1,2,No,0,0.11,Low Risk
+EMP-00421,22,Sales,Research Director,Male,Married,6830,5,9,5,4,6,2,1,1,1,Yes,Travel_Rarely,11,5,3,4,No,0,0.19,Low Risk
+EMP-00422,29,Research & Development,Sales Executive,Male,Divorced,8523,5,35,18,11,2,0,1,2,4,Yes,Travel_Rarely,17,7,2,3,Yes,1,0.76,High Risk
+EMP-00423,33,Research & Development,Research Scientist,Female,Divorced,18009,5,2,13,12,24,3,1,4,2,No,Travel_Rarely,15,0,2,2,No,0,0.09,Low Risk
+EMP-00424,43,Research & Development,Sales Representative,Male,Married,19074,5,23,14,2,32,1,1,2,3,Yes,Travel_Rarely,16,3,3,2,Yes,1,0.79,High Risk
+EMP-00425,43,Research & Development,Manufacturing Director,Male,Single,16524,4,21,2,3,39,0,2,2,3,No,Travel_Frequently,24,0,3,1,Yes,1,0.81,High Risk
+EMP-00426,38,Research & Development,Research Director,Female,Divorced,14285,1,13,4,3,16,2,4,2,4,No,Travel_Frequently,2,1,1,3,No,0,0.1,Low Risk
+EMP-00427,56,Sales,Laboratory Technician,Male,Single,11973,4,26,17,10,13,6,1,4,4,No,Non-Travel,4,0,1,3,Yes,1,0.66,High Risk
+EMP-00428,53,Research & Development,Manager,Male,Married,4006,5,32,13,11,36,2,3,2,4,Yes,Travel_Rarely,19,5,0,3,No,0,0.13,Low Risk
+EMP-00429,50,Sales,Human Resources,Male,Single,5302,3,21,15,6,22,1,2,4,2,No,Travel_Rarely,6,5,0,4,No,0,0.05,Low Risk
+EMP-00430,47,Sales,Sales Executive,Female,Married,18472,4,28,13,9,23,1,4,1,1,No,Travel_Rarely,18,0,2,4,Yes,1,0.79,High Risk
+EMP-00431,54,Research & Development,Sales Executive,Female,Single,5611,5,18,8,10,28,6,3,4,1,No,Travel_Rarely,21,3,3,1,No,0,0.1,Low Risk
+EMP-00432,40,Research & Development,Research Director,Female,Married,10372,5,18,14,7,37,0,2,3,4,No,Travel_Rarely,11,3,3,2,No,0,0.11,Low Risk
+EMP-00433,27,Research & Development,Laboratory Technician,Male,Married,15080,1,5,6,10,26,3,2,1,2,Yes,Travel_Rarely,9,7,1,4,Yes,1,0.81,High Risk
+EMP-00434,22,Sales,Healthcare Representative,Male,Single,16082,2,18,13,9,37,4,3,2,3,No,Travel_Rarely,3,5,1,3,No,0,0.07,Low Risk
+EMP-00435,53,Sales,Sales Executive,Male,Married,15641,4,12,5,4,39,2,1,2,4,Yes,Travel_Rarely,2,1,0,2,Yes,1,0.83,High Risk
+EMP-00436,51,Sales,Healthcare Representative,Male,Divorced,11093,4,25,14,12,22,1,1,3,2,No,Travel_Rarely,18,4,0,2,No,0,0.11,Low Risk
+EMP-00437,48,Sales,Manager,Male,Divorced,9378,4,21,19,12,30,4,3,1,4,No,Travel_Rarely,15,3,2,2,No,0,0.12,Low Risk
+EMP-00438,27,Research & Development,Research Director,Male,Single,2597,5,20,7,11,35,4,4,3,2,No,Travel_Frequently,25,9,1,1,No,0,0.06,Low Risk
+EMP-00439,36,Sales,Laboratory Technician,Male,Married,12600,1,35,1,9,16,4,1,2,2,No,Travel_Rarely,22,3,3,4,No,0,0.13,Low Risk
+EMP-00440,49,Research & Development,Laboratory Technician,Female,Married,4747,5,1,7,6,36,3,2,4,4,No,Non-Travel,18,7,1,4,No,0,0.07,Low Risk
+EMP-00441,18,Sales,Human Resources,Male,Married,14879,5,29,0,2,2,1,2,2,1,No,Travel_Rarely,19,4,1,2,Yes,1,0.65,High Risk
+EMP-00442,22,Sales,Manufacturing Director,Male,Single,14017,3,26,16,2,35,2,4,3,4,No,Non-Travel,15,2,1,1,Yes,1,0.67,High Risk
+EMP-00443,21,Sales,Manufacturing Director,Male,Married,19964,1,6,18,2,4,1,2,4,1,No,Travel_Rarely,17,9,0,1,No,0,0.08,Low Risk
+EMP-00444,33,Research & Development,Sales Representative,Female,Divorced,8432,4,19,4,11,14,0,1,4,1,No,Travel_Rarely,18,3,3,4,No,0,0.07,Low Risk
+EMP-00445,41,Research & Development,Research Scientist,Female,Married,19890,2,30,19,3,5,2,4,2,3,No,Travel_Rarely,18,0,3,4,No,0,0.14,Low Risk
+EMP-00446,33,Research & Development,Research Director,Female,Married,5725,4,22,15,5,9,1,1,4,2,No,Travel_Frequently,11,5,0,1,No,0,0.09,Low Risk
+EMP-00447,19,Research & Development,Manager,Female,Married,11437,5,12,6,14,31,2,4,1,4,No,Travel_Rarely,18,9,0,3,No,0,0.08,Low Risk
+EMP-00448,45,Research & Development,Laboratory Technician,Male,Single,14269,1,16,6,4,22,0,3,2,2,No,Travel_Rarely,23,3,3,1,Yes,1,0.81,High Risk
+EMP-00449,49,Sales,Human Resources,Male,Married,14092,1,3,17,7,16,5,2,2,3,Yes,Non-Travel,3,5,2,3,No,0,0.18,Low Risk
+EMP-00450,44,Sales,Healthcare Representative,Male,Married,8002,1,13,17,13,19,2,4,1,1,No,Travel_Rarely,13,1,1,4,Yes,1,0.77,High Risk
+EMP-00451,37,Research & Development,Research Director,Male,Single,7131,3,19,1,13,14,5,3,2,4,Yes,Travel_Rarely,14,4,3,1,Yes,1,0.76,High Risk
+EMP-00452,41,Research & Development,Sales Representative,Male,Divorced,14261,4,12,14,11,21,4,1,3,2,No,Travel_Rarely,27,8,0,1,Yes,1,0.8,High Risk
+EMP-00453,29,Sales,Research Director,Male,Single,13612,3,2,13,12,5,6,3,3,3,No,Travel_Rarely,4,7,3,1,No,0,0.08,Low Risk
+EMP-00454,52,Human Resources,Sales Representative,Female,Divorced,5537,2,25,17,4,3,3,1,2,1,No,Travel_Rarely,18,2,1,1,No,0,0.23,Low Risk
+EMP-00455,50,Research & Development,Laboratory Technician,Female,Married,14091,5,25,8,10,22,0,4,1,1,No,Travel_Rarely,5,0,3,2,Yes,1,0.86,High Risk
+EMP-00456,50,Sales,Research Scientist,Female,Single,3335,3,17,13,11,18,2,4,4,2,No,Non-Travel,14,9,0,2,No,0,0.14,Low Risk
+EMP-00457,54,Research & Development,Sales Representative,Female,Married,5321,3,31,4,4,30,0,2,1,1,No,Travel_Frequently,25,2,2,4,No,0,0.2,Low Risk
+EMP-00458,29,Research & Development,Laboratory Technician,Female,Married,14254,5,13,10,13,2,4,2,3,3,No,Travel_Rarely,12,7,0,4,No,0,0.05,Low Risk
+EMP-00459,20,Research & Development,Laboratory Technician,Male,Single,1559,1,2,7,9,27,5,4,2,1,No,Travel_Rarely,25,2,2,1,No,0,0.09,Low Risk
+EMP-00460,18,Research & Development,Research Scientist,Male,Married,1713,5,0,4,1,2,3,1,1,4,No,Non-Travel,7,4,1,2,Yes,1,0.78,High Risk
+EMP-00461,50,Sales,Manufacturing Director,Female,Married,5593,4,25,10,11,13,0,1,4,4,Yes,Travel_Frequently,12,1,0,4,Yes,1,0.69,High Risk
+EMP-00462,57,Research & Development,Research Director,Female,Married,16184,5,23,4,10,17,5,4,4,2,No,Non-Travel,8,0,3,3,No,0,0.16,Low Risk
+EMP-00463,27,Research & Development,Sales Executive,Male,Single,16261,1,34,16,10,26,4,1,4,3,No,Travel_Rarely,29,9,0,2,Yes,1,0.78,High Risk
+EMP-00464,46,Research & Development,Sales Executive,Female,Married,1256,5,13,3,4,9,4,4,4,1,No,Travel_Frequently,21,4,0,2,No,0,0.06,Low Risk
+EMP-00465,30,Research & Development,Healthcare Representative,Male,Single,15574,3,2,14,14,14,4,2,1,1,No,Travel_Frequently,21,4,1,2,Yes,1,0.77,High Risk
+EMP-00466,29,Sales,Healthcare Representative,Male,Married,1037,2,12,18,11,18,6,1,4,1,No,Travel_Rarely,28,5,2,1,No,0,0.06,Low Risk
+EMP-00467,48,Research & Development,Sales Executive,Female,Single,11264,3,13,1,6,8,5,2,3,4,No,Travel_Rarely,3,1,2,3,Yes,1,0.85,High Risk
+EMP-00468,19,Sales,Manager,Male,Divorced,13697,2,20,16,1,3,2,3,4,3,No,Travel_Rarely,22,8,3,1,No,0,0.07,Low Risk
+EMP-00469,52,Research & Development,Sales Executive,Male,Married,9652,5,25,11,13,14,1,2,3,1,No,Travel_Rarely,1,1,0,4,Yes,1,0.76,High Risk
+EMP-00470,40,Research & Development,Healthcare Representative,Male,Married,16930,4,2,16,12,7,0,3,1,2,No,Travel_Frequently,3,1,1,3,No,0,0.21,Low Risk
+EMP-00471,34,Sales,Human Resources,Female,Married,2832,5,39,9,5,0,6,2,3,3,Yes,Travel_Frequently,11,4,2,1,Yes,1,0.88,High Risk
+EMP-00472,43,Research & Development,Healthcare Representative,Male,Single,16517,1,3,17,6,6,1,2,1,3,No,Travel_Frequently,18,8,3,2,No,0,0.16,Low Risk
+EMP-00473,25,Sales,Manager,Female,Single,6167,5,35,18,4,30,4,1,4,1,Yes,Travel_Frequently,7,3,2,3,No,0,0.19,Low Risk
+EMP-00474,46,Sales,Research Director,Male,Divorced,1432,2,0,17,8,17,1,2,2,4,Yes,Travel_Rarely,9,5,3,2,Yes,1,0.85,High Risk
+EMP-00475,43,Research & Development,Sales Executive,Male,Divorced,5151,3,39,12,13,11,5,4,3,3,Yes,Travel_Rarely,4,1,2,4,Yes,1,0.8,High Risk
+EMP-00476,27,Research & Development,Research Scientist,Female,Single,15912,4,32,13,3,29,4,1,3,2,Yes,Travel_Frequently,23,3,3,3,No,0,0.16,Low Risk
+EMP-00477,43,Human Resources,Human Resources,Male,Married,7411,5,6,15,13,32,6,1,2,3,No,Travel_Rarely,24,8,2,4,Yes,1,0.81,High Risk
+EMP-00478,51,Research & Development,Laboratory Technician,Female,Married,19135,5,10,17,13,6,4,1,1,4,No,Travel_Rarely,10,1,2,4,No,0,0.14,Low Risk
+EMP-00479,58,Sales,Manager,Male,Married,1256,3,26,17,12,27,3,2,1,2,No,Travel_Rarely,18,0,0,4,Yes,1,0.76,High Risk
+EMP-00480,24,Research & Development,Healthcare Representative,Female,Single,1671,4,13,15,9,2,3,1,4,4,No,Travel_Rarely,23,3,3,3,No,0,0.11,Low Risk
+EMP-00481,21,Sales,Research Scientist,Male,Single,1489,5,21,16,14,5,6,3,3,1,No,Travel_Rarely,16,3,3,4,No,0,0.19,Low Risk
+EMP-00482,28,Human Resources,Sales Representative,Male,Single,7889,5,15,6,0,30,5,3,1,3,No,Travel_Rarely,29,0,0,1,Yes,1,0.73,High Risk
+EMP-00483,46,Research & Development,Manufacturing Director,Male,Divorced,12906,2,11,11,13,37,5,2,4,2,No,Travel_Rarely,12,3,0,1,No,0,0.12,Low Risk
+EMP-00484,53,Research & Development,Sales Executive,Male,Married,19480,2,9,1,7,14,1,1,1,4,No,Non-Travel,19,2,2,4,Yes,1,0.81,High Risk
+EMP-00485,42,Sales,Manufacturing Director,Female,Married,19066,1,23,9,14,6,6,4,2,1,No,Travel_Frequently,24,1,2,2,Yes,1,0.76,High Risk
+EMP-00486,38,Research & Development,Manager,Male,Divorced,13603,3,17,4,7,29,0,4,2,2,Yes,Travel_Frequently,22,9,2,4,Yes,1,0.8,High Risk
+EMP-00487,53,Research & Development,Sales Representative,Male,Married,3460,4,21,2,6,26,6,3,2,3,Yes,Travel_Rarely,3,3,0,4,No,0,0.2,Low Risk
+EMP-00488,27,Research & Development,Sales Representative,Male,Divorced,5529,5,8,18,7,16,1,2,4,3,No,Travel_Frequently,8,7,2,2,No,0,0.09,Low Risk
+EMP-00489,54,Sales,Sales Representative,Male,Married,2975,5,16,12,1,17,5,2,3,4,No,Travel_Frequently,27,6,0,3,Yes,1,0.77,High Risk
+EMP-00490,26,Sales,Laboratory Technician,Female,Single,4216,1,37,11,2,21,0,2,2,2,Yes,Travel_Rarely,29,8,2,3,No,0,0.2,Low Risk
+EMP-00491,41,Human Resources,Manager,Male,Divorced,15267,5,39,2,8,25,6,2,2,1,Yes,Non-Travel,19,7,0,4,Yes,1,0.77,High Risk
+EMP-00492,52,Research & Development,Research Director,Female,Married,10581,3,12,5,0,26,1,2,1,1,Yes,Travel_Rarely,9,0,3,1,Yes,1,0.77,High Risk
+EMP-00493,52,Research & Development,Manufacturing Director,Female,Single,5515,1,36,13,7,39,2,1,2,1,No,Non-Travel,27,1,1,1,Yes,1,0.83,High Risk
+EMP-00494,53,Sales,Research Director,Female,Single,13048,3,5,3,7,23,2,1,3,4,No,Travel_Rarely,19,1,2,1,No,0,0.12,Low Risk
+EMP-00495,35,Human Resources,Research Scientist,Male,Single,10776,1,20,12,6,7,0,1,4,1,No,Travel_Rarely,17,7,2,4,No,0,0.06,Low Risk
+EMP-00496,56,Sales,Human Resources,Female,Married,3963,5,35,18,12,20,3,4,2,2,Yes,Travel_Rarely,13,3,0,1,Yes,1,0.85,High Risk
+EMP-00497,49,Research & Development,Human Resources,Female,Divorced,7786,1,6,17,13,28,0,1,4,4,No,Travel_Rarely,2,8,3,1,No,0,0.12,Low Risk
+EMP-00498,41,Research & Development,Research Director,Female,Divorced,14866,2,35,2,10,20,1,2,4,3,Yes,Travel_Rarely,4,1,3,3,Yes,1,0.76,High Risk
+EMP-00499,40,Sales,Sales Executive,Male,Divorced,7200,4,24,19,4,2,4,2,3,4,No,Non-Travel,29,3,2,4,No,0,0.1,Low Risk
+EMP-00500,49,Research & Development,Research Scientist,Female,Single,18360,5,10,5,3,30,2,4,1,4,Yes,Non-Travel,11,0,0,3,Yes,1,0.77,High Risk
+EMP-00501,54,Sales,Manager,Female,Married,8345,4,13,15,9,26,4,4,1,4,No,Non-Travel,2,2,0,2,No,0,0.14,Low Risk
+EMP-00502,29,Sales,Healthcare Representative,Female,Single,1045,5,28,19,9,26,2,3,4,2,No,Travel_Rarely,4,5,1,3,No,0,0.05,Low Risk
+EMP-00503,30,Research & Development,Human Resources,Male,Divorced,2193,4,9,2,12,8,1,4,2,3,No,Non-Travel,4,8,3,4,Yes,1,0.68,High Risk
+EMP-00504,40,Research & Development,Healthcare Representative,Male,Married,5512,2,4,11,14,32,2,3,4,3,No,Travel_Rarely,20,0,1,1,No,0,0.1,Low Risk
+EMP-00505,42,Research & Development,Research Scientist,Female,Married,17630,4,7,18,9,32,0,1,1,4,No,Travel_Frequently,1,4,3,4,Yes,1,0.77,High Risk
+EMP-00506,52,Research & Development,Manufacturing Director,Male,Married,9983,1,4,18,13,25,4,2,2,4,Yes,Travel_Rarely,25,1,2,3,No,0,0.15,Low Risk
+EMP-00507,58,Sales,Human Resources,Female,Married,1636,4,23,3,9,27,5,3,1,4,No,Travel_Rarely,26,6,2,4,Yes,1,0.81,High Risk
+EMP-00508,47,Sales,Sales Executive,Male,Single,4775,5,39,0,5,30,4,3,3,2,No,Non-Travel,11,3,0,4,No,0,0.09,Low Risk
+EMP-00509,34,Sales,Sales Executive,Male,Divorced,3421,3,25,1,11,0,1,3,1,2,No,Non-Travel,23,4,0,3,No,0,0.13,Low Risk
+EMP-00510,37,Sales,Sales Representative,Male,Divorced,14025,4,5,12,10,19,5,4,2,1,No,Travel_Rarely,2,7,0,3,No,0,0.06,Low Risk
+EMP-00511,42,Sales,Laboratory Technician,Male,Single,10280,4,15,12,0,11,4,4,2,3,No,Travel_Frequently,19,1,3,2,No,0,0.08,Low Risk
+EMP-00512,39,Research & Development,Research Scientist,Female,Married,5183,4,35,1,12,16,6,4,4,1,No,Travel_Rarely,29,2,0,2,No,0,0.08,Low Risk
+EMP-00513,30,Sales,Human Resources,Female,Divorced,12351,5,11,18,4,14,1,3,2,1,Yes,Travel_Frequently,8,4,2,3,Yes,1,0.74,High Risk
+EMP-00514,36,Sales,Laboratory Technician,Female,Single,18096,4,10,15,13,33,6,1,3,4,No,Travel_Rarely,23,9,1,4,No,0,0.07,Low Risk
+EMP-00515,53,Research & Development,Research Scientist,Male,Married,6323,5,2,11,3,15,3,2,1,2,Yes,Travel_Rarely,20,3,2,3,Yes,1,0.79,High Risk
+EMP-00516,29,Research & Development,Research Director,Female,Single,13888,5,36,0,3,3,0,4,4,1,No,Travel_Rarely,4,4,2,1,No,0,0.07,Low Risk
+EMP-00517,58,Sales,Manager,Female,Married,4644,3,5,8,6,7,2,1,4,1,No,Travel_Rarely,25,2,2,2,No,0,0.07,Low Risk
+EMP-00518,36,Human Resources,Manager,Male,Single,17142,1,18,16,8,33,6,4,2,1,Yes,Travel_Frequently,16,8,1,1,No,0,0.09,Low Risk
+EMP-00519,29,Research & Development,Sales Representative,Male,Married,8773,5,17,9,7,24,2,4,3,4,No,Travel_Rarely,15,7,2,4,No,0,0.07,Low Risk
+EMP-00520,26,Sales,Sales Representative,Female,Single,11778,2,15,17,10,14,2,3,4,4,No,Travel_Rarely,5,5,3,1,No,0,0.07,Low Risk
+EMP-00521,24,Research & Development,Manager,Female,Married,13501,4,22,18,12,27,3,3,3,2,No,Travel_Rarely,29,0,3,3,No,0,0.08,Low Risk
+EMP-00522,45,Research & Development,Manufacturing Director,Female,Divorced,15409,2,36,6,13,8,0,4,3,1,Yes,Travel_Rarely,27,3,1,3,No,0,0.15,Low Risk
+EMP-00523,31,Research & Development,Human Resources,Male,Divorced,3108,4,8,18,11,1,4,2,1,1,No,Travel_Rarely,5,6,3,3,No,0,0.17,Low Risk
+EMP-00524,48,Research & Development,Manager,Female,Divorced,4614,3,2,14,7,16,6,4,1,2,No,Travel_Rarely,15,9,0,1,Yes,1,0.74,High Risk
+EMP-00525,36,Research & Development,Manufacturing Director,Male,Married,11251,5,7,8,4,9,4,2,1,2,No,Travel_Rarely,23,4,3,1,No,0,0.11,Low Risk
+EMP-00526,33,Research & Development,Laboratory Technician,Male,Single,12678,1,37,9,5,8,0,1,3,2,No,Travel_Rarely,17,3,2,1,No,0,0.08,Low Risk
+EMP-00527,22,Research & Development,Manufacturing Director,Male,Single,15367,5,3,19,1,30,5,4,1,3,Yes,Travel_Rarely,3,8,3,3,No,0,0.11,Low Risk
+EMP-00528,52,Research & Development,Laboratory Technician,Male,Divorced,5332,4,11,19,12,1,0,2,4,2,No,Travel_Frequently,18,7,0,3,No,0,0.11,Low Risk
+EMP-00529,29,Research & Development,Research Scientist,Male,Married,13002,1,30,3,10,23,2,1,4,4,No,Travel_Rarely,11,2,0,3,No,0,0.11,Low Risk
+EMP-00530,42,Research & Development,Healthcare Representative,Male,Single,16700,5,24,5,13,18,4,1,2,3,No,Travel_Rarely,26,5,0,1,Yes,1,0.87,High Risk
+EMP-00531,38,Research & Development,Research Scientist,Female,Married,14769,1,15,3,2,16,0,3,3,2,Yes,Travel_Frequently,6,3,2,1,Yes,1,0.78,High Risk
+EMP-00532,53,Sales,Manager,Female,Single,7963,4,13,4,4,9,4,1,1,4,No,Travel_Rarely,27,6,0,4,Yes,1,0.71,High Risk
+EMP-00533,40,Sales,Laboratory Technician,Male,Single,8838,3,12,8,1,27,0,3,4,2,No,Travel_Frequently,12,0,2,2,Yes,1,0.68,High Risk
+EMP-00534,33,Research & Development,Manager,Female,Divorced,13399,3,6,11,2,37,1,1,3,2,No,Travel_Rarely,22,0,0,3,No,0,0.12,Low Risk
+EMP-00535,56,Sales,Human Resources,Male,Divorced,13243,5,11,7,3,27,6,1,3,3,No,Travel_Rarely,26,5,2,1,No,0,0.14,Low Risk
+EMP-00536,59,Sales,Sales Executive,Male,Married,2845,2,36,4,5,0,2,2,1,4,No,Travel_Rarely,17,9,2,2,Yes,1,0.86,High Risk
+EMP-00537,56,Sales,Manager,Female,Divorced,14942,4,3,10,4,2,0,2,3,1,No,Travel_Rarely,14,6,2,1,No,0,0.11,Low Risk
+EMP-00538,31,Sales,Human Resources,Male,Married,17766,5,1,10,9,14,3,3,1,2,Yes,Travel_Rarely,6,8,3,1,Yes,1,0.85,High Risk
+EMP-00539,48,Human Resources,Manufacturing Director,Male,Married,5112,5,34,12,3,9,0,4,1,3,No,Travel_Frequently,10,6,0,3,No,0,0.14,Low Risk
+EMP-00540,22,Research & Development,Research Scientist,Male,Single,13780,3,2,13,12,20,1,2,1,4,No,Non-Travel,16,8,2,2,No,0,0.2,Low Risk
+EMP-00541,52,Human Resources,Manufacturing Director,Male,Single,16690,1,3,7,14,36,3,1,3,2,No,Travel_Rarely,18,9,0,1,No,0,0.07,Low Risk
+EMP-00542,40,Research & Development,Sales Executive,Female,Married,11088,4,37,17,1,14,3,3,3,1,Yes,Travel_Frequently,27,8,3,2,Yes,1,0.72,High Risk
+EMP-00543,46,Research & Development,Laboratory Technician,Male,Divorced,2509,1,11,18,11,22,0,3,1,4,No,Travel_Rarely,20,7,1,2,No,0,0.16,Low Risk
+EMP-00544,28,Sales,Human Resources,Male,Married,13404,4,18,11,10,13,1,3,3,4,No,Non-Travel,6,6,0,3,No,0,0.06,Low Risk
+EMP-00545,35,Research & Development,Healthcare Representative,Male,Single,2578,2,9,11,4,14,3,1,1,3,Yes,Travel_Frequently,19,2,0,2,No,0,0.11,Low Risk
+EMP-00546,29,Sales,Manager,Female,Single,18263,3,0,17,4,9,6,2,2,2,No,Travel_Rarely,3,2,3,4,Yes,1,0.8,High Risk
+EMP-00547,26,Research & Development,Laboratory Technician,Male,Divorced,19546,2,16,9,10,8,2,4,3,2,No,Travel_Frequently,12,4,2,4,No,0,0.14,Low Risk
+EMP-00548,27,Research & Development,Healthcare Representative,Female,Single,15106,5,15,6,6,38,5,3,3,4,Yes,Travel_Rarely,16,6,0,3,Yes,1,0.74,High Risk
+EMP-00549,34,Sales,Research Director,Male,Married,10840,3,8,17,0,4,2,1,2,2,No,Travel_Rarely,3,9,1,3,No,0,0.08,Low Risk
+EMP-00550,55,Human Resources,Manager,Male,Single,13931,5,8,11,3,24,4,2,2,4,No,Travel_Rarely,16,6,3,4,No,0,0.22,Low Risk
+EMP-00551,24,Research & Development,Manufacturing Director,Male,Single,2359,2,8,13,10,25,4,2,2,1,No,Non-Travel,4,0,2,3,Yes,1,0.69,High Risk
+EMP-00552,30,Research & Development,Research Scientist,Male,Married,5242,4,11,14,4,7,1,4,1,3,Yes,Non-Travel,25,7,0,2,No,0,0.14,Low Risk
+EMP-00553,57,Sales,Human Resources,Male,Married,17464,5,14,15,7,21,3,3,1,2,No,Travel_Frequently,20,0,0,1,Yes,1,0.76,High Risk
+EMP-00554,59,Research & Development,Sales Executive,Male,Married,3709,1,1,1,11,24,2,1,4,2,No,Non-Travel,13,3,3,3,No,0,0.13,Low Risk
+EMP-00555,26,Research & Development,Sales Executive,Female,Single,19806,4,10,17,14,11,2,2,2,3,No,Travel_Frequently,4,1,2,4,Yes,1,0.77,High Risk
+EMP-00556,44,Sales,Manufacturing Director,Male,Divorced,13791,4,10,11,11,8,5,1,4,1,No,Travel_Rarely,4,4,2,1,No,0,0.09,Low Risk
+EMP-00557,19,Sales,Sales Representative,Female,Single,18051,2,7,15,7,9,1,2,1,1,No,Travel_Rarely,7,5,3,2,No,0,0.26,Low Risk
+EMP-00558,22,Research & Development,Sales Executive,Male,Married,19880,2,31,12,0,9,6,3,3,1,Yes,Travel_Rarely,21,3,0,1,Yes,1,0.76,High Risk
+EMP-00559,46,Sales,Human Resources,Male,Divorced,4499,3,5,19,4,8,3,3,2,1,No,Travel_Rarely,12,3,0,4,No,0,0.12,Low Risk
+EMP-00560,54,Research & Development,Manufacturing Director,Male,Single,12690,3,19,16,9,25,1,4,3,1,No,Travel_Rarely,2,6,2,1,No,0,0.07,Low Risk
+EMP-00561,55,Human Resources,Laboratory Technician,Female,Divorced,9080,1,38,17,0,34,0,2,1,4,No,Travel_Rarely,16,3,2,4,No,0,0.12,Low Risk
+EMP-00562,36,Research & Development,Sales Executive,Male,Single,2189,4,34,2,0,26,2,1,2,2,No,Travel_Frequently,7,1,1,3,No,0,0.13,Low Risk
+EMP-00563,25,Sales,Manufacturing Director,Male,Married,14908,1,7,9,1,30,1,2,4,2,No,Travel_Frequently,19,3,1,3,Yes,1,0.63,High Risk
+EMP-00564,18,Research & Development,Human Resources,Male,Married,13751,1,33,0,1,18,1,1,4,2,No,Travel_Rarely,11,6,1,4,No,0,0.1,Low Risk
+EMP-00565,39,Sales,Manager,Male,Divorced,15714,2,18,5,14,37,5,4,1,4,No,Non-Travel,1,0,2,3,No,0,0.08,Low Risk
+EMP-00566,34,Sales,Manager,Male,Single,2025,1,6,2,14,5,6,2,3,3,No,Travel_Rarely,9,3,2,2,No,0,0.08,Low Risk
+EMP-00567,24,Research & Development,Sales Executive,Male,Married,1071,1,30,18,8,14,0,3,1,1,Yes,Travel_Frequently,5,5,2,1,No,0,0.2,Low Risk
+EMP-00568,42,Research & Development,Research Scientist,Male,Divorced,6546,5,17,3,3,28,4,1,3,3,Yes,Travel_Rarely,26,7,0,4,Yes,1,0.69,High Risk
+EMP-00569,21,Research & Development,Manager,Male,Married,3685,3,39,19,2,4,2,3,1,1,No,Travel_Rarely,17,7,3,4,No,0,0.11,Low Risk
+EMP-00570,53,Research & Development,Research Scientist,Female,Married,10385,3,13,2,10,13,5,4,4,1,No,Non-Travel,27,8,2,4,No,0,0.05,Low Risk
+EMP-00571,23,Sales,Laboratory Technician,Male,Single,19232,4,38,7,0,1,6,4,3,3,No,Travel_Rarely,1,4,0,2,No,0,0.08,Low Risk
+EMP-00572,48,Sales,Manufacturing Director,Male,Married,11576,3,35,7,11,22,6,1,1,2,No,Travel_Rarely,17,1,2,2,No,0,0.18,Low Risk
+EMP-00573,36,Research & Development,Healthcare Representative,Male,Single,3022,4,16,6,1,18,1,2,2,4,No,Travel_Rarely,12,2,3,2,Yes,1,0.71,High Risk
+EMP-00574,56,Research & Development,Human Resources,Female,Single,16831,5,36,1,5,23,2,3,4,3,No,Travel_Rarely,25,1,2,4,No,0,0.09,Low Risk
+EMP-00575,44,Research & Development,Manufacturing Director,Male,Married,13940,3,8,5,8,19,4,3,4,2,No,Non-Travel,13,8,0,2,No,0,0.06,Low Risk
+EMP-00576,27,Sales,Human Resources,Male,Married,18682,5,19,15,4,26,6,1,2,1,Yes,Travel_Rarely,24,5,2,3,Yes,1,0.78,High Risk
+EMP-00577,43,Research & Development,Laboratory Technician,Male,Divorced,5102,3,27,9,3,23,1,1,1,2,No,Travel_Frequently,11,0,2,1,Yes,1,0.88,High Risk
+EMP-00578,36,Sales,Research Director,Male,Divorced,18288,3,19,3,12,16,6,1,3,1,No,Travel_Rarely,13,2,2,3,No,0,0.04,Low Risk
+EMP-00579,56,Sales,Sales Executive,Male,Married,4026,5,35,12,4,24,0,4,4,1,No,Travel_Rarely,13,6,1,3,No,0,0.05,Low Risk
+EMP-00580,20,Research & Development,Human Resources,Female,Divorced,7709,1,26,9,8,30,6,4,1,2,Yes,Travel_Rarely,6,6,2,2,No,0,0.08,Low Risk
+EMP-00581,30,Sales,Human Resources,Female,Married,6969,1,7,13,11,27,2,3,2,1,Yes,Travel_Frequently,26,4,0,4,No,0,0.18,Low Risk
+EMP-00582,45,Sales,Research Scientist,Female,Single,3620,1,31,8,12,27,6,2,3,4,No,Travel_Rarely,22,2,0,3,Yes,1,0.68,High Risk
+EMP-00583,37,Research & Development,Manufacturing Director,Male,Married,3646,1,0,10,6,21,6,1,1,2,No,Travel_Rarely,6,6,0,1,Yes,1,0.76,High Risk
+EMP-00584,45,Research & Development,Research Director,Male,Single,5865,3,16,17,7,4,5,4,1,3,No,Travel_Rarely,20,4,2,2,Yes,1,0.78,High Risk
+EMP-00585,25,Research & Development,Sales Representative,Male,Married,3289,2,8,10,14,7,0,2,4,1,No,Travel_Rarely,21,5,3,3,No,0,0.09,Low Risk
+EMP-00586,58,Sales,Sales Executive,Male,Divorced,8370,5,19,16,3,37,4,1,4,1,No,Travel_Frequently,10,2,0,2,No,0,0.08,Low Risk
+EMP-00587,56,Sales,Healthcare Representative,Male,Married,14854,2,31,1,10,27,4,2,3,4,No,Travel_Rarely,19,5,1,1,No,0,0.15,Low Risk
+EMP-00588,18,Sales,Sales Representative,Female,Divorced,10677,2,1,2,7,11,2,1,1,4,No,Travel_Rarely,3,6,3,2,No,0,0.26,Low Risk
+EMP-00589,20,Sales,Manufacturing Director,Male,Single,12343,4,31,10,5,24,4,2,2,3,Yes,Travel_Rarely,26,7,0,4,Yes,1,0.74,High Risk
+EMP-00590,30,Research & Development,Sales Executive,Male,Married,18824,1,8,17,4,37,3,3,2,1,No,Travel_Rarely,7,1,2,3,Yes,1,0.73,High Risk
+EMP-00591,45,Research & Development,Human Resources,Male,Single,1765,3,29,2,12,14,5,1,3,3,No,Travel_Rarely,5,1,1,3,Yes,1,0.7,High Risk
+EMP-00592,42,Research & Development,Healthcare Representative,Male,Married,13671,1,19,14,11,33,2,1,1,3,No,Travel_Rarely,8,5,0,4,Yes,1,0.79,High Risk
+EMP-00593,50,Research & Development,Research Scientist,Male,Married,17158,1,37,10,6,12,6,3,4,1,No,Travel_Rarely,5,7,1,1,No,0,0.02,Low Risk
+EMP-00594,55,Research & Development,Research Director,Female,Married,5092,2,0,10,5,7,3,1,1,3,Yes,Travel_Rarely,12,4,3,1,Yes,1,0.76,High Risk
+EMP-00595,23,Research & Development,Research Scientist,Male,Single,13975,4,4,19,2,12,4,1,4,3,No,Travel_Rarely,4,0,0,2,No,0,0.05,Low Risk
+EMP-00596,49,Research & Development,Laboratory Technician,Female,Single,10341,1,34,10,4,35,6,4,2,4,No,Travel_Frequently,19,0,2,3,Yes,1,0.79,High Risk
+EMP-00597,38,Research & Development,Sales Executive,Female,Single,13334,5,35,18,8,5,2,3,3,4,No,Travel_Frequently,28,9,1,1,No,0,0.11,Low Risk
+EMP-00598,33,Research & Development,Research Scientist,Female,Married,17077,5,0,0,6,37,3,4,3,3,No,Travel_Rarely,18,8,0,4,No,0,0.08,Low Risk
+EMP-00599,38,Sales,Sales Representative,Male,Divorced,16835,1,13,4,11,31,4,3,3,1,No,Travel_Rarely,3,3,3,4,No,0,0.04,Low Risk
+EMP-00600,28,Research & Development,Research Scientist,Male,Single,3666,2,8,9,3,20,1,2,4,4,No,Travel_Rarely,7,9,3,4,No,0,0.05,Low Risk
+EMP-00601,54,Human Resources,Manager,Male,Married,6968,2,29,9,6,6,1,3,2,3,No,Travel_Frequently,8,0,0,1,No,0,0.14,Low Risk
+EMP-00602,53,Sales,Laboratory Technician,Female,Divorced,8641,3,23,13,4,25,0,3,2,2,No,Travel_Rarely,15,7,3,4,No,0,0.02,Low Risk
+EMP-00603,52,Sales,Manufacturing Director,Male,Married,19565,4,3,1,10,14,1,4,3,2,No,Travel_Frequently,21,1,1,3,Yes,1,0.73,High Risk
+EMP-00604,36,Research & Development,Research Director,Female,Married,10834,2,13,3,12,22,3,1,3,3,Yes,Travel_Frequently,27,1,1,1,No,0,0.1,Low Risk
+EMP-00605,37,Research & Development,Laboratory Technician,Male,Divorced,4888,3,24,1,14,37,5,3,4,2,Yes,Travel_Rarely,17,0,1,1,Yes,1,0.74,High Risk
+EMP-00606,35,Research & Development,Manager,Male,Single,1840,5,3,17,1,14,1,1,4,4,No,Travel_Rarely,19,0,1,3,No,0,0.07,Low Risk
+EMP-00607,58,Research & Development,Sales Executive,Male,Single,14873,5,24,12,12,39,2,3,1,1,Yes,Travel_Frequently,4,8,3,4,Yes,1,0.73,High Risk
+EMP-00608,31,Sales,Sales Representative,Male,Single,11846,5,9,18,5,15,2,4,4,3,Yes,Travel_Rarely,16,0,0,1,No,0,0.13,Low Risk
+EMP-00609,32,Research & Development,Research Director,Male,Divorced,6899,1,34,4,6,31,2,3,1,4,No,Travel_Frequently,26,5,3,3,No,0,0.1,Low Risk
+EMP-00610,48,Sales,Research Director,Female,Divorced,1565,4,6,19,7,36,1,2,3,1,Yes,Travel_Frequently,13,6,3,3,Yes,1,0.74,High Risk
+EMP-00611,18,Research & Development,Laboratory Technician,Female,Married,7005,3,12,1,5,17,6,3,2,2,Yes,Travel_Frequently,29,3,0,2,No,0,0.16,Low Risk
+EMP-00612,20,Research & Development,Sales Executive,Female,Single,10156,4,3,10,7,19,1,3,4,2,No,Travel_Rarely,12,4,0,4,No,0,0.06,Low Risk
+EMP-00613,33,Sales,Human Resources,Female,Married,11474,1,35,17,6,1,0,1,2,2,No,Travel_Rarely,4,3,2,4,Yes,1,0.75,High Risk
+EMP-00614,40,Sales,Manager,Female,Single,10187,3,13,5,1,22,5,1,4,2,No,Travel_Rarely,12,3,1,3,No,0,0.13,Low Risk
+EMP-00615,28,Sales,Human Resources,Male,Single,8226,3,17,9,13,29,6,2,4,4,No,Travel_Frequently,17,9,0,1,No,0,0.17,Low Risk
+EMP-00616,29,Research & Development,Sales Representative,Female,Married,10379,2,7,16,5,2,5,3,1,4,No,Travel_Frequently,26,0,3,2,No,0,0.07,Low Risk
+EMP-00617,27,Sales,Sales Executive,Male,Divorced,6890,4,31,10,8,38,6,1,4,1,No,Travel_Rarely,9,5,1,2,No,0,0.12,Low Risk
+EMP-00618,49,Research & Development,Sales Executive,Male,Divorced,14113,4,26,18,11,0,6,3,3,3,No,Travel_Rarely,12,9,1,1,No,0,0.11,Low Risk
+EMP-00619,33,Research & Development,Manager,Female,Married,5311,2,36,16,5,21,4,4,2,1,No,Non-Travel,26,9,3,2,Yes,1,0.69,High Risk
+EMP-00620,25,Sales,Healthcare Representative,Male,Single,12446,5,22,3,3,28,0,4,4,3,No,Non-Travel,15,6,0,1,No,0,0.07,Low Risk
+EMP-00621,55,Sales,Human Resources,Male,Single,9848,1,6,13,6,13,3,2,2,2,No,Travel_Rarely,20,6,1,2,Yes,1,0.75,High Risk
+EMP-00622,29,Sales,Research Scientist,Male,Married,7083,4,11,19,2,27,2,4,2,2,No,Travel_Rarely,2,7,1,1,No,0,0.12,Low Risk
+EMP-00623,41,Research & Development,Research Director,Male,Married,13598,2,24,3,4,20,1,1,2,2,Yes,Travel_Frequently,29,6,1,3,No,0,0.18,Low Risk
+EMP-00624,45,Sales,Healthcare Representative,Female,Divorced,17940,3,2,13,0,31,4,1,4,2,No,Travel_Frequently,9,5,1,3,Yes,1,0.64,High Risk
+EMP-00625,25,Research & Development,Research Scientist,Male,Married,3580,2,25,3,14,5,4,2,1,4,Yes,Non-Travel,14,7,1,2,No,0,0.14,Low Risk
+EMP-00626,45,Research & Development,Manager,Male,Married,14844,5,3,5,9,0,6,3,2,1,No,Travel_Rarely,4,2,3,2,No,0,0.12,Low Risk
+EMP-00627,53,Research & Development,Research Director,Male,Single,10553,1,35,8,2,20,1,1,2,3,No,Travel_Rarely,4,8,0,3,Yes,1,0.77,High Risk
+EMP-00628,43,Research & Development,Manufacturing Director,Male,Single,10386,5,14,11,7,3,0,4,4,3,No,Travel_Rarely,27,2,0,4,No,0,0.06,Low Risk
+EMP-00629,25,Research & Development,Research Scientist,Female,Married,15635,3,31,7,8,2,4,1,4,4,Yes,Travel_Frequently,6,3,1,1,Yes,1,0.75,High Risk
+EMP-00630,45,Human Resources,Healthcare Representative,Male,Single,1671,3,28,3,8,29,5,2,3,2,No,Travel_Frequently,24,9,1,4,No,0,0.11,Low Risk
+EMP-00631,45,Sales,Research Scientist,Male,Married,1777,3,9,4,14,30,0,4,3,1,Yes,Non-Travel,5,5,1,2,Yes,1,0.82,High Risk
+EMP-00632,54,Sales,Research Scientist,Female,Divorced,4022,3,20,5,9,33,1,4,1,2,No,Travel_Rarely,28,7,3,3,No,0,0.07,Low Risk
+EMP-00633,58,Research & Development,Manager,Female,Married,19244,2,15,4,1,18,6,4,1,4,No,Travel_Frequently,24,2,3,2,No,0,0.16,Low Risk
+EMP-00634,53,Human Resources,Human Resources,Female,Single,14817,3,18,18,3,19,0,2,1,3,Yes,Travel_Rarely,17,9,2,4,Yes,1,0.79,High Risk
+EMP-00635,44,Research & Development,Manufacturing Director,Female,Single,15260,3,28,7,4,22,6,2,1,4,No,Travel_Rarely,13,5,1,3,Yes,1,0.84,High Risk
+EMP-00636,34,Sales,Manager,Male,Married,2074,2,17,8,14,39,5,3,2,3,Yes,Travel_Rarely,20,4,2,3,No,0,0.12,Low Risk
+EMP-00637,26,Sales,Sales Representative,Male,Married,10908,3,15,14,2,24,2,3,4,1,No,Travel_Frequently,17,4,2,3,No,0,0.07,Low Risk
+EMP-00638,50,Human Resources,Manager,Male,Married,10475,5,0,3,12,14,6,3,3,3,Yes,Non-Travel,19,4,2,1,No,0,0.2,Low Risk
+EMP-00639,37,Sales,Research Director,Female,Married,13878,5,1,8,10,37,6,2,2,1,Yes,Travel_Rarely,27,8,0,2,Yes,1,0.81,High Risk
+EMP-00640,30,Research & Development,Manufacturing Director,Male,Married,16120,4,14,6,0,22,1,4,4,2,Yes,Travel_Rarely,23,6,2,4,No,0,0.09,Low Risk
+EMP-00641,45,Research & Development,Sales Executive,Male,Divorced,2986,5,38,7,5,1,5,4,4,2,Yes,Travel_Frequently,1,8,1,1,Yes,1,0.76,High Risk
+EMP-00642,46,Research & Development,Sales Representative,Male,Married,11825,1,27,14,13,14,1,1,2,4,No,Travel_Rarely,21,8,3,4,Yes,1,0.83,High Risk
+EMP-00643,30,Research & Development,Laboratory Technician,Male,Divorced,10193,1,0,18,14,34,5,3,2,1,No,Non-Travel,17,5,1,1,No,0,0.14,Low Risk
+EMP-00644,52,Research & Development,Manager,Male,Married,18430,1,4,14,9,9,5,4,3,2,No,Travel_Rarely,22,5,3,3,No,0,0.06,Low Risk
+EMP-00645,23,Sales,Research Scientist,Female,Single,3176,2,21,4,1,13,4,4,1,1,Yes,Travel_Rarely,25,3,0,1,Yes,1,0.79,High Risk
+EMP-00646,35,Research & Development,Human Resources,Male,Married,19722,5,35,18,8,26,4,4,1,2,No,Travel_Rarely,3,7,0,2,Yes,1,0.73,High Risk
+EMP-00647,22,Research & Development,Sales Executive,Female,Married,11047,1,12,6,0,13,4,4,3,2,No,Travel_Rarely,27,1,1,2,No,0,0.16,Low Risk
+EMP-00648,42,Research & Development,Manager,Female,Divorced,17884,4,0,5,10,34,2,2,3,3,No,Travel_Rarely,27,4,0,4,No,0,0.15,Low Risk
+EMP-00649,19,Sales,Manager,Male,Married,19617,2,15,18,8,32,2,3,1,4,No,Travel_Rarely,14,0,3,3,No,0,0.11,Low Risk
+EMP-00650,27,Human Resources,Healthcare Representative,Male,Divorced,5608,4,21,16,6,0,5,4,2,3,No,Travel_Rarely,12,9,0,3,No,0,0.13,Low Risk
+EMP-00651,47,Research & Development,Healthcare Representative,Male,Divorced,12906,5,31,9,10,33,3,4,1,1,Yes,Travel_Rarely,15,1,2,4,No,0,0.19,Low Risk
+EMP-00652,22,Sales,Sales Executive,Male,Married,8234,3,15,18,12,18,1,4,4,2,No,Non-Travel,6,0,2,2,No,0,0.04,Low Risk
+EMP-00653,50,Sales,Healthcare Representative,Female,Married,7610,4,14,10,9,23,4,4,4,4,No,Travel_Rarely,20,5,0,2,No,0,0.14,Low Risk
+EMP-00654,18,Research & Development,Research Scientist,Male,Married,11524,3,11,14,1,3,1,1,3,2,No,Travel_Rarely,22,1,1,4,Yes,1,0.62,High Risk
+EMP-00655,35,Research & Development,Sales Representative,Male,Divorced,17984,2,0,9,13,35,6,4,1,2,Yes,Travel_Frequently,2,3,2,3,No,0,0.12,Low Risk
+EMP-00656,49,Research & Development,Laboratory Technician,Male,Divorced,14411,4,16,10,5,12,5,4,1,3,Yes,Travel_Rarely,4,4,3,4,No,0,0.15,Low Risk
+EMP-00657,28,Sales,Manufacturing Director,Female,Single,10180,4,27,2,7,31,0,4,4,1,No,Travel_Rarely,13,6,1,4,No,0,0.08,Low Risk
+EMP-00658,38,Sales,Laboratory Technician,Female,Divorced,16225,2,6,2,14,8,5,1,1,4,Yes,Travel_Rarely,13,9,0,1,Yes,1,0.79,High Risk
+EMP-00659,43,Research & Development,Laboratory Technician,Female,Single,11073,2,8,17,1,38,2,2,3,4,Yes,Travel_Frequently,23,0,1,4,No,0,0.15,Low Risk
+EMP-00660,42,Research & Development,Manufacturing Director,Female,Married,5483,1,21,10,14,15,3,1,3,4,No,Travel_Frequently,27,4,1,2,No,0,0.19,Low Risk
+EMP-00661,39,Research & Development,Healthcare Representative,Male,Single,6901,5,25,19,4,2,0,4,4,1,No,Travel_Rarely,22,3,1,4,No,0,0.06,Low Risk
+EMP-00662,44,Human Resources,Sales Executive,Female,Married,7129,4,11,17,12,19,1,2,1,4,No,Travel_Frequently,25,6,1,3,Yes,1,0.73,High Risk
+EMP-00663,30,Human Resources,Manufacturing Director,Male,Divorced,19138,4,6,14,11,9,2,4,1,1,Yes,Travel_Rarely,27,9,0,3,Yes,1,0.76,High Risk
+EMP-00664,50,Human Resources,Research Director,Female,Single,19848,2,14,6,10,21,4,2,4,4,No,Travel_Rarely,23,6,0,2,Yes,1,0.64,High Risk
+EMP-00665,51,Research & Development,Sales Representative,Female,Single,11415,2,37,9,5,2,0,4,2,2,Yes,Travel_Frequently,17,7,2,3,Yes,1,0.78,High Risk
+EMP-00666,58,Research & Development,Human Resources,Male,Single,5482,5,20,19,2,10,2,4,2,1,No,Travel_Rarely,6,3,2,4,No,0,0.15,Low Risk
+EMP-00667,52,Research & Development,Healthcare Representative,Female,Married,10686,2,13,9,13,24,1,2,1,3,No,Non-Travel,11,3,3,2,No,0,0.21,Low Risk
+EMP-00668,18,Research & Development,Manufacturing Director,Female,Married,8400,3,1,12,11,7,5,2,3,4,No,Travel_Rarely,19,9,3,3,Yes,1,0.77,High Risk
+EMP-00669,38,Research & Development,Research Director,Male,Single,7806,3,7,14,1,8,1,4,2,3,No,Travel_Rarely,16,4,2,4,No,0,0.1,Low Risk
+EMP-00670,23,Sales,Human Resources,Female,Single,11516,3,5,17,14,14,0,1,1,1,No,Non-Travel,8,4,2,3,Yes,1,0.77,High Risk
+EMP-00671,45,Research & Development,Sales Representative,Male,Married,8396,3,36,3,10,31,0,1,2,2,Yes,Travel_Rarely,29,2,1,1,Yes,1,0.81,High Risk
+EMP-00672,34,Sales,Sales Representative,Male,Single,8338,5,36,19,5,2,5,1,4,3,Yes,Non-Travel,1,4,2,3,No,0,0.13,Low Risk
+EMP-00673,22,Research & Development,Healthcare Representative,Male,Married,10950,4,32,16,2,3,0,1,2,3,No,Non-Travel,10,4,3,2,No,0,0.2,Low Risk
+EMP-00674,48,Research & Development,Manufacturing Director,Male,Single,13500,3,5,2,1,29,3,2,2,2,Yes,Travel_Frequently,2,7,2,4,Yes,1,0.82,High Risk
+EMP-00675,22,Research & Development,Sales Executive,Female,Married,12545,2,25,1,14,12,4,2,4,2,No,Travel_Rarely,19,6,1,4,Yes,1,0.72,High Risk
+EMP-00676,55,Sales,Sales Representative,Female,Single,6241,3,38,3,0,20,2,1,3,1,Yes,Travel_Rarely,14,7,3,2,No,0,0.14,Low Risk
+EMP-00677,20,Human Resources,Sales Executive,Female,Married,5695,5,36,0,13,18,5,3,1,4,No,Travel_Frequently,3,4,0,1,Yes,1,0.64,High Risk
+EMP-00678,40,Research & Development,Sales Executive,Male,Single,12530,2,13,14,7,38,1,3,3,3,No,Travel_Frequently,23,1,2,4,No,0,0.09,Low Risk
+EMP-00679,54,Sales,Healthcare Representative,Female,Married,15312,3,36,0,0,21,1,3,3,3,No,Travel_Rarely,29,7,0,2,No,0,0.04,Low Risk
+EMP-00680,54,Sales,Human Resources,Male,Divorced,19972,4,7,5,11,19,4,4,2,1,No,Non-Travel,24,8,3,3,No,0,0.12,Low Risk
+EMP-00681,27,Sales,Manager,Female,Divorced,15318,2,38,6,14,36,0,1,1,4,Yes,Travel_Rarely,9,1,2,1,Yes,1,0.71,High Risk
+EMP-00682,27,Sales,Laboratory Technician,Male,Married,19166,2,12,18,4,30,0,4,2,1,No,Non-Travel,23,0,0,2,Yes,1,0.75,High Risk
+EMP-00683,36,Human Resources,Laboratory Technician,Male,Married,12324,4,12,11,10,9,1,2,4,3,No,Travel_Rarely,8,5,2,3,No,0,0.13,Low Risk
+EMP-00684,34,Research & Development,Sales Representative,Female,Divorced,4218,2,39,0,5,17,4,2,3,3,Yes,Travel_Rarely,11,2,0,4,No,0,0.16,Low Risk
+EMP-00685,38,Research & Development,Manager,Male,Married,5016,3,27,6,10,38,1,3,3,2,No,Travel_Rarely,15,0,0,4,No,0,0.07,Low Risk
+EMP-00686,31,Sales,Human Resources,Male,Single,3837,2,17,18,11,19,0,3,4,2,No,Travel_Rarely,6,5,3,1,No,0,0.1,Low Risk
+EMP-00687,26,Sales,Manager,Male,Divorced,17312,3,18,12,11,17,5,2,1,4,No,Travel_Frequently,2,7,2,3,Yes,1,0.74,High Risk
+EMP-00688,18,Research & Development,Healthcare Representative,Male,Married,8034,4,37,11,2,10,2,3,3,3,No,Travel_Rarely,1,8,0,2,No,0,0.03,Low Risk
+EMP-00689,30,Sales,Sales Representative,Male,Single,8309,1,31,11,13,21,0,3,3,3,No,Non-Travel,3,5,2,4,No,0,0.08,Low Risk
+EMP-00690,21,Research & Development,Sales Executive,Male,Single,15379,4,21,12,6,17,5,2,1,2,No,Travel_Rarely,25,5,2,2,No,0,0.12,Low Risk
+EMP-00691,18,Human Resources,Sales Representative,Male,Single,5239,3,1,13,1,33,2,4,2,1,Yes,Travel_Rarely,29,0,1,2,No,0,0.17,Low Risk
+EMP-00692,57,Research & Development,Laboratory Technician,Male,Married,13128,5,12,11,6,22,6,3,4,1,No,Travel_Rarely,23,4,3,2,No,0,0.05,Low Risk
+EMP-00693,49,Research & Development,Human Resources,Female,Single,16856,4,22,19,1,0,3,4,1,3,No,Travel_Rarely,18,2,2,1,Yes,1,0.74,High Risk
+EMP-00694,51,Sales,Manager,Male,Single,10611,5,24,11,4,9,4,3,4,3,No,Travel_Rarely,14,6,2,2,No,0,0.09,Low Risk
+EMP-00695,45,Sales,Human Resources,Female,Single,5150,5,27,5,6,0,5,1,4,4,No,Travel_Rarely,17,8,2,1,Yes,1,0.82,High Risk
+EMP-00696,48,Sales,Healthcare Representative,Female,Married,12109,3,10,9,10,37,3,4,3,4,No,Travel_Frequently,2,5,3,1,No,0,0.1,Low Risk
+EMP-00697,25,Research & Development,Sales Representative,Male,Married,2446,3,32,19,10,38,0,4,1,2,No,Travel_Rarely,19,4,3,3,No,0,0.13,Low Risk
+EMP-00698,56,Sales,Manufacturing Director,Female,Married,12936,1,23,8,13,8,6,3,4,3,No,Travel_Rarely,22,6,2,4,No,0,0.04,Low Risk
+EMP-00699,43,Research & Development,Sales Representative,Female,Single,12036,2,1,1,2,30,4,4,2,1,No,Travel_Frequently,28,8,3,2,Yes,1,0.85,High Risk
+EMP-00700,51,Research & Development,Sales Executive,Female,Single,7468,4,29,6,13,6,5,1,4,4,Yes,Travel_Rarely,9,4,1,3,Yes,1,0.75,High Risk
+EMP-00701,20,Research & Development,Sales Representative,Male,Divorced,15021,3,16,8,10,16,6,2,3,2,No,Travel_Rarely,8,4,3,3,Yes,1,0.71,High Risk
+EMP-00702,29,Sales,Research Director,Male,Married,5175,4,39,11,3,34,0,1,2,2,No,Travel_Rarely,10,9,1,3,No,0,0.1,Low Risk
+EMP-00703,18,Sales,Healthcare Representative,Female,Married,16390,5,33,4,0,36,4,2,2,1,No,Travel_Rarely,9,3,1,3,No,0,0.07,Low Risk
+EMP-00704,22,Human Resources,Research Scientist,Female,Single,6080,2,37,0,2,17,4,1,1,4,Yes,Travel_Rarely,27,4,1,3,Yes,1,0.8,High Risk
+EMP-00705,47,Research & Development,Healthcare Representative,Female,Married,16471,1,21,14,8,32,0,1,2,1,No,Travel_Rarely,27,6,0,2,Yes,1,0.83,High Risk
+EMP-00706,47,Research & Development,Manager,Male,Married,15893,4,4,7,9,3,0,4,1,2,No,Travel_Frequently,8,2,3,3,Yes,1,0.72,High Risk
+EMP-00707,34,Sales,Research Scientist,Female,Single,18248,2,39,0,4,22,6,1,1,3,No,Non-Travel,7,3,2,4,No,0,0.1,Low Risk
+EMP-00708,40,Human Resources,Manager,Female,Single,17009,1,15,17,14,10,6,3,2,1,Yes,Travel_Rarely,22,8,1,1,No,0,0.09,Low Risk
+EMP-00709,32,Research & Development,Manager,Male,Married,7217,4,12,12,14,8,5,3,1,2,No,Non-Travel,24,1,2,1,No,0,0.11,Low Risk
+EMP-00710,54,Sales,Sales Executive,Male,Divorced,6672,2,25,0,7,29,4,3,1,3,Yes,Travel_Rarely,6,7,1,4,No,0,0.17,Low Risk
+EMP-00711,38,Research & Development,Sales Executive,Male,Divorced,2502,3,30,4,1,7,5,3,2,3,No,Travel_Rarely,2,8,2,2,No,0,0.09,Low Risk
+EMP-00712,31,Sales,Laboratory Technician,Female,Married,2410,4,38,17,2,39,6,4,3,4,Yes,Travel_Rarely,29,4,0,1,No,0,0.12,Low Risk
+EMP-00713,19,Research & Development,Laboratory Technician,Female,Married,4770,2,22,15,6,4,4,3,4,4,No,Travel_Rarely,9,6,1,4,No,0,0.12,Low Risk
+EMP-00714,28,Research & Development,Manufacturing Director,Female,Single,11097,1,11,9,13,11,5,1,1,2,Yes,Travel_Rarely,9,5,0,4,No,0,0.19,Low Risk
+EMP-00715,56,Sales,Research Scientist,Male,Married,5001,2,13,3,9,0,0,3,1,1,Yes,Travel_Rarely,19,0,0,3,Yes,1,0.81,High Risk
+EMP-00716,55,Human Resources,Human Resources,Male,Married,1598,3,17,0,3,14,0,4,2,3,Yes,Travel_Frequently,9,7,3,1,No,0,0.25,Low Risk
+EMP-00717,51,Research & Development,Sales Representative,Male,Single,11976,4,26,7,8,24,1,2,4,4,No,Travel_Frequently,2,8,2,3,No,0,0.15,Low Risk
+EMP-00718,55,Research & Development,Sales Representative,Male,Divorced,7391,4,27,4,13,17,6,1,4,4,No,Travel_Rarely,28,9,1,2,Yes,1,0.8,High Risk
+EMP-00719,51,Sales,Manager,Female,Single,17450,4,17,1,6,37,5,1,1,1,No,Travel_Frequently,19,0,0,1,Yes,1,0.75,High Risk
+EMP-00720,35,Sales,Laboratory Technician,Female,Single,15908,3,15,16,13,25,1,4,2,4,No,Non-Travel,16,7,2,1,Yes,1,0.74,High Risk
+EMP-00721,47,Sales,Manager,Female,Married,12590,1,15,6,10,39,1,2,3,2,No,Travel_Rarely,22,2,3,4,No,0,0.12,Low Risk
+EMP-00722,32,Research & Development,Research Director,Female,Married,17279,4,12,16,11,2,3,3,4,1,No,Travel_Rarely,14,5,2,1,No,0,0.03,Low Risk
+EMP-00723,44,Sales,Research Director,Male,Married,3750,1,28,5,0,21,4,2,3,3,Yes,Travel_Rarely,20,9,2,2,No,0,0.17,Low Risk
+EMP-00724,51,Research & Development,Human Resources,Male,Single,10916,2,8,14,3,25,2,1,2,2,Yes,Travel_Rarely,24,7,3,2,Yes,1,0.81,High Risk
+EMP-00725,55,Research & Development,Sales Executive,Female,Divorced,7806,1,25,4,9,18,3,1,3,3,No,Travel_Rarely,1,4,3,1,Yes,1,0.79,High Risk
+EMP-00726,50,Sales,Sales Executive,Female,Married,7429,1,27,14,10,38,6,1,2,3,No,Travel_Rarely,13,7,3,4,No,0,0.13,Low Risk
+EMP-00727,41,Research & Development,Laboratory Technician,Male,Married,9123,4,12,17,5,35,4,2,1,4,Yes,Travel_Rarely,22,6,0,2,No,0,0.16,Low Risk
+EMP-00728,32,Sales,Laboratory Technician,Male,Divorced,19015,5,35,17,5,20,2,3,3,2,Yes,Travel_Rarely,2,6,2,3,Yes,1,0.87,High Risk
+EMP-00729,47,Human Resources,Research Director,Male,Married,7452,5,8,5,9,25,1,1,1,2,Yes,Travel_Rarely,22,6,3,2,Yes,1,0.81,High Risk
+EMP-00730,59,Research & Development,Sales Executive,Female,Single,18158,3,13,1,5,12,2,4,1,1,No,Travel_Rarely,14,8,2,1,No,0,0.15,Low Risk
+EMP-00731,34,Sales,Research Scientist,Male,Married,16456,3,11,16,4,35,0,3,2,2,Yes,Travel_Rarely,1,5,2,3,No,0,0.18,Low Risk
+EMP-00732,22,Sales,Research Scientist,Male,Single,5019,5,31,3,2,23,6,1,3,1,No,Travel_Rarely,15,5,0,1,Yes,1,0.77,High Risk
+EMP-00733,46,Research & Development,Laboratory Technician,Male,Single,13419,2,37,11,1,25,0,3,4,2,No,Travel_Rarely,18,8,2,1,No,0,0.09,Low Risk
+EMP-00734,21,Research & Development,Manager,Male,Married,1929,4,2,18,2,20,5,4,3,3,No,Non-Travel,9,5,0,1,No,0,0.07,Low Risk
+EMP-00735,27,Research & Development,Sales Executive,Female,Divorced,7264,4,15,1,8,17,4,2,4,1,Yes,Travel_Rarely,22,6,3,4,No,0,0.12,Low Risk
+EMP-00736,34,Research & Development,Research Scientist,Male,Single,8973,2,19,1,2,14,3,1,1,2,Yes,Travel_Rarely,8,6,3,4,Yes,1,0.8,High Risk
+EMP-00737,27,Sales,Sales Executive,Female,Married,10697,2,31,13,2,14,6,4,1,1,No,Travel_Rarely,7,1,2,2,Yes,1,0.7,High Risk
+EMP-00738,34,Sales,Healthcare Representative,Female,Single,12136,5,22,14,0,5,1,1,2,4,No,Travel_Frequently,9,7,0,1,Yes,1,0.75,High Risk
+EMP-00739,37,Sales,Sales Representative,Female,Married,2184,3,16,19,1,30,6,1,4,4,No,Travel_Frequently,9,5,0,3,Yes,1,0.75,High Risk
+EMP-00740,41,Research & Development,Research Director,Male,Married,17911,2,15,1,10,27,4,2,3,1,No,Travel_Rarely,11,3,1,3,Yes,1,0.76,High Risk
+EMP-00741,22,Research & Development,Sales Executive,Female,Married,1916,3,37,3,11,7,1,2,2,1,No,Travel_Rarely,4,6,1,3,Yes,1,0.81,High Risk
+EMP-00742,51,Research & Development,Sales Representative,Male,Single,4574,1,7,18,2,28,0,3,2,3,No,Travel_Rarely,7,7,3,4,No,0,0.11,Low Risk
+EMP-00743,23,Sales,Healthcare Representative,Female,Married,4319,4,18,8,1,20,6,4,2,2,No,Travel_Rarely,21,0,3,4,Yes,1,0.72,High Risk
+EMP-00744,19,Research & Development,Sales Executive,Female,Divorced,18790,5,29,6,7,16,3,4,3,4,No,Non-Travel,7,9,1,1,Yes,1,0.69,High Risk
+EMP-00745,30,Research & Development,Laboratory Technician,Male,Married,18625,4,33,12,5,23,3,2,2,4,Yes,Travel_Rarely,4,3,0,3,No,0,0.15,Low Risk
+EMP-00746,28,Research & Development,Sales Representative,Male,Married,6206,5,13,11,6,35,0,1,3,2,Yes,Travel_Rarely,12,3,2,3,Yes,1,0.73,High Risk
+EMP-00747,40,Research & Development,Sales Executive,Male,Divorced,18182,1,21,2,0,30,2,3,2,4,Yes,Travel_Rarely,26,9,2,4,No,0,0.17,Low Risk
+EMP-00748,33,Sales,Sales Representative,Male,Single,18907,4,16,12,5,33,3,2,4,4,Yes,Travel_Rarely,27,8,0,4,No,0,0.22,Low Risk
+EMP-00749,48,Sales,Healthcare Representative,Male,Married,5928,1,14,14,1,1,2,3,1,1,No,Travel_Frequently,27,5,3,3,No,0,0.13,Low Risk
+EMP-00750,28,Research & Development,Sales Executive,Male,Divorced,17105,5,31,13,12,2,1,3,4,4,No,Travel_Rarely,17,3,2,3,No,0,0.08,Low Risk
+EMP-00751,33,Research & Development,Sales Executive,Male,Single,3888,2,12,8,14,29,3,4,4,4,No,Non-Travel,20,0,0,2,No,0,0.07,Low Risk
+EMP-00752,25,Sales,Sales Executive,Male,Married,3690,4,20,12,5,7,5,3,2,4,No,Travel_Rarely,29,7,2,4,No,0,0.11,Low Risk
+EMP-00753,21,Research & Development,Human Resources,Male,Single,5091,1,39,3,2,6,0,4,4,2,Yes,Travel_Rarely,26,8,0,1,No,0,0.07,Low Risk
+EMP-00754,57,Research & Development,Laboratory Technician,Male,Married,14960,4,32,7,6,11,6,1,4,3,No,Travel_Rarely,3,4,1,1,No,0,0.09,Low Risk
+EMP-00755,21,Research & Development,Healthcare Representative,Male,Married,1690,4,26,2,2,18,2,1,4,1,Yes,Travel_Rarely,9,4,1,3,Yes,1,0.74,High Risk
+EMP-00756,42,Research & Development,Human Resources,Male,Single,2495,4,34,1,8,25,5,2,2,3,No,Travel_Rarely,5,9,2,4,No,0,0.13,Low Risk
+EMP-00757,20,Research & Development,Manager,Male,Married,12085,3,15,18,2,27,1,1,3,4,No,Travel_Rarely,20,7,2,1,No,0,0.15,Low Risk
+EMP-00758,49,Research & Development,Human Resources,Male,Single,18276,1,27,7,6,14,1,4,1,4,No,Travel_Frequently,16,7,2,4,No,0,0.12,Low Risk
+EMP-00759,20,Research & Development,Research Director,Female,Married,11720,1,33,16,11,13,3,3,1,4,No,Travel_Rarely,8,4,2,3,No,0,0.12,Low Risk
+EMP-00760,44,Research & Development,Research Director,Male,Single,6873,4,0,12,3,13,3,3,3,3,Yes,Travel_Rarely,21,3,1,3,Yes,1,0.82,High Risk
+EMP-00761,46,Research & Development,Sales Executive,Male,Divorced,5503,2,30,6,7,2,5,1,3,2,No,Travel_Rarely,16,5,1,3,No,0,0.16,Low Risk
+EMP-00762,49,Research & Development,Human Resources,Male,Single,12720,4,35,8,13,28,4,4,4,2,Yes,Travel_Rarely,19,9,0,4,No,0,0.14,Low Risk
+EMP-00763,36,Sales,Manager,Female,Divorced,14964,3,32,11,1,5,4,3,1,1,Yes,Non-Travel,16,4,2,1,Yes,1,0.82,High Risk
+EMP-00764,38,Research & Development,Human Resources,Female,Married,1897,5,32,13,7,22,3,1,3,3,No,Travel_Rarely,18,7,1,2,Yes,1,0.84,High Risk
+EMP-00765,22,Research & Development,Laboratory Technician,Female,Married,18094,3,38,13,8,27,4,4,4,2,Yes,Travel_Rarely,15,8,3,1,No,0,0.1,Low Risk
+EMP-00766,35,Research & Development,Laboratory Technician,Female,Married,4695,2,17,14,12,13,0,4,1,1,No,Travel_Rarely,24,0,0,4,No,0,0.23,Low Risk
+EMP-00767,45,Research & Development,Manager,Male,Married,3686,4,22,2,7,13,5,3,2,4,No,Travel_Frequently,28,8,0,1,Yes,1,0.83,High Risk
+EMP-00768,59,Research & Development,Human Resources,Male,Married,6778,1,22,14,5,19,0,2,2,4,No,Travel_Frequently,18,8,0,2,No,0,0.14,Low Risk
+EMP-00769,39,Research & Development,Sales Representative,Male,Single,16150,4,14,18,9,12,4,2,1,1,Yes,Non-Travel,14,5,3,1,Yes,1,0.88,High Risk
+EMP-00770,38,Research & Development,Laboratory Technician,Female,Married,17799,2,25,19,0,26,3,4,1,2,No,Travel_Rarely,24,9,3,2,No,0,0.1,Low Risk
+EMP-00771,23,Sales,Laboratory Technician,Female,Single,10663,1,29,13,6,34,0,4,2,3,No,Travel_Rarely,16,4,3,4,Yes,1,0.7,High Risk
+EMP-00772,18,Research & Development,Research Scientist,Female,Single,5180,3,24,7,0,1,1,1,2,1,No,Travel_Rarely,5,6,1,3,No,0,0.08,Low Risk
+EMP-00773,22,Research & Development,Human Resources,Male,Married,5262,5,15,4,6,39,6,4,1,2,No,Travel_Rarely,8,7,3,2,No,0,0.17,Low Risk
+EMP-00774,58,Research & Development,Laboratory Technician,Female,Single,3515,5,38,18,13,23,3,1,4,1,No,Travel_Rarely,16,8,0,4,Yes,1,0.75,High Risk
+EMP-00775,29,Sales,Healthcare Representative,Male,Single,12236,4,13,3,1,28,5,1,3,2,No,Non-Travel,21,8,2,3,No,0,0.1,Low Risk
+EMP-00776,43,Sales,Human Resources,Male,Single,15104,3,16,13,7,2,2,1,3,4,No,Travel_Rarely,1,9,0,2,No,0,0.14,Low Risk
+EMP-00777,51,Research & Development,Research Director,Male,Single,7616,2,11,15,1,3,2,4,1,1,Yes,Non-Travel,28,2,0,3,Yes,1,0.76,High Risk
+EMP-00778,31,Sales,Research Scientist,Male,Single,18376,5,28,19,2,1,3,4,3,3,No,Travel_Rarely,29,7,1,1,No,0,0.04,Low Risk
+EMP-00779,43,Sales,Laboratory Technician,Male,Divorced,5370,3,31,5,12,19,4,1,2,1,No,Travel_Frequently,11,0,0,4,Yes,1,0.73,High Risk
+EMP-00780,44,Sales,Research Scientist,Female,Single,19157,4,23,5,11,14,0,3,2,4,No,Travel_Rarely,11,6,1,4,Yes,1,0.76,High Risk
+EMP-00781,26,Sales,Research Director,Male,Married,4816,1,12,2,2,31,0,4,3,4,Yes,Travel_Rarely,2,4,1,4,No,0,0.1,Low Risk
+EMP-00782,43,Sales,Manager,Male,Single,2756,4,19,14,0,0,3,2,1,2,No,Non-Travel,22,1,2,4,No,0,0.04,Low Risk
+EMP-00783,39,Research & Development,Manager,Male,Divorced,3373,4,14,2,4,37,1,3,2,4,No,Travel_Rarely,19,1,0,2,No,0,0.1,Low Risk
+EMP-00784,47,Research & Development,Human Resources,Male,Single,3576,3,3,10,4,34,5,2,4,2,No,Travel_Frequently,24,7,2,1,No,0,0.06,Low Risk
+EMP-00785,34,Research & Development,Research Director,Female,Divorced,5184,5,33,2,9,6,4,4,4,4,Yes,Travel_Rarely,5,4,2,3,Yes,1,0.73,High Risk
+EMP-00786,43,Research & Development,Manufacturing Director,Female,Married,3397,3,27,9,4,12,1,3,2,2,No,Travel_Rarely,3,2,0,4,No,0,0.17,Low Risk
+EMP-00787,53,Research & Development,Manufacturing Director,Female,Single,13674,1,1,17,13,0,3,4,2,3,No,Non-Travel,28,0,0,4,Yes,1,0.71,High Risk
+EMP-00788,18,Sales,Human Resources,Female,Divorced,11326,3,29,0,12,13,3,4,3,2,No,Travel_Rarely,26,6,3,2,No,0,0.14,Low Risk
+EMP-00789,25,Sales,Sales Executive,Female,Married,11546,2,25,15,8,28,1,3,1,2,No,Travel_Frequently,23,2,3,2,No,0,0.12,Low Risk
+EMP-00790,52,Research & Development,Research Scientist,Male,Single,5535,4,25,15,5,2,2,4,3,3,No,Travel_Rarely,8,6,1,2,No,0,0.08,Low Risk
+EMP-00791,32,Sales,Research Scientist,Female,Married,15599,5,19,9,5,23,3,3,1,2,No,Travel_Frequently,4,1,0,1,No,0,0.19,Low Risk
+EMP-00792,39,Research & Development,Manager,Male,Divorced,10168,1,27,0,2,0,5,4,4,2,No,Travel_Rarely,29,3,1,3,No,0,0.06,Low Risk
+EMP-00793,31,Research & Development,Manufacturing Director,Male,Married,18118,4,19,3,4,9,6,1,4,3,Yes,Travel_Rarely,13,1,2,1,No,0,0.12,Low Risk
+EMP-00794,43,Research & Development,Laboratory Technician,Male,Single,1632,3,10,2,9,12,4,2,1,4,No,Travel_Rarely,27,3,2,4,No,0,0.24,Low Risk
+EMP-00795,45,Sales,Laboratory Technician,Female,Divorced,14280,2,9,4,6,35,1,1,3,1,Yes,Travel_Rarely,25,4,3,2,No,0,0.13,Low Risk
+EMP-00796,40,Sales,Laboratory Technician,Female,Married,15746,3,22,11,2,8,2,4,2,2,Yes,Travel_Rarely,22,7,1,4,Yes,1,0.78,High Risk
+EMP-00797,31,Research & Development,Manager,Male,Divorced,5268,4,36,11,1,13,1,4,1,4,No,Travel_Rarely,14,1,0,3,No,0,0.17,Low Risk
+EMP-00798,41,Sales,Research Director,Female,Married,19047,1,18,12,4,35,2,4,3,1,No,Travel_Rarely,1,9,0,3,No,0,0.06,Low Risk
+EMP-00799,19,Research & Development,Sales Representative,Female,Single,16321,5,17,11,2,9,2,1,4,3,No,Travel_Rarely,5,2,3,1,Yes,1,0.76,High Risk
+EMP-00800,43,Research & Development,Manufacturing Director,Male,Divorced,11207,4,26,15,4,39,5,4,2,2,No,Travel_Rarely,21,9,3,1,No,0,0.05,Low Risk
+EMP-00801,31,Human Resources,Manufacturing Director,Male,Single,6591,1,5,12,8,22,4,3,4,2,No,Travel_Rarely,7,4,1,2,No,0,0.03,Low Risk
+EMP-00802,24,Sales,Research Scientist,Female,Single,17226,4,9,4,10,34,3,2,1,3,Yes,Travel_Rarely,23,8,3,2,Yes,1,0.79,High Risk
+EMP-00803,20,Research & Development,Sales Executive,Male,Married,2054,2,1,3,9,6,2,4,4,2,Yes,Travel_Rarely,6,9,3,4,No,0,0.18,Low Risk
+EMP-00804,40,Research & Development,Human Resources,Female,Married,9572,3,23,14,0,34,3,4,4,1,No,Travel_Rarely,15,4,3,2,No,0,0.02,Low Risk
+EMP-00805,35,Research & Development,Research Scientist,Male,Single,14579,5,37,11,3,1,4,2,1,1,Yes,Travel_Rarely,15,8,2,2,Yes,1,0.85,High Risk
+EMP-00806,55,Sales,Research Director,Male,Divorced,11583,1,27,18,9,14,3,2,2,3,No,Travel_Rarely,8,3,1,4,No,0,0.1,Low Risk
+EMP-00807,52,Research & Development,Human Resources,Female,Married,9007,5,27,18,14,8,5,2,1,2,No,Travel_Frequently,2,9,0,3,No,0,0.12,Low Risk
+EMP-00808,32,Sales,Manufacturing Director,Female,Married,16903,5,38,10,4,16,5,1,3,4,No,Travel_Rarely,14,4,0,2,No,0,0.09,Low Risk
+EMP-00809,42,Research & Development,Research Director,Female,Divorced,10784,5,1,5,1,38,0,1,1,2,No,Travel_Frequently,29,8,1,2,Yes,1,0.85,High Risk
+EMP-00810,54,Sales,Human Resources,Female,Married,5261,1,4,8,11,17,5,4,1,3,Yes,Travel_Rarely,16,3,3,4,No,0,0.17,Low Risk
+EMP-00811,45,Research & Development,Healthcare Representative,Female,Single,3389,1,10,0,1,14,2,2,2,4,No,Travel_Rarely,29,4,3,4,No,0,0.12,Low Risk
+EMP-00812,27,Research & Development,Sales Representative,Female,Single,14939,5,9,11,0,17,4,4,3,1,Yes,Travel_Frequently,23,4,0,4,Yes,1,0.65,High Risk
+EMP-00813,56,Research & Development,Manufacturing Director,Male,Divorced,12219,3,1,13,13,23,5,4,4,1,No,Travel_Frequently,10,3,2,4,No,0,0.05,Low Risk
+EMP-00814,34,Sales,Sales Executive,Male,Single,10399,4,14,5,7,22,1,4,4,4,Yes,Travel_Rarely,15,3,1,4,No,0,0.07,Low Risk
+EMP-00815,56,Sales,Laboratory Technician,Male,Married,1544,5,38,0,1,11,4,1,4,4,No,Travel_Rarely,23,4,3,2,No,0,0.09,Low Risk
+EMP-00816,39,Research & Development,Healthcare Representative,Female,Married,3239,2,36,1,2,22,2,2,4,3,No,Travel_Rarely,4,5,2,1,No,0,0.09,Low Risk
+EMP-00817,43,Research & Development,Laboratory Technician,Male,Married,11559,5,6,10,14,20,4,4,2,2,No,Travel_Rarely,12,6,2,1,No,0,0.17,Low Risk
+EMP-00818,42,Sales,Sales Representative,Male,Single,3627,1,19,2,11,25,5,1,3,1,No,Travel_Frequently,10,5,3,1,Yes,1,0.82,High Risk
+EMP-00819,34,Research & Development,Human Resources,Male,Married,7618,4,33,9,1,7,1,3,2,2,No,Travel_Rarely,2,0,1,2,No,0,0.1,Low Risk
+EMP-00820,30,Human Resources,Manager,Female,Married,13123,2,34,5,3,29,0,3,1,1,No,Travel_Rarely,4,1,1,3,No,0,0.1,Low Risk
+EMP-00821,37,Research & Development,Sales Executive,Female,Divorced,7780,4,33,5,13,33,2,4,3,2,No,Travel_Rarely,20,6,0,2,No,0,0.11,Low Risk
+EMP-00822,42,Research & Development,Sales Representative,Male,Single,9015,4,21,19,0,1,6,4,3,1,No,Travel_Rarely,28,2,0,1,No,0,0.05,Low Risk
+EMP-00823,21,Human Resources,Laboratory Technician,Female,Married,4130,2,30,1,2,4,2,2,4,2,No,Travel_Rarely,28,9,1,1,Yes,1,0.65,High Risk
+EMP-00824,27,Sales,Healthcare Representative,Male,Married,17480,5,22,9,4,30,4,2,4,3,No,Travel_Frequently,6,1,3,4,No,0,0.11,Low Risk
+EMP-00825,20,Research & Development,Manufacturing Director,Male,Married,15831,5,18,5,9,32,6,4,4,1,No,Travel_Rarely,14,5,1,4,No,0,0.07,Low Risk
+EMP-00826,58,Human Resources,Healthcare Representative,Female,Married,3708,5,3,16,0,3,6,1,4,3,Yes,Travel_Frequently,23,3,0,4,Yes,1,0.77,High Risk
+EMP-00827,35,Sales,Healthcare Representative,Male,Single,6397,3,23,13,3,5,3,4,1,1,No,Travel_Rarely,3,4,0,2,No,0,0.17,Low Risk
+EMP-00828,53,Research & Development,Manager,Female,Single,12528,5,19,4,5,22,6,2,4,1,No,Travel_Rarely,15,5,0,3,No,0,0.11,Low Risk
+EMP-00829,39,Research & Development,Manager,Male,Married,17840,2,38,16,14,18,3,2,2,1,No,Travel_Rarely,26,2,1,3,Yes,1,0.77,High Risk
+EMP-00830,51,Research & Development,Research Director,Male,Married,6914,3,27,1,3,7,6,1,3,2,No,Travel_Rarely,1,0,1,4,No,0,0.07,Low Risk
+EMP-00831,25,Research & Development,Research Director,Female,Married,5368,5,38,8,6,38,1,4,1,1,No,Travel_Frequently,19,2,3,3,No,0,0.11,Low Risk
+EMP-00832,57,Human Resources,Human Resources,Male,Single,12179,3,16,11,13,12,0,2,1,3,No,Travel_Rarely,25,2,0,1,Yes,1,0.84,High Risk
+EMP-00833,36,Research & Development,Research Director,Female,Single,13076,2,18,18,6,0,0,4,3,2,No,Travel_Rarely,1,5,2,1,No,0,0.11,Low Risk
+EMP-00834,59,Sales,Research Scientist,Female,Single,19321,5,34,6,5,5,6,2,3,2,No,Travel_Rarely,13,3,2,4,No,0,0.05,Low Risk
+EMP-00835,58,Research & Development,Sales Executive,Male,Single,14948,1,31,8,8,6,4,3,3,1,No,Travel_Rarely,8,6,3,4,No,0,0.07,Low Risk
+EMP-00836,54,Sales,Research Scientist,Male,Married,18530,2,38,15,1,26,4,3,1,4,No,Travel_Frequently,18,1,3,4,No,0,0.17,Low Risk
+EMP-00837,23,Research & Development,Research Scientist,Male,Divorced,14824,4,34,19,12,14,3,3,2,2,No,Travel_Rarely,22,3,0,3,No,0,0.12,Low Risk
+EMP-00838,43,Research & Development,Laboratory Technician,Male,Single,5299,4,29,10,9,33,5,2,2,1,Yes,Travel_Frequently,3,7,1,2,Yes,1,0.75,High Risk
+EMP-00839,51,Research & Development,Sales Representative,Male,Married,15120,2,16,11,7,22,0,1,3,3,No,Travel_Rarely,23,5,1,4,No,0,0.18,Low Risk
+EMP-00840,23,Research & Development,Research Scientist,Male,Single,9118,4,28,14,7,23,5,3,1,4,No,Travel_Rarely,18,9,2,3,No,0,0.16,Low Risk
+EMP-00841,54,Human Resources,Sales Executive,Male,Married,11756,2,5,17,10,14,0,2,4,2,No,Travel_Rarely,20,2,0,4,No,0,0.11,Low Risk
+EMP-00842,50,Research & Development,Manager,Male,Single,8953,1,16,18,9,34,5,4,1,4,No,Travel_Frequently,26,9,2,2,No,0,0.11,Low Risk
+EMP-00843,39,Research & Development,Human Resources,Female,Divorced,5784,2,16,15,13,3,5,3,3,2,No,Travel_Frequently,9,1,2,4,No,0,0.07,Low Risk
+EMP-00844,38,Sales,Laboratory Technician,Female,Married,16185,5,13,14,13,36,0,1,1,4,No,Travel_Rarely,6,2,0,1,No,0,0.18,Low Risk
+EMP-00845,23,Human Resources,Manager,Female,Divorced,10024,5,23,4,10,16,1,1,1,4,No,Travel_Rarely,20,0,3,4,No,0,0.08,Low Risk
+EMP-00846,23,Human Resources,Laboratory Technician,Male,Divorced,15674,3,36,10,3,30,1,1,1,3,No,Travel_Rarely,2,0,2,1,No,0,0.14,Low Risk
+EMP-00847,21,Research & Development,Sales Executive,Female,Married,18845,4,39,14,5,37,4,4,4,4,No,Travel_Rarely,26,1,3,1,Yes,1,0.7,High Risk
+EMP-00848,47,Sales,Healthcare Representative,Male,Married,12708,4,38,17,10,9,5,4,3,3,No,Travel_Rarely,25,2,1,3,No,0,0.11,Low Risk
+EMP-00849,28,Sales,Manufacturing Director,Female,Single,2159,2,31,12,5,26,5,1,3,1,No,Travel_Rarely,4,8,2,3,No,0,0.14,Low Risk
+EMP-00850,47,Sales,Sales Representative,Female,Married,1386,4,35,3,4,5,5,1,3,2,No,Travel_Rarely,25,7,0,1,No,0,0.15,Low Risk
+EMP-00851,48,Sales,Manager,Male,Divorced,8192,5,36,16,13,5,5,1,2,3,No,Travel_Rarely,18,8,3,1,No,0,0.13,Low Risk
+EMP-00852,41,Research & Development,Sales Representative,Female,Single,11745,1,13,3,0,14,5,4,2,2,No,Travel_Rarely,7,6,1,4,No,0,0.04,Low Risk
+EMP-00853,26,Human Resources,Healthcare Representative,Female,Divorced,10910,2,26,15,2,3,3,4,3,3,Yes,Travel_Frequently,27,6,1,4,No,0,0.11,Low Risk
+EMP-00854,20,Research & Development,Manufacturing Director,Female,Married,4409,4,18,14,6,39,2,2,1,2,No,Travel_Rarely,11,4,2,1,No,0,0.19,Low Risk
+EMP-00855,48,Sales,Sales Representative,Female,Divorced,18073,5,30,13,7,6,5,3,1,3,No,Non-Travel,5,6,1,3,Yes,1,0.63,High Risk
+EMP-00856,57,Sales,Sales Representative,Male,Divorced,14180,3,8,11,1,25,3,4,3,2,No,Travel_Rarely,8,3,0,4,No,0,0.06,Low Risk
+EMP-00857,54,Sales,Manager,Male,Married,18336,4,37,2,2,30,1,1,4,1,Yes,Travel_Rarely,11,4,2,4,Yes,1,0.75,High Risk
+EMP-00858,53,Sales,Research Director,Male,Married,7142,1,16,9,3,1,5,3,4,2,No,Travel_Rarely,24,0,1,4,No,0,0.06,Low Risk
+EMP-00859,41,Sales,Manufacturing Director,Female,Married,6967,1,18,7,13,27,1,4,1,1,Yes,Travel_Rarely,20,3,0,3,No,0,0.17,Low Risk
+EMP-00860,48,Sales,Healthcare Representative,Male,Divorced,8205,4,3,5,10,12,4,3,1,1,No,Travel_Rarely,29,2,3,1,Yes,1,0.77,High Risk
+EMP-00861,23,Research & Development,Manufacturing Director,Female,Divorced,17006,4,10,13,4,17,2,2,2,1,No,Travel_Rarely,20,1,3,4,No,0,0.19,Low Risk
+EMP-00862,19,Human Resources,Sales Executive,Male,Divorced,13109,5,21,16,2,29,0,4,4,4,No,Non-Travel,15,1,2,3,No,0,0.1,Low Risk
+EMP-00863,37,Research & Development,Research Director,Male,Married,14034,4,3,18,4,10,2,1,1,2,No,Travel_Rarely,24,7,0,3,No,0,0.05,Low Risk
+EMP-00864,45,Research & Development,Sales Executive,Male,Married,3484,3,16,15,7,12,5,1,1,4,No,Non-Travel,3,0,1,3,No,0,0.17,Low Risk
+EMP-00865,28,Research & Development,Healthcare Representative,Female,Divorced,2854,5,7,14,7,23,5,2,3,4,Yes,Travel_Rarely,7,7,2,3,Yes,1,0.76,High Risk
+EMP-00866,21,Sales,Manager,Male,Married,12631,2,33,14,13,28,2,2,2,2,No,Travel_Rarely,24,8,2,4,No,0,0.08,Low Risk
+EMP-00867,32,Sales,Manager,Male,Divorced,3597,3,10,0,1,4,2,2,4,1,No,Travel_Rarely,8,5,1,1,No,0,0.07,Low Risk
+EMP-00868,23,Research & Development,Healthcare Representative,Male,Married,8829,5,30,11,5,34,4,2,4,4,No,Travel_Rarely,11,0,0,1,No,0,0.12,Low Risk
+EMP-00869,47,Sales,Laboratory Technician,Male,Single,9186,5,10,9,3,18,6,2,2,4,No,Travel_Rarely,10,9,1,3,Yes,1,0.83,High Risk
+EMP-00870,55,Research & Development,Healthcare Representative,Male,Married,4983,1,37,13,8,12,1,4,1,3,No,Non-Travel,20,6,3,1,Yes,1,0.81,High Risk
+EMP-00871,19,Research & Development,Research Director,Female,Married,7684,5,20,9,9,4,0,4,4,2,No,Travel_Rarely,9,4,2,4,Yes,1,0.67,High Risk
+EMP-00872,32,Sales,Research Scientist,Male,Single,11383,3,29,9,1,13,6,3,4,4,No,Travel_Rarely,15,8,3,1,No,0,0.06,Low Risk
+EMP-00873,28,Sales,Manager,Male,Single,18040,4,9,19,7,37,2,2,4,2,No,Travel_Rarely,26,6,2,1,No,0,0.05,Low Risk
+EMP-00874,25,Research & Development,Human Resources,Female,Married,13004,3,25,10,0,21,0,1,3,2,No,Travel_Rarely,20,4,1,2,No,0,0.07,Low Risk
+EMP-00875,43,Sales,Research Director,Female,Single,13103,2,26,15,10,8,2,1,2,4,Yes,Travel_Rarely,24,1,0,1,No,0,0.21,Low Risk
+EMP-00876,22,Sales,Research Director,Female,Single,7312,5,7,8,5,39,1,2,4,2,No,Travel_Rarely,22,3,1,1,No,0,0.04,Low Risk
+EMP-00877,23,Research & Development,Research Director,Male,Married,8938,5,38,14,10,25,0,2,2,1,No,Travel_Rarely,5,1,3,3,No,0,0.15,Low Risk
+EMP-00878,43,Research & Development,Sales Representative,Female,Divorced,10954,5,7,13,10,4,6,2,1,4,Yes,Travel_Rarely,15,8,0,3,Yes,1,0.79,High Risk
+EMP-00879,21,Sales,Research Director,Female,Married,10777,5,7,18,13,28,3,2,2,4,Yes,Travel_Rarely,4,1,0,2,No,0,0.11,Low Risk
+EMP-00880,36,Research & Development,Manager,Female,Divorced,4563,1,33,8,11,21,1,2,3,4,Yes,Travel_Rarely,5,1,2,4,Yes,1,0.81,High Risk
+EMP-00881,37,Research & Development,Research Scientist,Male,Married,6041,1,15,3,9,2,6,1,3,3,No,Travel_Rarely,29,1,0,2,No,0,0.15,Low Risk
+EMP-00882,50,Research & Development,Research Scientist,Male,Single,12292,4,12,6,12,27,0,3,2,3,No,Travel_Rarely,15,0,2,1,No,0,0.17,Low Risk
+EMP-00883,37,Research & Development,Research Director,Female,Married,9026,5,22,7,0,37,2,2,3,3,No,Travel_Rarely,27,8,0,1,No,0,0.1,Low Risk
+EMP-00884,29,Research & Development,Sales Executive,Male,Married,14923,2,11,7,1,13,6,2,4,3,Yes,Non-Travel,17,7,0,4,No,0,0.09,Low Risk
+EMP-00885,18,Research & Development,Manager,Male,Married,18424,4,26,18,2,13,2,2,3,4,No,Non-Travel,23,1,2,4,No,0,0.09,Low Risk
+EMP-00886,43,Human Resources,Manager,Female,Single,19657,5,21,14,8,10,1,4,1,1,No,Travel_Rarely,8,1,0,3,No,0,0.19,Low Risk
+EMP-00887,31,Sales,Manufacturing Director,Female,Married,4629,1,31,15,4,8,1,1,2,2,Yes,Non-Travel,28,4,1,1,Yes,1,0.77,High Risk
+EMP-00888,55,Research & Development,Laboratory Technician,Male,Single,3114,2,26,8,9,37,6,1,2,2,No,Travel_Rarely,25,3,0,1,Yes,1,0.8,High Risk
+EMP-00889,54,Sales,Laboratory Technician,Female,Married,2677,4,1,11,9,5,2,3,1,4,No,Travel_Rarely,29,1,3,1,No,0,0.17,Low Risk
+EMP-00890,28,Sales,Sales Executive,Male,Single,4094,2,32,15,11,0,0,4,1,1,No,Travel_Rarely,19,7,2,1,Yes,1,0.86,High Risk
+EMP-00891,53,Sales,Laboratory Technician,Male,Married,3284,5,25,3,1,24,6,4,1,2,No,Non-Travel,9,7,2,1,No,0,0.14,Low Risk
+EMP-00892,30,Human Resources,Manufacturing Director,Female,Married,6052,3,27,4,9,15,3,4,1,1,Yes,Travel_Rarely,10,3,1,1,Yes,1,0.79,High Risk
+EMP-00893,20,Human Resources,Healthcare Representative,Male,Single,18973,2,18,7,4,14,4,3,4,4,No,Travel_Frequently,5,3,3,1,No,0,0.07,Low Risk
+EMP-00894,50,Sales,Laboratory Technician,Male,Married,19904,2,4,0,4,33,1,3,3,3,Yes,Travel_Frequently,10,8,0,1,No,0,0.08,Low Risk
+EMP-00895,23,Sales,Manager,Female,Married,13047,1,32,5,0,16,2,3,3,1,Yes,Travel_Rarely,22,3,1,3,Yes,1,0.81,High Risk
+EMP-00896,27,Research & Development,Healthcare Representative,Male,Divorced,1694,5,19,14,2,2,0,4,4,2,No,Travel_Rarely,1,9,0,2,No,0,0.06,Low Risk
+EMP-00897,22,Research & Development,Laboratory Technician,Male,Divorced,16588,2,29,3,4,2,1,1,1,2,No,Travel_Rarely,25,8,1,1,No,0,0.13,Low Risk
+EMP-00898,40,Sales,Manager,Female,Married,14055,5,7,10,8,36,0,4,2,2,Yes,Travel_Rarely,25,2,2,3,Yes,1,0.88,High Risk
+EMP-00899,27,Research & Development,Manager,Female,Married,17080,1,37,4,9,16,1,3,2,3,Yes,Travel_Rarely,22,1,3,1,Yes,1,0.86,High Risk
+EMP-00900,19,Research & Development,Research Director,Female,Single,7704,5,16,17,0,37,2,4,2,1,No,Travel_Rarely,24,7,2,4,No,0,0.05,Low Risk
+EMP-00901,30,Human Resources,Research Scientist,Female,Married,8368,1,0,14,7,0,0,2,1,1,No,Travel_Rarely,4,2,1,1,Yes,1,0.85,High Risk
+EMP-00902,57,Sales,Sales Executive,Male,Single,2971,1,2,17,0,6,2,4,4,2,No,Travel_Rarely,21,1,0,2,No,0,0.07,Low Risk
+EMP-00903,19,Research & Development,Manufacturing Director,Female,Married,15593,4,25,19,8,25,0,4,4,1,No,Travel_Rarely,5,7,3,3,No,0,0.06,Low Risk
+EMP-00904,37,Research & Development,Sales Representative,Male,Single,9055,5,30,12,5,38,1,1,4,2,Yes,Travel_Rarely,23,7,0,4,Yes,1,0.75,High Risk
+EMP-00905,18,Research & Development,Laboratory Technician,Female,Single,12441,3,7,4,0,18,4,1,3,1,No,Travel_Rarely,7,4,2,4,No,0,0.04,Low Risk
+EMP-00906,54,Research & Development,Laboratory Technician,Male,Married,15677,4,7,0,7,29,4,1,3,3,Yes,Travel_Rarely,23,8,0,1,No,0,0.07,Low Risk
+EMP-00907,26,Research & Development,Healthcare Representative,Female,Married,2868,1,34,17,4,13,6,2,3,3,No,Travel_Rarely,5,5,1,2,No,0,0.13,Low Risk
+EMP-00908,34,Sales,Healthcare Representative,Male,Married,19055,3,38,13,6,12,3,1,3,4,Yes,Non-Travel,20,4,3,2,Yes,1,0.68,High Risk
+EMP-00909,26,Research & Development,Laboratory Technician,Male,Single,2728,2,27,4,6,19,3,2,2,4,No,Travel_Rarely,8,2,3,1,Yes,1,0.81,High Risk
+EMP-00910,28,Research & Development,Human Resources,Female,Married,8632,2,3,5,14,25,6,3,2,4,No,Travel_Rarely,17,6,3,1,Yes,1,0.73,High Risk
+EMP-00911,32,Sales,Manufacturing Director,Female,Married,13043,4,15,15,6,26,6,1,4,1,No,Travel_Frequently,1,8,1,3,Yes,1,0.77,High Risk
+EMP-00912,41,Research & Development,Laboratory Technician,Female,Married,7403,3,12,11,5,24,5,4,3,3,Yes,Travel_Rarely,22,3,0,3,No,0,0.16,Low Risk
+EMP-00913,55,Sales,Research Scientist,Male,Single,16732,5,19,19,10,8,2,4,4,3,No,Travel_Frequently,18,6,3,1,Yes,1,0.71,High Risk
+EMP-00914,52,Sales,Human Resources,Male,Married,19526,3,4,17,7,11,0,2,1,3,No,Travel_Rarely,12,2,2,1,Yes,1,0.82,High Risk
+EMP-00915,47,Research & Development,Manufacturing Director,Female,Divorced,10340,4,36,1,8,9,3,1,3,2,No,Travel_Frequently,3,1,2,4,No,0,0.17,Low Risk
+EMP-00916,48,Research & Development,Laboratory Technician,Female,Single,7184,5,19,12,11,5,1,4,3,1,No,Non-Travel,20,0,2,2,Yes,1,0.67,High Risk
+EMP-00917,22,Research & Development,Sales Representative,Female,Divorced,1253,5,23,16,14,33,6,3,4,1,No,Travel_Rarely,14,5,2,3,Yes,1,0.69,High Risk
+EMP-00918,31,Sales,Research Director,Female,Married,5102,2,35,16,1,18,4,1,4,4,No,Travel_Rarely,16,4,2,1,No,0,0.04,Low Risk
+EMP-00919,28,Research & Development,Research Scientist,Female,Single,4542,3,33,15,6,5,0,3,1,2,No,Travel_Frequently,18,1,1,1,Yes,1,0.76,High Risk
+EMP-00920,26,Sales,Sales Representative,Male,Married,7212,5,33,17,14,1,5,4,4,2,No,Travel_Frequently,10,2,0,3,No,0,0.11,Low Risk
+EMP-00921,51,Research & Development,Healthcare Representative,Female,Single,5637,4,18,7,1,14,4,1,3,3,Yes,Travel_Frequently,23,8,1,4,Yes,1,0.78,High Risk
+EMP-00922,29,Human Resources,Healthcare Representative,Female,Single,12525,2,16,2,5,16,6,2,2,4,Yes,Travel_Rarely,15,2,2,4,No,0,0.22,Low Risk
+EMP-00923,52,Research & Development,Laboratory Technician,Female,Married,12471,5,4,16,1,15,0,4,1,1,No,Travel_Frequently,10,6,2,1,No,0,0.06,Low Risk
+EMP-00924,52,Research & Development,Healthcare Representative,Female,Married,13500,3,24,17,9,27,6,3,1,2,No,Travel_Rarely,1,0,3,2,No,0,0.1,Low Risk
+EMP-00925,18,Sales,Research Scientist,Female,Divorced,16247,2,17,5,5,20,3,1,3,3,No,Travel_Rarely,19,6,3,2,Yes,1,0.75,High Risk
+EMP-00926,57,Research & Development,Manufacturing Director,Male,Married,11532,3,7,7,1,7,3,3,2,1,No,Travel_Rarely,2,8,0,1,No,0,0.1,Low Risk
+EMP-00927,39,Research & Development,Manager,Male,Single,14518,3,26,12,0,9,2,3,4,3,No,Travel_Rarely,13,7,0,3,No,0,0.01,Low Risk
+EMP-00928,46,Research & Development,Sales Executive,Male,Married,7476,3,14,7,6,9,5,2,4,1,No,Travel_Rarely,25,6,0,2,Yes,1,0.66,High Risk
+EMP-00929,25,Research & Development,Manufacturing Director,Female,Married,2004,2,12,18,2,9,0,2,2,3,No,Travel_Rarely,16,9,1,3,Yes,1,0.74,High Risk
+EMP-00930,28,Sales,Manager,Female,Divorced,11286,5,15,5,13,8,5,4,2,1,No,Travel_Rarely,8,7,3,3,No,0,0.14,Low Risk
+EMP-00931,58,Sales,Human Resources,Male,Divorced,5717,1,21,14,11,27,1,2,3,4,No,Travel_Rarely,3,3,0,3,No,0,0.11,Low Risk
+EMP-00932,54,Research & Development,Research Scientist,Female,Divorced,4271,5,19,9,13,23,5,2,4,1,No,Non-Travel,21,1,3,4,No,0,0.08,Low Risk
+EMP-00933,31,Sales,Sales Representative,Male,Married,13714,2,12,16,12,18,6,4,3,1,No,Travel_Rarely,19,8,3,2,No,0,0.05,Low Risk
+EMP-00934,47,Sales,Manager,Male,Married,1209,1,19,0,3,32,6,4,4,1,No,Travel_Rarely,14,2,3,4,No,0,0.05,Low Risk
+EMP-00935,52,Human Resources,Research Scientist,Female,Single,6539,1,1,6,12,3,3,4,4,3,No,Travel_Rarely,11,3,3,2,No,0,0.12,Low Risk
+EMP-00936,38,Research & Development,Research Director,Female,Divorced,17537,1,34,12,5,2,2,4,2,2,No,Travel_Rarely,29,6,3,1,No,0,0.09,Low Risk
+EMP-00937,54,Research & Development,Sales Representative,Male,Single,9606,4,18,2,4,11,6,3,3,1,No,Travel_Rarely,12,1,3,3,No,0,0.1,Low Risk
+EMP-00938,22,Research & Development,Healthcare Representative,Male,Single,12616,2,36,18,3,17,3,3,2,1,Yes,Travel_Rarely,11,7,1,2,Yes,1,0.77,High Risk
+EMP-00939,36,Research & Development,Healthcare Representative,Male,Single,2284,4,5,14,8,22,4,4,3,4,Yes,Travel_Rarely,28,9,2,2,Yes,1,0.8,High Risk
+EMP-00940,31,Sales,Sales Representative,Male,Divorced,4148,1,13,4,5,19,3,4,4,1,No,Non-Travel,11,7,3,1,No,0,0.09,Low Risk
+EMP-00941,43,Sales,Human Resources,Male,Married,1768,4,3,10,5,5,0,1,1,4,No,Travel_Rarely,22,4,1,4,No,0,0.14,Low Risk
+EMP-00942,21,Sales,Human Resources,Male,Married,6607,4,21,17,1,33,2,1,1,1,Yes,Travel_Rarely,21,8,0,2,Yes,1,0.75,High Risk
+EMP-00943,42,Research & Development,Human Resources,Male,Divorced,19594,2,38,2,5,1,6,1,3,3,No,Travel_Rarely,27,7,1,2,No,0,0.08,Low Risk
+EMP-00944,59,Research & Development,Manager,Male,Divorced,8399,3,35,5,6,29,0,2,3,2,No,Travel_Rarely,18,0,1,4,No,0,0.11,Low Risk
+EMP-00945,42,Research & Development,Manager,Male,Single,1358,4,33,2,7,8,1,3,2,2,Yes,Travel_Rarely,10,8,1,4,Yes,1,0.81,High Risk
+EMP-00946,35,Research & Development,Laboratory Technician,Male,Single,1849,4,26,4,14,26,1,3,4,2,No,Travel_Rarely,16,4,3,2,No,0,0.11,Low Risk
+EMP-00947,57,Research & Development,Sales Executive,Female,Divorced,8498,1,6,8,13,33,3,1,1,3,No,Travel_Rarely,8,8,0,4,No,0,0.12,Low Risk
+EMP-00948,25,Sales,Sales Representative,Female,Divorced,5522,1,2,18,7,39,2,1,2,4,Yes,Travel_Rarely,6,8,1,1,No,0,0.18,Low Risk
+EMP-00949,56,Research & Development,Manufacturing Director,Male,Married,19928,1,32,12,8,23,5,3,3,2,No,Travel_Rarely,19,9,0,1,Yes,1,0.65,High Risk
+EMP-00950,57,Sales,Sales Executive,Male,Married,13773,5,1,5,9,16,2,2,4,3,No,Travel_Rarely,13,9,1,3,Yes,1,0.71,High Risk
+EMP-00951,31,Sales,Research Director,Male,Single,19215,4,15,10,10,28,2,1,2,3,No,Travel_Frequently,15,2,3,2,No,0,0.11,Low Risk
+EMP-00952,49,Sales,Manager,Male,Divorced,18856,1,24,13,12,35,2,4,2,1,No,Travel_Rarely,13,7,1,1,No,0,0.08,Low Risk
+EMP-00953,55,Research & Development,Manager,Male,Married,10628,2,14,5,11,11,3,1,3,4,Yes,Travel_Rarely,1,6,1,1,Yes,1,0.79,High Risk
+EMP-00954,50,Research & Development,Research Scientist,Male,Married,1329,5,23,5,2,30,0,3,4,3,No,Travel_Rarely,21,6,0,1,No,0,0.1,Low Risk
+EMP-00955,40,Sales,Sales Executive,Male,Single,6851,3,14,16,9,8,3,3,1,4,No,Non-Travel,28,9,0,3,No,0,0.18,Low Risk
+EMP-00956,32,Sales,Research Scientist,Female,Divorced,8032,4,30,10,14,18,5,1,2,2,Yes,Travel_Frequently,27,1,0,4,Yes,1,0.76,High Risk
+EMP-00957,50,Research & Development,Manufacturing Director,Male,Married,16326,4,13,14,6,16,0,1,3,2,No,Travel_Rarely,2,1,2,3,No,0,0.08,Low Risk
+EMP-00958,42,Sales,Research Scientist,Male,Single,6266,2,13,8,6,1,5,4,2,2,Yes,Non-Travel,13,1,0,3,Yes,1,0.86,High Risk
+EMP-00959,34,Research & Development,Sales Executive,Female,Married,5354,3,5,16,0,39,4,4,3,1,No,Travel_Rarely,2,1,1,3,No,0,0.03,Low Risk
+EMP-00960,50,Research & Development,Sales Representative,Male,Married,16082,3,13,6,7,4,4,2,3,1,Yes,Non-Travel,25,3,2,3,No,0,0.2,Low Risk
+EMP-00961,19,Research & Development,Research Director,Male,Married,5722,5,16,6,14,38,6,2,3,4,No,Travel_Rarely,11,6,0,2,No,0,0.19,Low Risk
+EMP-00962,31,Research & Development,Manager,Male,Married,18772,4,17,0,3,15,6,4,4,4,No,Travel_Rarely,13,1,3,2,No,0,0.05,Low Risk
+EMP-00963,57,Sales,Manufacturing Director,Male,Married,9911,1,19,7,4,16,0,2,1,1,No,Travel_Rarely,10,4,0,1,Yes,1,0.8,High Risk
+EMP-00964,57,Research & Development,Manager,Female,Divorced,4235,2,16,4,13,26,3,2,4,3,No,Travel_Rarely,23,6,3,3,No,0,0.09,Low Risk
+EMP-00965,56,Research & Development,Laboratory Technician,Male,Single,5576,2,15,18,5,6,5,1,1,4,No,Travel_Rarely,22,8,2,3,No,0,0.14,Low Risk
+EMP-00966,23,Research & Development,Research Director,Male,Single,2100,2,39,7,2,7,5,4,3,4,No,Travel_Rarely,15,7,3,1,No,0,0.05,Low Risk
+EMP-00967,23,Sales,Research Scientist,Male,Single,9864,2,38,16,4,7,6,1,1,2,Yes,Travel_Rarely,29,8,2,4,Yes,1,0.8,High Risk
+EMP-00968,20,Research & Development,Healthcare Representative,Male,Married,9708,1,31,18,9,22,6,1,4,4,No,Travel_Rarely,1,6,3,2,No,0,0.12,Low Risk
+EMP-00969,24,Research & Development,Sales Executive,Female,Married,19916,1,8,11,4,31,1,2,2,4,No,Travel_Rarely,14,2,0,3,No,0,0.15,Low Risk
+EMP-00970,25,Sales,Manager,Female,Divorced,18165,5,26,14,0,17,5,1,4,3,No,Non-Travel,10,0,2,4,No,0,0.05,Low Risk
+EMP-00971,59,Research & Development,Research Scientist,Male,Married,15439,4,32,3,2,37,3,3,4,4,No,Travel_Frequently,18,9,1,4,No,0,0.04,Low Risk
+EMP-00972,32,Research & Development,Manufacturing Director,Male,Married,12750,1,9,11,2,11,1,2,4,3,Yes,Non-Travel,11,6,1,3,No,0,0.06,Low Risk
+EMP-00973,46,Research & Development,Manager,Male,Divorced,10781,5,16,12,0,14,3,3,4,2,No,Travel_Frequently,7,5,1,3,No,0,0.04,Low Risk
+EMP-00974,50,Sales,Research Director,Female,Single,5995,3,35,13,12,27,2,2,4,1,No,Travel_Rarely,15,1,0,4,No,0,0.14,Low Risk
+EMP-00975,47,Research & Development,Research Director,Male,Divorced,18885,4,16,4,6,37,5,1,1,2,Yes,Travel_Rarely,3,0,1,2,Yes,1,0.86,High Risk
+EMP-00976,56,Human Resources,Manager,Male,Married,12986,1,17,15,0,30,2,2,1,3,No,Travel_Rarely,2,9,2,2,No,0,0.1,Low Risk
+EMP-00977,44,Research & Development,Manufacturing Director,Male,Married,13510,3,22,6,6,8,4,3,2,3,No,Travel_Rarely,22,3,1,3,No,0,0.21,Low Risk
+EMP-00978,53,Sales,Research Director,Male,Married,10268,5,33,14,3,7,4,2,4,4,No,Travel_Rarely,8,3,2,3,No,0,0.1,Low Risk
+EMP-00979,46,Research & Development,Research Director,Male,Married,1502,1,7,12,8,18,0,3,4,4,Yes,Travel_Frequently,8,5,1,1,Yes,1,0.82,High Risk
+EMP-00980,55,Sales,Sales Executive,Male,Single,10531,1,12,15,6,7,5,4,2,1,No,Travel_Rarely,11,4,3,1,No,0,0.13,Low Risk
+EMP-00981,50,Human Resources,Manufacturing Director,Male,Married,9009,3,22,11,4,33,6,1,2,3,Yes,Non-Travel,16,8,2,2,No,0,0.23,Low Risk
+EMP-00982,54,Research & Development,Manufacturing Director,Male,Married,18007,1,19,6,6,3,1,3,3,3,No,Travel_Rarely,2,7,1,1,No,0,0.06,Low Risk
+EMP-00983,44,Sales,Sales Representative,Male,Divorced,12542,2,21,15,8,30,2,4,2,2,No,Travel_Frequently,22,8,1,4,No,0,0.08,Low Risk
+EMP-00984,50,Research & Development,Sales Representative,Female,Married,18434,1,22,12,9,37,3,1,2,1,No,Travel_Rarely,28,9,1,4,No,0,0.27,Low Risk
+EMP-00985,21,Sales,Research Director,Male,Divorced,18713,4,34,2,5,2,5,4,2,2,Yes,Travel_Rarely,5,6,2,4,No,0,0.13,Low Risk
+EMP-00986,39,Human Resources,Healthcare Representative,Male,Married,14435,3,2,14,0,34,0,3,3,4,No,Non-Travel,7,8,2,4,No,0,0.11,Low Risk
+EMP-00987,19,Human Resources,Sales Representative,Female,Married,5114,4,33,2,5,18,3,1,1,4,No,Travel_Rarely,20,2,1,3,Yes,1,0.8,High Risk
+EMP-00988,27,Research & Development,Research Director,Male,Divorced,14568,5,32,6,0,28,2,4,3,2,Yes,Travel_Rarely,28,8,3,4,No,0,0.05,Low Risk
+EMP-00989,22,Sales,Human Resources,Female,Married,4367,4,16,17,12,9,5,3,1,4,No,Travel_Rarely,13,1,2,2,Yes,1,0.76,High Risk
+EMP-00990,27,Research & Development,Laboratory Technician,Female,Divorced,9095,2,18,13,11,11,6,4,2,2,No,Travel_Rarely,2,8,2,1,No,0,0.06,Low Risk
+EMP-00991,50,Sales,Laboratory Technician,Male,Married,6141,2,29,17,3,29,2,1,3,3,No,Travel_Rarely,26,5,3,2,No,0,0.08,Low Risk
+EMP-00992,55,Sales,Manufacturing Director,Female,Married,4951,4,22,18,13,29,5,1,3,3,Yes,Travel_Rarely,3,3,0,3,No,0,0.22,Low Risk
+EMP-00993,30,Research & Development,Healthcare Representative,Male,Single,15887,5,14,13,7,17,5,1,1,4,Yes,Travel_Rarely,9,1,3,1,No,0,0.21,Low Risk
+EMP-00994,48,Sales,Sales Executive,Male,Married,2573,1,13,19,4,23,2,3,3,1,No,Travel_Rarely,10,9,1,1,No,0,0.06,Low Risk
+EMP-00995,53,Research & Development,Sales Representative,Male,Single,14359,2,1,5,14,31,2,4,3,3,No,Travel_Rarely,24,2,2,1,No,0,0.1,Low Risk
+EMP-00996,41,Human Resources,Human Resources,Male,Married,3768,4,38,7,4,8,3,4,4,4,Yes,Travel_Frequently,13,4,2,4,No,0,0.13,Low Risk
+EMP-00997,32,Sales,Research Director,Female,Single,6302,4,17,6,12,23,0,3,1,1,No,Travel_Frequently,25,8,2,3,Yes,1,0.76,High Risk
+EMP-00998,46,Sales,Healthcare Representative,Female,Single,14746,4,5,19,9,25,2,1,3,4,Yes,Travel_Rarely,21,6,2,2,No,0,0.23,Low Risk
+EMP-00999,25,Human Resources,Manufacturing Director,Female,Single,2211,1,31,17,10,2,4,2,3,2,No,Travel_Rarely,13,2,0,4,No,0,0.04,Low Risk
+EMP-01000,22,Sales,Sales Representative,Female,Single,16445,3,20,17,7,22,0,1,2,4,No,Travel_Rarely,5,3,2,1,Yes,1,0.79,High Risk
+EMP-01001,46,Research & Development,Healthcare Representative,Female,Single,16815,5,39,14,7,10,4,2,4,2,No,Travel_Frequently,23,1,2,2,Yes,1,0.54,Medium Risk
+EMP-01002,21,Human Resources,Sales Representative,Female,Divorced,2160,3,27,19,0,9,3,1,4,3,No,Travel_Frequently,7,7,0,2,No,0,0.13,Low Risk
+EMP-01003,29,Human Resources,Sales Executive,Male,Divorced,8041,5,26,18,12,35,2,3,2,3,Yes,Non-Travel,17,5,1,2,No,0,0.12,Low Risk
+EMP-01004,19,Research & Development,Sales Executive,Male,Married,19767,5,1,1,12,12,0,2,2,4,No,Travel_Rarely,28,2,1,3,Yes,1,0.78,High Risk
+EMP-01005,44,Sales,Laboratory Technician,Male,Divorced,11846,4,32,7,4,28,6,3,2,1,No,Travel_Rarely,15,4,0,4,No,0,0.09,Low Risk
+EMP-01006,48,Sales,Research Scientist,Female,Single,6876,2,15,10,11,37,2,2,2,4,No,Travel_Rarely,5,4,1,3,No,0,0.12,Low Risk
+EMP-01007,53,Research & Development,Research Scientist,Male,Divorced,13889,4,38,17,4,12,5,4,4,4,No,Travel_Rarely,24,0,1,1,No,0,0.04,Low Risk
+EMP-01008,53,Research & Development,Sales Representative,Male,Single,14882,1,21,12,7,25,2,2,3,3,No,Travel_Rarely,7,4,3,1,Yes,1,0.78,High Risk
+EMP-01009,43,Research & Development,Research Scientist,Male,Married,15738,5,12,8,0,19,6,2,3,3,Yes,Travel_Rarely,27,5,3,2,No,0,0.1,Low Risk
+EMP-01010,44,Sales,Manufacturing Director,Male,Married,2095,2,1,8,6,4,0,2,2,4,No,Travel_Frequently,2,9,3,2,Yes,1,0.78,High Risk
+EMP-01011,22,Sales,Research Scientist,Male,Single,6901,5,13,16,6,19,2,4,1,3,Yes,Travel_Rarely,24,9,0,2,Yes,1,0.82,High Risk
+EMP-01012,37,Sales,Manager,Male,Married,9215,5,37,6,12,13,2,3,2,2,Yes,Travel_Frequently,18,1,2,3,Yes,1,0.78,High Risk
+EMP-01013,28,Research & Development,Research Director,Female,Married,13911,4,27,8,8,13,1,4,3,4,No,Travel_Rarely,10,2,0,4,No,0,0.04,Low Risk
+EMP-01014,27,Research & Development,Manufacturing Director,Male,Divorced,15123,2,6,0,1,7,1,2,1,3,No,Non-Travel,1,9,0,3,Yes,1,0.78,High Risk
+EMP-01015,57,Human Resources,Healthcare Representative,Female,Married,2079,2,17,1,14,12,0,1,2,4,No,Non-Travel,27,4,0,1,Yes,1,0.85,High Risk
+EMP-01016,55,Research & Development,Manufacturing Director,Male,Single,13510,5,35,3,2,23,0,4,1,3,Yes,Non-Travel,27,2,0,2,Yes,1,0.84,High Risk
+EMP-01017,23,Sales,Laboratory Technician,Male,Married,19344,2,35,13,3,14,5,1,2,2,No,Travel_Frequently,14,4,3,2,No,0,0.17,Low Risk
+EMP-01018,25,Research & Development,Healthcare Representative,Male,Single,2473,2,3,3,0,0,5,4,4,2,No,Travel_Frequently,27,4,0,3,No,0,0.06,Low Risk
+EMP-01019,40,Research & Development,Human Resources,Male,Married,5888,4,29,1,14,21,2,4,3,4,No,Travel_Rarely,19,7,3,1,Yes,1,0.67,High Risk
+EMP-01020,43,Research & Development,Research Director,Male,Single,5979,3,23,7,6,33,4,2,2,2,Yes,Travel_Rarely,16,9,2,4,Yes,1,0.86,High Risk
+EMP-01021,29,Research & Development,Research Director,Male,Married,2212,1,19,17,13,39,0,3,1,2,No,Travel_Rarely,19,8,1,2,No,0,0.11,Low Risk
+EMP-01022,43,Research & Development,Research Director,Male,Married,10001,3,30,18,9,2,6,3,3,3,No,Travel_Frequently,6,7,3,2,Yes,1,0.74,High Risk
+EMP-01023,30,Research & Development,Research Director,Male,Married,14248,2,23,13,2,25,2,2,2,4,No,Non-Travel,12,2,0,1,Yes,1,0.86,High Risk
+EMP-01024,57,Sales,Sales Representative,Male,Divorced,1419,5,6,19,2,13,4,4,2,3,Yes,Travel_Rarely,3,0,2,2,Yes,1,0.74,High Risk
+EMP-01025,35,Sales,Research Director,Female,Divorced,16608,1,25,9,2,7,1,3,2,3,No,Travel_Rarely,7,2,0,4,No,0,0.1,Low Risk
+EMP-01026,42,Research & Development,Research Director,Female,Married,4659,1,12,16,7,15,5,3,2,1,No,Travel_Rarely,24,0,2,3,No,0,0.06,Low Risk
+EMP-01027,50,Sales,Research Director,Male,Married,6283,5,7,7,8,20,6,3,4,2,No,Non-Travel,3,8,1,1,No,0,0.14,Low Risk
+EMP-01028,57,Sales,Sales Representative,Female,Single,11715,1,4,13,9,9,0,2,3,3,Yes,Travel_Rarely,25,2,2,2,Yes,1,0.72,High Risk
+EMP-01029,29,Sales,Sales Executive,Male,Married,17165,5,12,7,12,24,2,1,4,3,Yes,Travel_Rarely,17,7,2,2,No,0,0.1,Low Risk
+EMP-01030,53,Research & Development,Manufacturing Director,Female,Single,2340,1,28,4,13,37,1,1,3,3,No,Travel_Rarely,15,5,1,4,No,0,0.08,Low Risk
+EMP-01031,21,Sales,Manufacturing Director,Female,Single,15805,3,19,15,1,21,3,1,2,2,No,Travel_Rarely,19,2,1,3,No,0,0.11,Low Risk
+EMP-01032,22,Research & Development,Healthcare Representative,Female,Divorced,11584,1,13,7,9,3,1,1,3,2,No,Travel_Rarely,28,8,2,4,No,0,0.1,Low Risk
+EMP-01033,54,Human Resources,Manager,Male,Married,15780,4,31,9,14,3,2,1,1,2,No,Travel_Rarely,19,7,0,3,No,0,0.13,Low Risk
+EMP-01034,25,Sales,Manufacturing Director,Male,Married,6137,5,26,7,9,29,5,3,3,4,Yes,Travel_Frequently,23,2,3,4,Yes,1,0.79,High Risk
+EMP-01035,59,Sales,Research Scientist,Male,Single,18745,1,24,8,0,1,4,3,1,3,No,Travel_Rarely,11,6,0,3,No,0,0.08,Low Risk
+EMP-01036,45,Sales,Manager,Male,Married,1591,5,3,17,13,28,6,4,1,2,No,Travel_Rarely,27,4,3,2,Yes,1,0.67,High Risk
+EMP-01037,48,Research & Development,Research Director,Male,Single,1526,4,20,2,8,35,6,3,4,3,No,Travel_Frequently,21,1,1,2,Yes,1,0.83,High Risk
+EMP-01038,26,Sales,Research Director,Male,Single,8855,1,17,16,5,20,3,2,3,4,No,Non-Travel,20,7,0,2,No,0,0.07,Low Risk
+EMP-01039,46,Research & Development,Sales Representative,Male,Single,11695,1,38,19,13,20,6,4,2,1,No,Non-Travel,2,0,1,1,No,0,0.16,Low Risk
+EMP-01040,31,Sales,Manager,Male,Married,2292,4,14,14,14,20,3,3,3,4,No,Travel_Rarely,7,3,2,3,No,0,0.05,Low Risk
+EMP-01041,57,Research & Development,Research Scientist,Female,Married,19038,4,37,16,8,3,5,4,4,2,No,Non-Travel,19,3,2,1,Yes,1,0.72,High Risk
+EMP-01042,58,Research & Development,Sales Representative,Female,Single,17571,4,23,7,5,0,3,4,1,2,No,Travel_Rarely,7,9,0,3,No,0,0.15,Low Risk
+EMP-01043,39,Research & Development,Healthcare Representative,Female,Married,9625,5,7,1,1,25,0,1,1,4,Yes,Travel_Frequently,10,4,1,2,No,0,0.13,Low Risk
+EMP-01044,28,Human Resources,Manager,Male,Single,7431,4,27,16,0,1,2,4,4,3,No,Travel_Rarely,12,3,0,1,No,0,0.04,Low Risk
+EMP-01045,40,Sales,Research Director,Female,Married,16926,5,20,17,13,8,6,3,4,2,No,Travel_Rarely,23,0,0,1,No,0,0.06,Low Risk
+EMP-01046,18,Research & Development,Research Director,Female,Divorced,12704,3,15,4,7,17,3,1,3,2,No,Travel_Rarely,27,6,3,4,Yes,1,0.74,High Risk
+EMP-01047,54,Sales,Laboratory Technician,Male,Married,1437,1,15,8,2,10,1,3,1,4,Yes,Travel_Rarely,18,9,2,3,No,0,0.16,Low Risk
+EMP-01048,38,Research & Development,Sales Representative,Male,Divorced,11780,1,34,8,0,24,4,1,4,3,No,Travel_Frequently,23,1,0,4,No,0,0.06,Low Risk
+EMP-01049,43,Research & Development,Sales Executive,Female,Divorced,18216,2,16,1,14,25,2,3,3,4,Yes,Travel_Rarely,6,9,2,1,No,0,0.12,Low Risk
+EMP-01050,53,Research & Development,Sales Executive,Male,Married,9988,3,8,1,7,35,5,1,3,4,Yes,Travel_Rarely,26,2,3,1,No,0,0.15,Low Risk
+EMP-01051,40,Sales,Sales Representative,Male,Married,9953,4,34,18,11,34,6,1,2,3,No,Travel_Rarely,20,4,1,2,No,0,0.14,Low Risk
+EMP-01052,18,Sales,Human Resources,Male,Divorced,6794,4,28,2,0,37,1,2,1,3,No,Travel_Rarely,27,7,0,4,No,0,0.07,Low Risk
+EMP-01053,57,Research & Development,Sales Representative,Male,Married,4574,3,38,16,7,2,0,3,3,1,Yes,Non-Travel,21,9,2,4,No,0,0.17,Low Risk
+EMP-01054,32,Research & Development,Healthcare Representative,Female,Single,17301,4,17,13,0,34,3,4,4,4,No,Travel_Frequently,28,7,0,4,No,0,0.03,Low Risk
+EMP-01055,38,Sales,Research Director,Female,Divorced,1684,2,11,13,8,39,1,1,1,3,No,Non-Travel,8,1,1,3,Yes,1,0.72,High Risk
+EMP-01056,26,Research & Development,Research Scientist,Male,Married,5233,5,18,13,13,21,2,3,4,2,Yes,Travel_Rarely,5,8,0,1,No,0,0.12,Low Risk
+EMP-01057,26,Sales,Human Resources,Male,Single,17961,1,21,5,8,7,6,1,4,1,No,Travel_Rarely,3,5,0,4,No,0,0.06,Low Risk
+EMP-01058,27,Research & Development,Manager,Male,Married,13997,3,14,2,11,14,1,2,3,4,No,Travel_Rarely,2,8,2,2,No,0,0.04,Low Risk
+EMP-01059,43,Research & Development,Human Resources,Male,Divorced,9007,1,0,0,12,6,0,2,3,3,No,Travel_Rarely,22,3,1,1,Yes,1,0.79,High Risk
+EMP-01060,58,Research & Development,Research Scientist,Male,Married,17611,5,1,15,8,18,4,2,2,1,Yes,Travel_Rarely,6,2,3,2,No,0,0.26,Low Risk
+EMP-01061,52,Sales,Laboratory Technician,Female,Married,3328,3,7,3,2,39,3,2,4,1,Yes,Travel_Frequently,7,4,1,1,Yes,1,0.75,High Risk
+EMP-01062,42,Research & Development,Research Director,Male,Married,10019,5,21,0,3,16,2,4,3,2,No,Travel_Rarely,8,4,1,2,No,0,0.07,Low Risk
+EMP-01063,43,Sales,Sales Executive,Male,Married,17814,4,24,16,4,0,6,4,2,1,No,Travel_Rarely,4,3,3,4,No,0,0.13,Low Risk
+EMP-01064,28,Human Resources,Sales Representative,Female,Married,10255,4,1,17,5,28,3,1,1,4,No,Travel_Rarely,12,6,0,4,Yes,1,0.75,High Risk
+EMP-01065,55,Sales,Sales Representative,Male,Married,19093,4,8,7,8,12,3,3,2,3,No,Travel_Rarely,24,7,2,2,No,0,0.1,Low Risk
+EMP-01066,19,Research & Development,Sales Executive,Female,Married,6782,5,8,1,12,28,5,2,2,1,Yes,Travel_Frequently,12,4,0,3,No,0,0.14,Low Risk
+EMP-01067,24,Human Resources,Human Resources,Female,Married,2234,5,12,17,10,5,3,2,4,1,No,Travel_Rarely,17,8,0,2,No,0,0.14,Low Risk
+EMP-01068,35,Research & Development,Research Director,Female,Married,6205,5,5,15,11,4,1,4,1,4,Yes,Travel_Rarely,22,6,3,1,No,0,0.18,Low Risk
+EMP-01069,44,Research & Development,Manufacturing Director,Male,Married,2420,1,29,9,3,33,1,4,4,2,No,Travel_Rarely,22,6,3,2,No,0,0.07,Low Risk
+EMP-01070,51,Research & Development,Healthcare Representative,Male,Divorced,18152,5,14,7,13,10,4,2,4,2,No,Non-Travel,19,7,0,2,No,0,0.11,Low Risk
+EMP-01071,44,Human Resources,Research Scientist,Male,Single,10596,4,14,11,13,8,0,3,2,3,No,Non-Travel,9,3,1,1,No,0,0.11,Low Risk
+EMP-01072,34,Research & Development,Human Resources,Male,Single,5355,2,6,15,5,37,6,1,2,4,No,Travel_Rarely,12,9,2,4,Yes,1,0.74,High Risk
+EMP-01073,41,Research & Development,Manager,Female,Married,18922,5,10,11,12,39,6,1,3,2,No,Travel_Rarely,28,5,1,1,No,0,0.11,Low Risk
+EMP-01074,42,Research & Development,Laboratory Technician,Female,Divorced,18715,2,39,10,0,8,2,1,2,3,Yes,Travel_Rarely,21,4,0,2,Yes,1,0.7,High Risk
+EMP-01075,24,Research & Development,Sales Representative,Female,Single,9261,4,37,19,1,7,1,1,3,3,Yes,Travel_Rarely,17,0,0,1,No,0,0.12,Low Risk
+EMP-01076,23,Research & Development,Human Resources,Female,Single,14765,5,39,18,7,39,3,3,4,2,No,Non-Travel,23,8,2,2,No,0,0.11,Low Risk
+EMP-01077,41,Research & Development,Laboratory Technician,Female,Single,6944,1,1,0,3,2,0,3,2,4,No,Non-Travel,10,1,1,4,No,0,0.15,Low Risk
+EMP-01078,50,Sales,Research Scientist,Male,Married,8126,1,38,2,9,12,2,3,1,1,No,Travel_Frequently,19,5,0,2,No,0,0.08,Low Risk
+EMP-01079,46,Sales,Sales Representative,Male,Single,17864,2,9,11,6,18,6,4,1,2,Yes,Travel_Rarely,26,7,0,2,Yes,1,0.84,High Risk
+EMP-01080,39,Sales,Sales Representative,Female,Married,6263,1,16,8,3,33,2,2,4,1,No,Non-Travel,26,2,3,4,No,0,0.09,Low Risk
+EMP-01081,43,Sales,Manufacturing Director,Male,Married,16300,1,6,4,13,31,2,3,4,1,No,Travel_Rarely,11,4,2,1,No,0,0.03,Low Risk
+EMP-01082,45,Sales,Human Resources,Male,Divorced,3793,1,39,0,8,15,6,1,2,4,Yes,Travel_Frequently,20,6,3,3,Yes,1,0.76,High Risk
+EMP-01083,38,Research & Development,Research Director,Male,Married,3892,4,38,9,8,35,2,3,3,4,No,Travel_Rarely,22,3,3,3,No,0,0.09,Low Risk
+EMP-01084,24,Sales,Sales Executive,Female,Single,2198,1,3,16,3,17,4,2,2,3,No,Travel_Rarely,24,4,3,2,No,0,0.15,Low Risk
+EMP-01085,34,Research & Development,Sales Executive,Male,Married,19756,3,34,3,12,13,2,4,3,4,Yes,Travel_Rarely,13,0,0,2,No,0,0.14,Low Risk
+EMP-01086,37,Sales,Healthcare Representative,Female,Divorced,19276,5,35,14,14,29,0,1,2,3,Yes,Travel_Rarely,4,3,1,4,No,0,0.21,Low Risk
+EMP-01087,58,Sales,Manager,Female,Married,2883,1,30,18,7,1,1,4,1,2,Yes,Travel_Rarely,15,6,3,1,Yes,1,0.79,High Risk
+EMP-01088,37,Research & Development,Laboratory Technician,Male,Divorced,1797,1,24,7,5,12,0,3,1,1,Yes,Travel_Frequently,12,9,1,3,No,0,0.16,Low Risk
+EMP-01089,39,Research & Development,Human Resources,Male,Divorced,9209,1,12,14,0,26,3,1,3,4,No,Travel_Rarely,25,6,0,3,Yes,1,0.73,High Risk
+EMP-01090,45,Sales,Manager,Male,Single,9235,3,17,6,14,16,5,1,2,2,Yes,Travel_Rarely,24,9,3,4,No,0,0.17,Low Risk
+EMP-01091,57,Research & Development,Manufacturing Director,Female,Married,17538,1,20,14,6,30,4,3,4,3,Yes,Travel_Rarely,26,9,0,4,Yes,1,0.8,High Risk
+EMP-01092,24,Research & Development,Sales Representative,Female,Single,16257,1,0,7,0,14,4,3,3,4,No,Travel_Rarely,10,3,3,3,No,0,0.08,Low Risk
+EMP-01093,18,Sales,Research Director,Female,Married,9050,5,35,9,2,19,3,2,1,1,No,Non-Travel,22,5,3,1,No,0,0.11,Low Risk
+EMP-01094,49,Sales,Human Resources,Male,Single,6947,3,7,17,7,4,6,3,3,2,No,Travel_Rarely,7,4,0,1,No,0,0.04,Low Risk
+EMP-01095,30,Human Resources,Manager,Male,Married,10617,3,20,3,14,6,0,3,2,4,No,Travel_Rarely,24,0,2,1,No,0,0.09,Low Risk
+EMP-01096,47,Research & Development,Manager,Male,Divorced,2892,1,20,14,8,17,0,3,4,4,No,Non-Travel,2,7,2,2,Yes,1,0.74,High Risk
+EMP-01097,40,Research & Development,Research Director,Female,Single,4424,3,26,10,2,10,3,1,4,2,Yes,Travel_Frequently,21,6,1,1,No,0,0.13,Low Risk
+EMP-01098,36,Research & Development,Healthcare Representative,Male,Divorced,10450,2,18,2,0,31,6,2,3,3,No,Travel_Rarely,29,4,1,2,No,0,0.04,Low Risk
+EMP-01099,49,Sales,Laboratory Technician,Male,Single,14418,3,22,14,0,26,5,1,2,3,No,Travel_Frequently,7,9,0,2,Yes,1,0.73,High Risk
+EMP-01100,47,Research & Development,Laboratory Technician,Male,Single,3015,3,34,2,6,25,2,3,2,4,No,Travel_Rarely,8,9,0,4,Yes,1,0.78,High Risk
+EMP-01101,46,Sales,Manager,Male,Divorced,5833,3,39,14,4,36,6,2,4,3,No,Travel_Frequently,21,6,0,2,Yes,1,0.8,High Risk
+EMP-01102,46,Research & Development,Research Scientist,Male,Married,10894,4,4,5,12,27,2,3,1,3,No,Travel_Rarely,19,9,2,2,No,0,0.18,Low Risk
+EMP-01103,47,Research & Development,Manager,Male,Married,16942,4,7,0,13,1,1,1,2,2,No,Non-Travel,6,2,2,4,No,0,0.12,Low Risk
+EMP-01104,33,Research & Development,Manager,Male,Single,10065,4,10,13,0,19,0,1,4,3,Yes,Travel_Rarely,21,7,3,1,No,0,0.06,Low Risk
+EMP-01105,57,Sales,Research Director,Male,Married,1565,3,15,15,5,3,0,3,4,3,Yes,Travel_Rarely,8,4,3,1,Yes,1,0.81,High Risk
+EMP-01106,36,Sales,Sales Representative,Female,Married,8412,2,38,0,13,12,3,2,2,2,No,Travel_Rarely,25,1,0,3,Yes,1,0.76,High Risk
+EMP-01107,35,Research & Development,Research Director,Female,Married,19402,3,23,16,5,23,3,1,2,4,No,Travel_Rarely,25,1,0,3,No,0,0.18,Low Risk
+EMP-01108,18,Research & Development,Human Resources,Male,Married,11077,1,20,7,13,37,2,3,3,4,Yes,Non-Travel,28,3,1,2,No,0,0.09,Low Risk
+EMP-01109,31,Research & Development,Manager,Female,Divorced,11315,2,22,17,3,39,6,4,1,2,No,Travel_Rarely,28,6,2,3,No,0,0.11,Low Risk
+EMP-01110,19,Sales,Laboratory Technician,Male,Married,13834,4,37,15,6,28,0,3,3,1,Yes,Travel_Rarely,22,9,0,4,No,0,0.09,Low Risk
+EMP-01111,45,Research & Development,Laboratory Technician,Male,Divorced,3314,5,7,5,6,35,0,3,3,2,Yes,Travel_Rarely,20,3,2,3,No,0,0.25,Low Risk
+EMP-01112,47,Sales,Sales Executive,Female,Married,5412,2,6,9,11,1,4,2,4,1,No,Travel_Rarely,4,8,0,3,No,0,0.11,Low Risk
+EMP-01113,55,Human Resources,Healthcare Representative,Female,Married,4883,4,1,9,8,17,1,3,4,3,Yes,Non-Travel,25,1,3,2,No,0,0.14,Low Risk
+EMP-01114,21,Sales,Manufacturing Director,Female,Single,12384,2,29,4,11,7,1,4,1,4,Yes,Travel_Rarely,20,5,0,4,No,0,0.12,Low Risk
+EMP-01115,18,Research & Development,Human Resources,Male,Married,11051,2,12,11,0,14,2,3,3,1,Yes,Travel_Rarely,24,3,3,3,Yes,1,0.75,High Risk
+EMP-01116,25,Sales,Human Resources,Male,Divorced,9216,3,22,19,4,16,5,4,3,1,No,Travel_Frequently,9,5,1,1,No,0,0.05,Low Risk
+EMP-01117,46,Human Resources,Healthcare Representative,Female,Single,12695,1,28,16,14,22,6,1,4,3,Yes,Travel_Frequently,5,9,1,4,No,0,0.11,Low Risk
+EMP-01118,56,Research & Development,Manufacturing Director,Male,Single,8902,5,37,13,9,1,0,3,4,4,No,Travel_Rarely,29,8,1,4,No,0,0.08,Low Risk
+EMP-01119,20,Sales,Sales Representative,Male,Married,14187,4,36,13,2,5,4,2,2,3,No,Travel_Rarely,6,9,0,2,No,0,0.17,Low Risk
+EMP-01120,49,Sales,Manager,Female,Single,18573,2,19,2,6,28,6,3,3,4,No,Travel_Frequently,19,8,1,4,Yes,1,0.71,High Risk
+EMP-01121,27,Sales,Manufacturing Director,Female,Divorced,13288,5,32,11,3,26,0,4,1,4,Yes,Travel_Frequently,12,8,0,4,Yes,1,0.79,High Risk
+EMP-01122,27,Sales,Research Scientist,Female,Divorced,15210,2,28,19,3,36,3,4,3,3,No,Travel_Frequently,5,8,2,4,No,0,0.03,Low Risk
+EMP-01123,36,Human Resources,Sales Executive,Male,Married,7884,1,14,17,12,33,6,2,4,1,Yes,Non-Travel,5,2,3,4,Yes,1,0.7,High Risk
+EMP-01124,51,Research & Development,Manufacturing Director,Female,Single,11559,5,22,11,11,17,2,4,2,2,No,Travel_Frequently,18,8,2,4,No,0,0.22,Low Risk
+EMP-01125,50,Research & Development,Manufacturing Director,Male,Married,19125,4,2,1,0,9,6,3,3,4,No,Travel_Frequently,26,2,0,4,No,0,0.07,Low Risk
+EMP-01126,40,Research & Development,Sales Executive,Male,Married,4688,2,36,1,0,37,5,4,1,4,Yes,Non-Travel,6,9,1,4,No,0,0.12,Low Risk
+EMP-01127,45,Research & Development,Manager,Female,Divorced,15114,1,28,16,9,16,6,3,4,2,No,Travel_Rarely,9,2,3,1,No,0,0.1,Low Risk
+EMP-01128,49,Sales,Manufacturing Director,Male,Married,6369,5,7,9,1,12,6,3,2,2,Yes,Travel_Rarely,11,4,1,4,No,0,0.11,Low Risk
+EMP-01129,24,Sales,Sales Executive,Male,Married,12938,2,21,17,14,26,6,4,3,3,Yes,Travel_Rarely,23,5,2,2,No,0,0.15,Low Risk
+EMP-01130,46,Research & Development,Sales Executive,Female,Married,5023,2,28,18,1,1,1,2,1,4,No,Travel_Rarely,14,8,0,1,Yes,1,0.86,High Risk
+EMP-01131,25,Human Resources,Sales Executive,Male,Divorced,16982,4,1,0,0,33,0,1,4,3,No,Travel_Frequently,24,0,3,4,No,0,0.06,Low Risk
+EMP-01132,18,Sales,Research Director,Male,Married,18100,1,0,3,7,30,5,2,1,2,Yes,Travel_Frequently,2,7,3,3,No,0,0.15,Low Risk
+EMP-01133,20,Sales,Research Director,Male,Married,4967,3,19,3,5,22,2,1,3,3,Yes,Travel_Frequently,27,3,0,2,No,0,0.13,Low Risk
+EMP-01134,41,Research & Development,Research Scientist,Male,Single,8423,2,20,1,5,6,1,2,4,4,Yes,Non-Travel,29,9,0,1,No,0,0.17,Low Risk
+EMP-01135,40,Human Resources,Sales Representative,Male,Married,7450,5,36,18,9,37,0,3,3,1,No,Travel_Rarely,14,6,3,2,No,0,0.08,Low Risk
+EMP-01136,25,Sales,Research Director,Female,Married,13213,4,7,11,9,32,4,3,2,1,No,Travel_Frequently,25,5,2,1,No,0,0.11,Low Risk
+EMP-01137,54,Research & Development,Research Director,Female,Single,4215,4,26,9,8,11,2,4,3,4,Yes,Travel_Rarely,19,5,2,3,Yes,1,0.77,High Risk
+EMP-01138,20,Research & Development,Sales Representative,Male,Married,1390,2,34,12,4,11,0,1,2,3,Yes,Travel_Rarely,10,6,1,2,Yes,1,0.81,High Risk
+EMP-01139,50,Sales,Healthcare Representative,Female,Single,1232,2,5,19,14,18,1,1,3,2,No,Travel_Rarely,5,3,3,2,Yes,1,0.66,High Risk
+EMP-01140,45,Sales,Sales Executive,Male,Single,8634,2,18,14,3,8,1,4,1,2,No,Travel_Frequently,23,5,0,1,Yes,1,0.79,High Risk
+EMP-01141,25,Research & Development,Human Resources,Male,Single,12498,3,17,2,14,9,4,2,1,1,No,Travel_Rarely,4,2,0,1,No,0,0.12,Low Risk
+EMP-01142,51,Human Resources,Sales Representative,Female,Single,11916,2,0,19,10,16,2,4,4,3,No,Travel_Frequently,7,4,0,3,Yes,1,0.61,High Risk
+EMP-01143,52,Sales,Research Scientist,Male,Married,1233,1,24,12,5,39,2,2,1,2,Yes,Travel_Rarely,24,1,0,4,Yes,1,0.8,High Risk
+EMP-01144,49,Research & Development,Manager,Female,Single,2391,5,26,7,7,38,5,4,1,2,No,Travel_Rarely,13,2,3,1,Yes,1,0.83,High Risk
+EMP-01145,41,Research & Development,Research Scientist,Male,Single,12084,2,6,6,13,9,0,1,2,4,No,Travel_Rarely,10,8,2,1,No,0,0.18,Low Risk
+EMP-01146,31,Research & Development,Sales Executive,Female,Divorced,10447,3,28,7,0,11,5,1,1,3,No,Travel_Rarely,10,5,1,1,No,0,0.08,Low Risk
+EMP-01147,49,Research & Development,Sales Representative,Male,Married,15184,5,30,17,6,14,1,2,2,3,Yes,Non-Travel,4,2,2,3,Yes,1,0.83,High Risk
+EMP-01148,33,Research & Development,Research Scientist,Male,Married,12882,4,35,8,7,30,1,1,2,2,No,Travel_Rarely,16,1,1,4,No,0,0.09,Low Risk
+EMP-01149,21,Research & Development,Research Scientist,Male,Married,15838,2,18,5,8,14,6,1,2,3,No,Non-Travel,15,4,0,4,No,0,0.09,Low Risk
+EMP-01150,54,Research & Development,Healthcare Representative,Female,Married,18273,5,5,3,10,27,4,1,3,3,No,Non-Travel,21,9,0,3,No,0,0.09,Low Risk
+EMP-01151,38,Research & Development,Healthcare Representative,Male,Single,8902,4,24,14,7,3,4,1,2,3,No,Non-Travel,11,4,3,4,No,0,0.19,Low Risk
+EMP-01152,31,Research & Development,Sales Representative,Female,Divorced,13879,3,30,4,6,35,2,3,3,4,No,Travel_Rarely,19,0,0,2,Yes,1,0.7,High Risk
+EMP-01153,48,Research & Development,Sales Executive,Male,Single,18129,1,8,4,2,0,5,4,2,2,No,Non-Travel,21,2,3,3,No,0,0.14,Low Risk
+EMP-01154,35,Sales,Research Director,Male,Married,10911,2,19,6,1,33,1,4,3,1,No,Travel_Rarely,24,6,3,1,No,0,0.07,Low Risk
+EMP-01155,24,Research & Development,Laboratory Technician,Male,Married,1427,1,9,8,14,16,6,3,4,3,No,Travel_Rarely,3,8,3,4,No,0,0.09,Low Risk
+EMP-01156,27,Research & Development,Manufacturing Director,Female,Married,1731,3,36,6,2,38,0,1,4,2,Yes,Travel_Rarely,15,4,0,2,No,0,0.06,Low Risk
+EMP-01157,24,Sales,Human Resources,Female,Married,1799,5,26,8,3,37,6,4,3,1,No,Non-Travel,16,3,0,3,Yes,1,0.76,High Risk
+EMP-01158,50,Research & Development,Manufacturing Director,Male,Married,8025,5,12,19,3,32,3,4,4,4,No,Travel_Rarely,14,2,2,3,No,0,0.03,Low Risk
+EMP-01159,40,Research & Development,Healthcare Representative,Female,Single,15481,3,1,9,5,20,0,4,1,2,No,Travel_Rarely,29,9,1,1,No,0,0.25,Low Risk
+EMP-01160,38,Sales,Sales Representative,Male,Married,8624,3,20,3,11,25,4,2,2,4,No,Travel_Rarely,5,8,2,1,Yes,1,0.87,High Risk
+EMP-01161,36,Research & Development,Manufacturing Director,Female,Divorced,15961,2,32,5,6,35,0,3,3,2,No,Travel_Rarely,26,6,0,3,Yes,1,0.78,High Risk
+EMP-01162,36,Sales,Sales Executive,Female,Divorced,19922,4,23,13,11,4,1,2,4,4,No,Travel_Rarely,17,6,1,2,No,0,0.03,Low Risk
+EMP-01163,53,Sales,Human Resources,Male,Single,9232,1,33,8,3,32,5,2,4,2,Yes,Travel_Frequently,18,7,3,1,Yes,1,0.76,High Risk
+EMP-01164,46,Research & Development,Manufacturing Director,Male,Married,4367,1,8,0,9,0,6,3,1,4,Yes,Travel_Rarely,19,9,1,3,Yes,1,0.72,High Risk
+EMP-01165,35,Sales,Human Resources,Female,Divorced,14262,5,1,16,5,5,2,4,2,1,Yes,Non-Travel,1,0,3,3,Yes,1,0.75,High Risk
+EMP-01166,19,Research & Development,Manager,Female,Married,6229,5,29,12,8,36,5,2,1,2,No,Travel_Rarely,29,3,0,1,Yes,1,0.76,High Risk
+EMP-01167,18,Research & Development,Sales Executive,Male,Married,19799,2,21,6,13,1,3,4,3,1,Yes,Non-Travel,27,4,1,4,Yes,1,0.74,High Risk
+EMP-01168,22,Research & Development,Laboratory Technician,Male,Divorced,14747,3,10,8,5,4,2,2,4,3,Yes,Travel_Rarely,28,4,3,2,Yes,1,0.74,High Risk
+EMP-01169,37,Research & Development,Research Scientist,Male,Divorced,5261,1,16,10,13,25,3,4,4,1,Yes,Travel_Rarely,27,0,2,4,Yes,1,0.75,High Risk
+EMP-01170,28,Sales,Human Resources,Male,Married,4466,2,35,2,2,12,3,1,4,2,No,Travel_Rarely,25,2,2,4,No,0,0.07,Low Risk
+EMP-01171,59,Research & Development,Sales Executive,Female,Married,14785,5,12,11,0,11,1,1,1,1,No,Travel_Rarely,9,1,3,2,Yes,1,0.75,High Risk
+EMP-01172,19,Sales,Human Resources,Female,Married,4088,5,6,2,10,4,1,1,1,2,Yes,Travel_Frequently,21,6,2,2,Yes,1,0.79,High Risk
+EMP-01173,20,Research & Development,Human Resources,Male,Married,14015,1,15,14,9,1,4,3,2,4,No,Travel_Rarely,14,4,2,1,No,0,0.15,Low Risk
+EMP-01174,40,Human Resources,Research Director,Male,Single,2115,5,32,9,9,3,4,1,3,3,No,Travel_Frequently,20,2,1,1,No,0,0.14,Low Risk
+EMP-01175,29,Sales,Research Director,Male,Single,5578,5,0,0,12,26,3,2,2,1,Yes,Travel_Frequently,21,7,2,1,Yes,1,0.8,High Risk
+EMP-01176,37,Research & Development,Sales Executive,Male,Married,3590,4,10,13,4,9,5,4,2,3,No,Travel_Rarely,20,0,1,2,No,0,0.11,Low Risk
+EMP-01177,22,Research & Development,Research Director,Male,Single,8372,3,5,19,9,12,4,4,4,1,No,Travel_Rarely,28,0,0,4,No,0,0.05,Low Risk
+EMP-01178,54,Research & Development,Laboratory Technician,Male,Married,4573,5,19,5,9,1,1,4,1,2,Yes,Travel_Rarely,21,5,2,2,No,0,0.24,Low Risk
+EMP-01179,55,Research & Development,Sales Representative,Male,Married,3978,4,34,1,2,25,4,4,3,1,Yes,Travel_Rarely,23,0,0,1,Yes,1,0.72,High Risk
+EMP-01180,47,Sales,Sales Executive,Male,Married,11639,2,36,7,7,14,3,2,2,3,No,Travel_Rarely,11,3,2,4,No,0,0.2,Low Risk
+EMP-01181,26,Research & Development,Sales Executive,Male,Married,10422,5,25,0,9,9,6,4,3,1,No,Non-Travel,24,5,3,1,No,0,0.07,Low Risk
+EMP-01182,51,Sales,Healthcare Representative,Male,Divorced,11858,2,11,3,14,21,2,2,4,3,Yes,Travel_Rarely,2,0,3,4,No,0,0.12,Low Risk
+EMP-01183,52,Research & Development,Healthcare Representative,Male,Single,5975,5,29,3,0,39,5,2,2,3,No,Travel_Rarely,20,8,0,1,No,0,0.1,Low Risk
+EMP-01184,39,Human Resources,Research Director,Male,Married,5925,1,27,4,10,24,5,4,1,2,No,Travel_Rarely,24,3,0,2,No,0,0.05,Low Risk
+EMP-01185,41,Research & Development,Sales Representative,Male,Divorced,11786,4,26,19,1,14,0,4,2,4,No,Travel_Rarely,23,8,0,3,No,0,0.07,Low Risk
+EMP-01186,34,Research & Development,Research Director,Male,Married,15716,4,18,8,2,12,4,4,4,4,Yes,Travel_Frequently,25,8,3,3,No,0,0.08,Low Risk
+EMP-01187,27,Sales,Manager,Male,Married,2995,1,4,12,2,7,5,2,2,1,No,Travel_Frequently,5,5,0,4,No,0,0.13,Low Risk
+EMP-01188,47,Research & Development,Manager,Female,Divorced,14844,3,4,17,11,20,6,3,4,3,No,Travel_Frequently,22,6,3,2,No,0,0.04,Low Risk
+EMP-01189,40,Research & Development,Research Scientist,Female,Single,4891,4,26,16,7,20,6,2,2,2,No,Travel_Frequently,27,0,0,1,No,0,0.17,Low Risk
+EMP-01190,49,Sales,Manager,Female,Married,16522,2,27,0,4,21,1,3,3,4,No,Travel_Rarely,24,4,1,4,No,0,0.12,Low Risk
+EMP-01191,34,Research & Development,Healthcare Representative,Male,Married,8145,4,25,14,7,32,2,4,1,2,No,Travel_Rarely,15,2,1,4,Yes,1,0.71,High Risk
+EMP-01192,34,Sales,Laboratory Technician,Female,Single,9498,3,26,1,10,26,1,2,4,2,No,Travel_Rarely,12,9,2,1,No,0,0.07,Low Risk
+EMP-01193,31,Research & Development,Manager,Female,Divorced,10554,2,20,15,13,39,4,4,3,3,No,Travel_Frequently,14,9,1,1,No,0,0.05,Low Risk
+EMP-01194,26,Research & Development,Research Director,Male,Divorced,3102,2,0,19,14,21,3,3,4,1,No,Travel_Frequently,11,5,0,1,No,0,0.08,Low Risk
+EMP-01195,57,Research & Development,Human Resources,Male,Divorced,4030,1,27,4,14,29,6,3,2,3,No,Travel_Rarely,21,3,1,2,No,0,0.09,Low Risk
+EMP-01196,19,Sales,Sales Executive,Female,Single,9524,5,14,18,10,8,6,2,4,4,Yes,Travel_Rarely,9,8,1,3,No,0,0.15,Low Risk
+EMP-01197,42,Research & Development,Laboratory Technician,Male,Single,9107,1,16,4,5,34,0,2,4,4,No,Travel_Rarely,20,6,0,4,No,0,0.03,Low Risk
+EMP-01198,56,Research & Development,Laboratory Technician,Male,Married,17626,5,25,1,14,17,0,2,1,2,Yes,Non-Travel,8,3,1,4,No,0,0.16,Low Risk
+EMP-01199,26,Human Resources,Research Director,Female,Single,19268,1,19,6,11,4,6,2,3,3,No,Travel_Rarely,12,5,0,3,No,0,0.05,Low Risk
+EMP-01200,39,Research & Development,Sales Executive,Female,Married,15935,5,24,2,1,26,2,1,2,3,No,Travel_Frequently,3,1,1,4,Yes,1,0.75,High Risk
+EMP-01201,21,Sales,Healthcare Representative,Male,Married,10624,4,12,16,10,5,5,1,1,2,No,Travel_Rarely,21,2,0,2,Yes,1,0.77,High Risk
+EMP-01202,43,Research & Development,Laboratory Technician,Male,Married,16823,2,32,2,3,31,5,4,4,1,Yes,Travel_Rarely,15,6,3,1,No,0,0.15,Low Risk
+EMP-01203,46,Research & Development,Research Scientist,Male,Married,8863,5,24,12,8,7,6,3,1,2,No,Travel_Frequently,8,3,3,3,No,0,0.13,Low Risk
+EMP-01204,51,Research & Development,Research Director,Female,Married,4109,4,7,6,3,38,5,3,4,2,No,Travel_Rarely,26,9,2,2,Yes,1,0.7,High Risk
+EMP-01205,40,Research & Development,Laboratory Technician,Male,Single,19570,3,4,2,4,20,0,4,2,4,Yes,Travel_Frequently,28,6,1,1,Yes,1,0.78,High Risk
+EMP-01206,54,Research & Development,Sales Representative,Male,Single,13482,1,5,14,4,17,3,4,4,3,No,Travel_Rarely,7,8,2,3,No,0,0.08,Low Risk
+EMP-01207,28,Research & Development,Sales Executive,Female,Married,2550,3,22,17,9,13,5,4,1,4,No,Travel_Rarely,17,4,0,2,No,0,0.13,Low Risk
+EMP-01208,23,Research & Development,Manager,Male,Married,1646,4,29,9,7,14,1,1,1,2,No,Travel_Frequently,12,0,3,3,No,0,0.16,Low Risk
+EMP-01209,35,Sales,Laboratory Technician,Female,Divorced,14407,3,13,6,5,25,6,4,4,3,No,Travel_Rarely,20,4,0,3,No,0,0.09,Low Risk
+EMP-01210,38,Sales,Research Director,Male,Married,13700,3,22,8,9,31,5,3,3,2,No,Travel_Rarely,18,5,2,2,No,0,0.03,Low Risk
+EMP-01211,59,Sales,Manager,Male,Divorced,1537,4,10,4,6,38,3,4,1,2,No,Travel_Frequently,18,1,0,4,No,0,0.09,Low Risk
+EMP-01212,53,Sales,Research Scientist,Female,Single,15166,2,30,19,5,27,6,2,3,1,Yes,Travel_Rarely,29,7,0,2,No,0,0.13,Low Risk
+EMP-01213,58,Research & Development,Manager,Male,Single,7572,5,5,7,13,38,2,3,3,4,Yes,Travel_Rarely,15,1,0,3,Yes,1,0.8,High Risk
+EMP-01214,55,Research & Development,Sales Representative,Male,Married,1234,1,10,13,13,31,2,3,3,4,No,Non-Travel,23,8,0,3,No,0,0.08,Low Risk
+EMP-01215,51,Research & Development,Healthcare Representative,Male,Married,15067,5,12,3,13,12,0,3,3,2,No,Travel_Rarely,28,1,3,2,No,0,0.06,Low Risk
+EMP-01216,34,Research & Development,Laboratory Technician,Female,Married,10696,1,11,19,4,14,3,1,1,1,Yes,Travel_Frequently,28,2,0,1,Yes,1,0.81,High Risk
+EMP-01217,54,Human Resources,Manufacturing Director,Female,Divorced,15150,5,1,13,14,17,1,1,1,2,Yes,Travel_Frequently,3,7,0,1,Yes,1,0.83,High Risk
+EMP-01218,42,Research & Development,Manufacturing Director,Female,Married,18758,3,34,11,4,38,3,3,3,2,No,Travel_Rarely,19,5,3,1,No,0,0.04,Low Risk
+EMP-01219,55,Research & Development,Manager,Male,Divorced,2909,2,35,1,2,5,1,2,1,2,No,Travel_Rarely,15,0,0,1,Yes,1,0.8,High Risk
+EMP-01220,29,Research & Development,Sales Executive,Male,Divorced,13150,3,16,12,6,10,1,3,3,1,Yes,Travel_Rarely,16,3,0,2,No,0,0.13,Low Risk
+EMP-01221,40,Research & Development,Manufacturing Director,Male,Single,1080,2,27,0,12,31,3,1,3,3,No,Travel_Rarely,22,4,2,4,No,0,0.13,Low Risk
+EMP-01222,59,Sales,Manufacturing Director,Female,Married,3083,4,27,19,9,39,6,2,3,1,Yes,Travel_Frequently,22,2,3,1,Yes,1,0.83,High Risk
+EMP-01223,39,Research & Development,Sales Executive,Male,Married,14378,1,21,6,4,19,4,3,4,2,No,Travel_Frequently,17,0,1,3,No,0,0.13,Low Risk
+EMP-01224,38,Human Resources,Human Resources,Female,Single,16217,1,37,8,6,32,3,1,2,3,No,Travel_Rarely,1,2,0,1,No,0,0.11,Low Risk
+EMP-01225,44,Research & Development,Manufacturing Director,Male,Married,19074,4,6,16,14,39,6,2,1,2,No,Travel_Rarely,11,8,2,4,No,0,0.09,Low Risk
+EMP-01226,48,Sales,Sales Representative,Female,Married,18140,5,14,12,1,7,1,4,1,1,No,Non-Travel,6,1,3,2,No,0,0.18,Low Risk
+EMP-01227,23,Research & Development,Laboratory Technician,Female,Single,3670,4,31,9,8,34,6,4,3,1,No,Travel_Rarely,23,0,0,4,No,0,0.07,Low Risk
+EMP-01228,44,Research & Development,Laboratory Technician,Female,Married,4751,4,10,15,7,4,6,3,4,3,Yes,Travel_Frequently,9,6,1,4,Yes,1,0.76,High Risk
+EMP-01229,57,Sales,Research Director,Male,Married,12744,2,23,5,14,34,5,4,4,1,Yes,Travel_Frequently,20,6,0,4,Yes,1,0.79,High Risk
+EMP-01230,51,Research & Development,Research Director,Male,Single,6261,4,2,15,4,13,2,1,1,2,No,Travel_Rarely,16,4,2,1,No,0,0.2,Low Risk
+EMP-01231,29,Research & Development,Sales Executive,Male,Married,15691,1,29,10,1,20,2,2,3,3,No,Travel_Rarely,26,1,3,1,No,0,0.1,Low Risk
+EMP-01232,24,Research & Development,Research Scientist,Male,Single,7852,3,5,19,5,23,0,3,1,4,No,Travel_Frequently,6,0,2,4,Yes,1,0.8,High Risk
+EMP-01233,27,Sales,Research Director,Male,Married,2494,2,1,2,7,16,2,2,3,2,No,Travel_Rarely,12,4,3,2,No,0,0.11,Low Risk
+EMP-01234,34,Research & Development,Sales Executive,Male,Single,18285,2,13,8,6,17,4,2,3,4,No,Travel_Rarely,19,9,1,1,No,0,0.14,Low Risk
+EMP-01235,43,Research & Development,Research Director,Male,Divorced,1672,5,17,14,7,33,1,2,2,3,Yes,Travel_Frequently,13,3,0,2,No,0,0.25,Low Risk
+EMP-01236,38,Research & Development,Research Director,Female,Married,9630,3,30,12,3,11,3,1,3,3,No,Travel_Frequently,13,8,2,1,Yes,1,0.76,High Risk
+EMP-01237,45,Sales,Research Scientist,Female,Single,11268,2,12,9,13,15,3,3,2,2,No,Travel_Rarely,27,4,1,2,No,0,0.11,Low Risk
+EMP-01238,19,Research & Development,Manufacturing Director,Male,Married,1444,4,25,19,2,3,4,4,1,1,No,Travel_Rarely,4,9,1,1,Yes,1,0.72,High Risk
+EMP-01239,18,Research & Development,Manager,Female,Married,10157,2,11,12,6,24,2,2,1,2,No,Travel_Rarely,9,1,0,4,No,0,0.16,Low Risk
+EMP-01240,53,Research & Development,Human Resources,Male,Married,12982,2,17,16,1,33,1,2,4,1,No,Travel_Rarely,14,3,2,3,No,0,0.03,Low Risk
+EMP-01241,43,Research & Development,Research Director,Male,Married,9655,2,8,6,13,27,2,2,2,1,No,Travel_Rarely,14,8,0,3,No,0,0.16,Low Risk
+EMP-01242,46,Sales,Research Director,Male,Married,19582,5,20,5,4,10,6,1,1,2,No,Travel_Rarely,17,7,0,2,No,0,0.15,Low Risk
+EMP-01243,38,Research & Development,Sales Representative,Female,Single,3287,2,39,12,12,12,0,4,2,3,No,Travel_Rarely,5,2,3,2,No,0,0.15,Low Risk
+EMP-01244,28,Sales,Human Resources,Male,Single,12957,2,23,16,6,30,2,2,1,2,No,Travel_Rarely,27,7,3,4,No,0,0.16,Low Risk
+EMP-01245,57,Research & Development,Research Scientist,Male,Married,5008,5,33,14,0,24,0,1,2,4,No,Travel_Rarely,23,1,0,4,Yes,1,0.68,High Risk
+EMP-01246,28,Sales,Laboratory Technician,Female,Married,12696,3,7,3,3,38,3,1,2,3,No,Travel_Rarely,19,2,3,2,Yes,1,0.8,High Risk
+EMP-01247,53,Research & Development,Research Director,Male,Married,10104,1,32,14,14,9,1,2,3,1,No,Travel_Rarely,2,4,2,3,No,0,0.18,Low Risk
+EMP-01248,56,Research & Development,Manager,Female,Divorced,1496,5,22,13,1,23,5,2,1,3,No,Travel_Rarely,13,9,3,4,No,0,0.15,Low Risk
+EMP-01249,57,Research & Development,Human Resources,Female,Married,2463,5,12,10,5,0,6,1,4,2,No,Non-Travel,11,9,1,2,Yes,1,0.75,High Risk
+EMP-01250,52,Sales,Manufacturing Director,Female,Divorced,13459,2,13,3,11,24,0,1,3,3,No,Travel_Rarely,2,7,0,4,No,0,0.11,Low Risk
+EMP-01251,51,Research & Development,Research Director,Male,Single,17877,2,13,2,0,27,2,2,4,1,Yes,Travel_Rarely,1,0,0,4,No,0,0.09,Low Risk
+EMP-01252,41,Sales,Laboratory Technician,Male,Single,18810,1,15,1,6,35,6,1,2,1,No,Non-Travel,21,3,2,1,No,0,0.16,Low Risk
+EMP-01253,39,Research & Development,Laboratory Technician,Male,Divorced,10884,2,37,19,2,17,2,1,3,3,No,Travel_Rarely,29,0,0,4,No,0,0.06,Low Risk
+EMP-01254,22,Human Resources,Research Director,Male,Married,19177,4,38,9,11,5,6,2,2,4,Yes,Travel_Frequently,3,0,3,2,Yes,1,0.83,High Risk
+EMP-01255,50,Sales,Healthcare Representative,Male,Divorced,3723,2,25,12,0,1,3,2,1,1,No,Travel_Rarely,27,4,1,4,No,0,0.12,Low Risk
+EMP-01256,53,Research & Development,Laboratory Technician,Male,Single,18042,2,25,19,14,2,4,3,1,4,No,Travel_Rarely,12,5,0,2,No,0,0.11,Low Risk
+EMP-01257,37,Research & Development,Sales Executive,Female,Married,5761,4,0,17,7,7,6,4,4,1,No,Travel_Rarely,7,0,3,1,No,0,0.13,Low Risk
+EMP-01258,36,Sales,Laboratory Technician,Female,Divorced,8630,1,31,15,6,30,5,2,1,3,No,Travel_Rarely,1,5,1,1,No,0,0.09,Low Risk
+EMP-01259,52,Research & Development,Human Resources,Male,Single,17375,4,14,10,1,18,4,2,4,1,No,Travel_Rarely,9,4,0,3,No,0,0.07,Low Risk
+EMP-01260,34,Research & Development,Healthcare Representative,Male,Divorced,9741,5,20,9,6,5,2,2,2,4,Yes,Travel_Rarely,18,3,0,1,No,0,0.19,Low Risk
+EMP-01261,51,Research & Development,Research Scientist,Male,Married,5350,4,17,8,2,13,4,4,3,4,No,Travel_Rarely,24,9,0,1,No,0,0.05,Low Risk
+EMP-01262,26,Sales,Sales Representative,Male,Married,1207,3,29,11,14,2,6,3,1,3,Yes,Non-Travel,26,4,1,2,No,0,0.13,Low Risk
+EMP-01263,43,Research & Development,Research Scientist,Female,Married,5190,5,12,18,12,0,5,1,2,4,Yes,Travel_Rarely,20,7,0,3,No,0,0.14,Low Risk
+EMP-01264,19,Research & Development,Manufacturing Director,Female,Divorced,2883,2,23,0,8,29,5,4,3,4,No,Travel_Rarely,6,8,0,1,No,0,0.14,Low Risk
+EMP-01265,26,Research & Development,Sales Representative,Female,Single,3886,5,29,17,7,18,1,2,2,3,No,Travel_Rarely,9,1,3,4,Yes,1,0.87,High Risk
+EMP-01266,26,Research & Development,Manufacturing Director,Female,Single,17861,1,1,13,4,18,4,2,4,1,No,Travel_Rarely,23,5,3,3,No,0,0.06,Low Risk
+EMP-01267,57,Research & Development,Sales Representative,Male,Divorced,9953,1,18,0,6,8,1,3,2,3,No,Travel_Frequently,8,2,3,1,Yes,1,0.77,High Risk
+EMP-01268,34,Sales,Sales Representative,Female,Married,9381,4,24,16,2,6,2,3,4,1,No,Travel_Rarely,23,1,3,3,No,0,0.01,Low Risk
+EMP-01269,18,Sales,Sales Executive,Male,Single,14795,5,13,10,0,36,2,3,4,1,No,Travel_Rarely,18,0,0,1,No,0,0.11,Low Risk
+EMP-01270,42,Human Resources,Manager,Male,Married,18139,2,5,19,0,6,2,1,1,1,No,Travel_Frequently,25,3,1,2,No,0,0.09,Low Risk
+EMP-01271,57,Sales,Human Resources,Male,Married,10638,1,11,14,14,8,3,4,4,2,Yes,Travel_Frequently,15,7,0,3,Yes,1,0.79,High Risk
+EMP-01272,59,Human Resources,Research Scientist,Male,Married,5931,2,19,3,10,3,4,4,4,1,Yes,Travel_Rarely,1,2,2,3,No,0,0.14,Low Risk
+EMP-01273,42,Research & Development,Laboratory Technician,Male,Single,10855,3,22,14,1,24,0,3,2,3,No,Travel_Rarely,14,4,1,1,No,0,0.11,Low Risk
+EMP-01274,56,Sales,Healthcare Representative,Male,Married,6724,1,29,13,7,11,5,1,4,3,Yes,Travel_Rarely,18,9,2,3,Yes,1,0.86,High Risk
+EMP-01275,52,Sales,Human Resources,Female,Single,13420,4,29,0,0,5,0,4,4,3,No,Travel_Rarely,19,4,0,1,No,0,0.04,Low Risk
+EMP-01276,20,Sales,Manufacturing Director,Male,Divorced,5060,3,37,8,10,17,2,2,2,2,No,Travel_Rarely,19,4,1,4,No,0,0.11,Low Risk
+EMP-01277,54,Human Resources,Sales Executive,Male,Divorced,5765,5,29,6,11,39,6,2,3,4,Yes,Travel_Rarely,10,8,1,3,No,0,0.17,Low Risk
+EMP-01278,47,Research & Development,Manufacturing Director,Male,Married,7553,2,29,10,4,20,6,2,1,2,No,Non-Travel,20,7,3,3,Yes,1,0.84,High Risk
+EMP-01279,55,Research & Development,Manager,Female,Single,8378,1,35,1,8,14,4,4,2,3,Yes,Travel_Rarely,21,7,0,2,Yes,1,0.71,High Risk
+EMP-01280,51,Sales,Healthcare Representative,Male,Single,19073,3,33,1,11,2,6,3,4,3,No,Travel_Rarely,6,0,2,2,No,0,0.03,Low Risk
+EMP-01281,29,Sales,Sales Executive,Female,Married,18700,3,15,5,8,1,1,2,2,4,No,Travel_Rarely,17,0,1,3,No,0,0.15,Low Risk
+EMP-01282,36,Research & Development,Manufacturing Director,Female,Married,8130,1,23,18,1,39,0,3,3,2,No,Travel_Rarely,14,1,1,2,No,0,0.06,Low Risk
+EMP-01283,54,Sales,Manager,Male,Married,4186,5,13,19,6,3,6,1,2,3,Yes,Travel_Rarely,13,7,3,3,No,0,0.17,Low Risk
+EMP-01284,34,Research & Development,Manufacturing Director,Female,Married,6789,5,25,13,10,31,2,2,2,1,No,Travel_Rarely,8,9,1,1,No,0,0.18,Low Risk
+EMP-01285,27,Research & Development,Human Resources,Male,Married,17122,4,7,2,0,1,0,1,2,1,Yes,Travel_Rarely,22,0,3,3,No,0,0.15,Low Risk
+EMP-01286,29,Research & Development,Healthcare Representative,Male,Single,18529,5,13,6,2,28,0,3,2,3,No,Travel_Rarely,10,3,1,3,No,0,0.18,Low Risk
+EMP-01287,33,Research & Development,Research Director,Female,Single,8942,4,30,6,5,1,5,4,4,1,No,Travel_Rarely,9,8,1,4,Yes,1,0.72,High Risk
+EMP-01288,41,Research & Development,Human Resources,Male,Single,8548,3,1,3,8,33,0,3,2,4,No,Travel_Rarely,5,1,0,2,No,0,0.07,Low Risk
+EMP-01289,36,Human Resources,Healthcare Representative,Male,Single,17944,1,3,4,9,26,2,2,3,3,No,Travel_Rarely,23,2,1,2,No,0,0.12,Low Risk
+EMP-01290,25,Research & Development,Manager,Male,Married,19296,5,0,16,1,38,5,2,2,2,No,Travel_Rarely,27,5,3,4,Yes,1,0.72,High Risk
+EMP-01291,48,Sales,Sales Executive,Male,Divorced,19248,4,19,3,6,37,2,3,2,3,Yes,Travel_Rarely,4,9,3,1,Yes,1,0.81,High Risk
+EMP-01292,38,Research & Development,Sales Representative,Female,Divorced,1296,3,13,12,14,17,3,2,4,4,Yes,Travel_Rarely,6,2,3,1,No,0,0.17,Low Risk
+EMP-01293,34,Sales,Manufacturing Director,Male,Single,3409,5,39,15,3,35,6,2,4,2,No,Travel_Frequently,6,3,2,1,Yes,1,0.74,High Risk
+EMP-01294,40,Sales,Research Scientist,Female,Single,2461,2,24,15,1,18,3,1,2,4,Yes,Travel_Frequently,13,8,1,4,No,0,0.15,Low Risk
+EMP-01295,54,Human Resources,Healthcare Representative,Male,Single,3268,3,24,1,2,26,6,4,4,1,No,Travel_Rarely,4,8,0,3,No,0,0.09,Low Risk
+EMP-01296,33,Research & Development,Laboratory Technician,Female,Married,18378,5,2,17,5,19,3,3,4,1,No,Travel_Frequently,22,9,0,1,No,0,0.06,Low Risk
+EMP-01297,23,Human Resources,Manager,Male,Married,7554,3,4,0,9,20,0,1,2,1,No,Travel_Rarely,8,4,2,1,No,0,0.13,Low Risk
+EMP-01298,25,Research & Development,Research Director,Male,Married,17391,1,37,17,8,22,4,2,4,4,No,Travel_Frequently,27,6,1,4,No,0,0.08,Low Risk
+EMP-01299,42,Research & Development,Sales Representative,Female,Single,19899,1,25,7,7,29,2,1,1,4,No,Travel_Rarely,5,8,3,2,Yes,1,0.81,High Risk
+EMP-01300,35,Sales,Laboratory Technician,Male,Single,18801,1,39,10,9,24,3,4,1,3,No,Travel_Rarely,2,7,2,4,No,0,0.1,Low Risk
+EMP-01301,42,Sales,Research Director,Male,Single,19700,2,37,14,13,30,4,3,1,2,No,Travel_Rarely,9,6,2,2,No,0,0.2,Low Risk
+EMP-01302,29,Research & Development,Research Scientist,Male,Single,8358,1,37,15,10,26,3,4,4,2,No,Travel_Rarely,11,7,3,1,No,0,0.04,Low Risk
+EMP-01303,32,Research & Development,Human Resources,Female,Married,18671,2,3,16,8,33,6,4,1,4,No,Non-Travel,20,4,2,1,No,0,0.11,Low Risk
+EMP-01304,43,Research & Development,Manufacturing Director,Male,Single,18502,1,6,16,3,7,3,1,3,4,No,Travel_Rarely,20,4,2,3,No,0,0.09,Low Risk
+EMP-01305,58,Research & Development,Sales Executive,Female,Married,8637,3,29,11,11,18,4,1,1,1,No,Travel_Rarely,11,4,3,3,Yes,1,0.86,High Risk
+EMP-01306,43,Sales,Research Director,Male,Married,1660,5,29,9,3,25,3,4,3,4,No,Travel_Rarely,7,0,1,2,No,0,0.1,Low Risk
+EMP-01307,49,Research & Development,Sales Representative,Male,Divorced,9907,5,18,19,14,27,0,2,4,1,Yes,Travel_Rarely,26,5,0,1,Yes,1,0.77,High Risk
+EMP-01308,27,Research & Development,Healthcare Representative,Female,Divorced,7922,1,38,5,8,3,0,3,1,4,No,Travel_Rarely,14,4,0,1,No,0,0.16,Low Risk
+EMP-01309,33,Sales,Healthcare Representative,Female,Married,12953,5,34,7,7,30,5,2,3,2,No,Travel_Rarely,26,7,3,4,No,0,0.14,Low Risk
+EMP-01310,24,Research & Development,Sales Representative,Female,Single,19913,1,39,12,11,15,0,2,4,3,No,Travel_Rarely,6,7,3,1,Yes,1,0.71,High Risk
+EMP-01311,34,Research & Development,Healthcare Representative,Female,Married,4970,1,32,1,14,9,1,3,1,4,Yes,Travel_Frequently,4,1,1,1,No,0,0.18,Low Risk
+EMP-01312,40,Sales,Research Director,Male,Divorced,4407,4,32,18,1,37,5,1,2,1,No,Travel_Rarely,6,5,2,4,No,0,0.08,Low Risk
+EMP-01313,43,Research & Development,Manager,Male,Single,10046,4,13,9,7,9,3,2,1,3,No,Travel_Rarely,3,9,1,4,Yes,1,0.76,High Risk
+EMP-01314,38,Human Resources,Healthcare Representative,Male,Married,15547,4,37,3,0,8,1,1,1,1,No,Travel_Rarely,23,9,2,1,No,0,0.17,Low Risk
+EMP-01315,39,Sales,Human Resources,Female,Divorced,5760,2,9,11,8,38,2,3,1,1,No,Non-Travel,6,5,2,3,No,0,0.13,Low Risk
+EMP-01316,24,Research & Development,Research Scientist,Female,Married,19281,4,27,17,8,35,4,2,2,3,Yes,Travel_Rarely,3,2,1,3,No,0,0.14,Low Risk
+EMP-01317,31,Sales,Sales Executive,Male,Single,14465,1,13,6,12,35,2,1,3,3,No,Travel_Rarely,1,0,3,1,Yes,1,0.71,High Risk
+EMP-01318,32,Research & Development,Research Director,Male,Single,5087,3,35,19,14,18,1,1,3,3,No,Non-Travel,28,6,3,3,No,0,0.07,Low Risk
+EMP-01319,24,Research & Development,Laboratory Technician,Male,Married,8607,4,37,3,7,18,0,2,2,4,No,Travel_Rarely,26,9,1,4,Yes,1,0.81,High Risk
+EMP-01320,26,Sales,Sales Representative,Female,Single,5019,4,15,6,10,11,6,3,1,3,No,Travel_Rarely,21,4,2,3,Yes,1,0.79,High Risk
+EMP-01321,25,Sales,Research Director,Male,Married,1815,3,20,9,4,12,3,4,1,4,Yes,Travel_Rarely,26,9,2,1,No,0,0.16,Low Risk
+EMP-01322,40,Research & Development,Manager,Male,Married,13563,1,27,14,4,24,5,1,1,2,No,Non-Travel,18,4,2,3,Yes,1,0.79,High Risk
+EMP-01323,46,Research & Development,Human Resources,Male,Single,14292,2,32,11,12,35,6,3,3,2,Yes,Non-Travel,23,7,2,1,No,0,0.14,Low Risk
+EMP-01324,35,Research & Development,Sales Representative,Female,Divorced,17158,4,5,0,2,24,6,2,3,1,No,Travel_Frequently,29,4,1,3,No,0,0.05,Low Risk
+EMP-01325,48,Sales,Healthcare Representative,Female,Married,1922,3,14,19,4,27,3,1,2,1,No,Travel_Rarely,23,4,0,1,Yes,1,0.71,High Risk
+EMP-01326,47,Research & Development,Research Director,Female,Single,13929,1,2,17,3,38,0,1,4,4,No,Travel_Rarely,4,0,3,1,No,0,0.08,Low Risk
+EMP-01327,56,Research & Development,Research Scientist,Male,Married,15925,5,34,15,0,29,3,1,2,1,No,Travel_Rarely,6,1,3,3,No,0,0.07,Low Risk
+EMP-01328,52,Human Resources,Sales Representative,Male,Divorced,18648,2,13,4,8,4,4,3,3,2,No,Travel_Frequently,17,4,0,3,No,0,0.13,Low Risk
+EMP-01329,35,Sales,Manufacturing Director,Female,Married,11979,3,1,18,14,16,6,1,1,4,No,Non-Travel,18,6,2,4,No,0,0.22,Low Risk
+EMP-01330,59,Research & Development,Human Resources,Female,Divorced,3722,3,28,3,9,17,4,1,1,4,No,Travel_Rarely,6,2,0,2,No,0,0.19,Low Risk
+EMP-01331,56,Research & Development,Sales Executive,Male,Married,6355,3,3,5,13,20,4,2,1,3,No,Travel_Rarely,2,0,0,1,Yes,1,0.75,High Risk
+EMP-01332,34,Research & Development,Sales Representative,Male,Divorced,14301,4,25,16,3,21,2,1,1,4,No,Travel_Rarely,12,1,0,1,Yes,1,0.82,High Risk
+EMP-01333,31,Research & Development,Manager,Male,Married,3550,5,11,6,2,38,0,3,4,1,No,Travel_Rarely,12,2,3,1,No,0,0.07,Low Risk
+EMP-01334,48,Sales,Research Director,Male,Married,12141,2,1,6,5,5,4,2,2,2,No,Travel_Rarely,27,8,3,1,Yes,1,0.77,High Risk
+EMP-01335,41,Research & Development,Healthcare Representative,Female,Divorced,19057,1,16,8,0,15,1,4,2,1,Yes,Travel_Rarely,4,7,0,3,No,0,0.09,Low Risk
+EMP-01336,52,Research & Development,Sales Executive,Male,Married,12284,1,34,12,4,1,4,2,3,2,No,Travel_Rarely,16,3,0,3,Yes,1,0.75,High Risk
+EMP-01337,51,Sales,Sales Executive,Male,Single,19050,5,9,19,14,0,5,1,2,3,No,Travel_Rarely,20,7,0,2,No,0,0.13,Low Risk
+EMP-01338,20,Research & Development,Human Resources,Male,Married,2384,3,21,13,6,29,2,4,4,2,No,Travel_Frequently,10,8,2,1,Yes,1,0.62,High Risk
+EMP-01339,54,Research & Development,Manager,Male,Married,9252,3,20,15,1,36,1,2,4,3,No,Travel_Frequently,25,2,2,2,No,0,0.08,Low Risk
+EMP-01340,57,Sales,Healthcare Representative,Male,Single,8238,3,14,8,9,22,6,1,4,1,No,Non-Travel,10,5,2,4,No,0,0.13,Low Risk
+EMP-01341,43,Human Resources,Sales Executive,Male,Divorced,7026,3,34,14,8,0,0,2,1,3,No,Travel_Frequently,7,7,3,2,Yes,1,0.84,High Risk
+EMP-01342,40,Human Resources,Manager,Male,Single,11482,3,20,4,11,18,0,3,3,4,No,Travel_Rarely,14,9,1,2,No,0,0.08,Low Risk
+EMP-01343,56,Research & Development,Manager,Female,Single,14801,5,20,17,14,2,5,1,4,4,No,Travel_Rarely,7,6,0,4,No,0,0.05,Low Risk
+EMP-01344,32,Sales,Laboratory Technician,Male,Divorced,17120,4,20,19,5,1,6,3,2,2,No,Non-Travel,12,8,0,4,No,0,0.14,Low Risk
+EMP-01345,21,Research & Development,Research Director,Male,Married,16580,2,31,7,1,36,4,1,2,1,Yes,Travel_Rarely,11,6,1,2,Yes,1,0.73,High Risk
+EMP-01346,46,Research & Development,Sales Executive,Female,Single,9664,3,4,14,7,16,1,3,2,1,No,Travel_Rarely,17,0,0,4,No,0,0.17,Low Risk
+EMP-01347,39,Sales,Sales Executive,Female,Married,18342,4,38,8,7,27,5,4,4,2,No,Travel_Rarely,11,8,2,2,No,0,0.06,Low Risk
+EMP-01348,42,Research & Development,Manager,Female,Married,1493,1,8,18,0,17,1,3,4,4,No,Travel_Frequently,21,4,2,3,Yes,1,0.61,High Risk
+EMP-01349,30,Research & Development,Sales Executive,Male,Single,17465,5,17,5,11,32,4,2,2,3,Yes,Travel_Rarely,3,5,1,3,No,0,0.16,Low Risk
+EMP-01350,35,Research & Development,Manager,Male,Divorced,7999,4,20,3,0,14,6,1,4,2,Yes,Travel_Rarely,19,1,2,2,Yes,1,0.74,High Risk
+EMP-01351,50,Research & Development,Sales Executive,Male,Married,14833,3,7,10,0,21,4,2,2,3,No,Travel_Rarely,22,1,1,4,No,0,0.02,Low Risk
+EMP-01352,33,Research & Development,Manager,Male,Married,3970,3,33,9,11,26,3,3,1,3,Yes,Travel_Frequently,4,3,2,4,Yes,1,0.7,High Risk
+EMP-01353,59,Human Resources,Laboratory Technician,Male,Married,1011,3,9,2,3,36,3,1,4,1,No,Travel_Rarely,8,3,0,3,No,0,0.07,Low Risk
+EMP-01354,19,Research & Development,Research Director,Female,Married,16551,4,23,0,3,31,4,3,1,4,No,Travel_Rarely,14,4,3,3,No,0,0.1,Low Risk
+EMP-01355,52,Research & Development,Manager,Male,Single,18145,3,39,11,7,18,2,4,1,3,No,Travel_Rarely,20,6,2,4,No,0,0.11,Low Risk
+EMP-01356,59,Research & Development,Sales Executive,Male,Single,4185,4,23,14,0,27,5,4,4,4,Yes,Travel_Frequently,24,0,1,4,No,0,0.12,Low Risk
+EMP-01357,51,Research & Development,Healthcare Representative,Male,Married,17409,3,31,14,9,27,3,4,2,1,No,Travel_Frequently,14,9,3,4,No,0,0.16,Low Risk
+EMP-01358,47,Research & Development,Research Director,Male,Divorced,2806,1,32,13,2,9,4,3,3,2,No,Travel_Rarely,28,3,0,4,No,0,0.03,Low Risk
+EMP-01359,30,Research & Development,Laboratory Technician,Female,Single,6664,1,37,6,10,19,1,3,1,2,No,Travel_Rarely,16,8,3,2,No,0,0.14,Low Risk
+EMP-01360,30,Research & Development,Manager,Male,Married,15126,2,33,16,0,24,5,4,4,1,No,Non-Travel,15,7,1,4,No,0,0.08,Low Risk
+EMP-01361,35,Research & Development,Healthcare Representative,Female,Divorced,13894,3,10,18,8,20,6,3,1,1,No,Travel_Rarely,12,2,0,3,Yes,1,0.77,High Risk
+EMP-01362,49,Research & Development,Manager,Female,Single,6154,3,30,6,9,13,3,2,2,3,Yes,Travel_Frequently,16,5,0,3,No,0,0.19,Low Risk
+EMP-01363,49,Human Resources,Sales Executive,Male,Single,14767,4,17,2,11,21,6,3,4,1,No,Travel_Rarely,20,8,2,1,No,0,0.1,Low Risk
+EMP-01364,52,Sales,Sales Representative,Male,Single,16226,4,22,2,8,25,2,2,3,2,No,Travel_Rarely,19,7,3,4,Yes,1,0.76,High Risk
+EMP-01365,56,Sales,Human Resources,Female,Married,2525,3,21,17,6,10,5,4,4,4,No,Travel_Frequently,5,6,2,2,No,0,0.09,Low Risk
+EMP-01366,46,Research & Development,Research Scientist,Female,Single,1760,2,17,19,12,6,5,3,1,4,No,Travel_Rarely,12,6,0,1,No,0,0.18,Low Risk
+EMP-01367,46,Sales,Healthcare Representative,Male,Married,17978,3,39,13,11,16,0,4,4,4,No,Travel_Rarely,29,0,2,1,No,0,0.13,Low Risk
+EMP-01368,33,Sales,Manufacturing Director,Female,Married,14880,4,38,2,14,17,1,1,4,4,Yes,Travel_Rarely,5,4,2,2,No,0,0.18,Low Risk
+EMP-01369,27,Sales,Manager,Male,Married,2055,3,19,6,7,6,2,3,1,1,No,Travel_Frequently,10,6,1,1,Yes,1,0.78,High Risk
+EMP-01370,47,Sales,Manager,Female,Single,11046,4,12,6,0,19,2,3,3,1,No,Travel_Rarely,26,1,2,1,No,0,0.07,Low Risk
+EMP-01371,42,Sales,Research Scientist,Male,Married,4083,3,0,4,4,37,6,4,2,4,No,Travel_Rarely,17,5,0,3,No,0,0.13,Low Risk
+EMP-01372,56,Human Resources,Research Scientist,Male,Divorced,16678,5,3,2,14,10,2,4,4,1,No,Non-Travel,15,1,2,1,No,0,0.09,Low Risk
+EMP-01373,37,Sales,Manufacturing Director,Female,Divorced,13108,4,23,17,13,15,1,4,3,3,No,Travel_Rarely,8,2,0,2,No,0,0.06,Low Risk
+EMP-01374,22,Research & Development,Sales Executive,Male,Divorced,10650,2,35,14,1,26,2,1,2,1,No,Travel_Rarely,8,0,0,4,Yes,1,0.8,High Risk
+EMP-01375,18,Research & Development,Human Resources,Male,Married,6957,5,35,19,12,10,0,1,1,3,No,Travel_Rarely,8,2,1,4,Yes,1,0.8,High Risk
+EMP-01376,47,Human Resources,Sales Representative,Male,Married,6255,3,1,13,0,15,3,4,3,3,Yes,Non-Travel,10,6,0,4,No,0,0.08,Low Risk
+EMP-01377,20,Sales,Sales Representative,Female,Married,10411,4,27,3,2,22,1,3,3,1,No,Travel_Rarely,20,4,0,3,Yes,1,0.75,High Risk
+EMP-01378,31,Research & Development,Laboratory Technician,Female,Single,17344,5,25,7,6,11,2,3,4,4,No,Travel_Rarely,13,3,1,3,No,0,0.04,Low Risk
+EMP-01379,47,Research & Development,Laboratory Technician,Female,Single,10691,2,22,12,0,39,4,4,1,3,No,Travel_Rarely,16,7,0,3,No,0,0.02,Low Risk
+EMP-01380,21,Research & Development,Sales Executive,Male,Married,19214,4,14,7,10,2,3,2,4,1,Yes,Travel_Frequently,9,7,1,2,Yes,1,0.79,High Risk
+EMP-01381,35,Research & Development,Laboratory Technician,Female,Single,4395,5,35,14,1,1,6,1,1,2,No,Travel_Frequently,16,0,3,4,Yes,1,0.77,High Risk
+EMP-01382,54,Research & Development,Laboratory Technician,Male,Single,2203,5,26,16,1,37,5,1,2,4,No,Travel_Rarely,10,8,3,2,No,0,0.09,Low Risk
+EMP-01383,42,Sales,Manufacturing Director,Male,Divorced,4044,5,5,4,3,23,1,2,4,2,No,Travel_Rarely,3,8,3,2,Yes,1,0.76,High Risk
+EMP-01384,18,Research & Development,Manufacturing Director,Female,Single,8272,1,34,19,14,28,4,4,1,3,No,Travel_Frequently,23,1,0,1,No,0,0.11,Low Risk
+EMP-01385,32,Research & Development,Laboratory Technician,Male,Single,4514,3,38,3,11,33,5,3,1,2,No,Travel_Rarely,22,1,2,4,No,0,0.11,Low Risk
+EMP-01386,26,Research & Development,Research Director,Male,Single,10990,4,37,10,2,19,4,3,3,1,No,Non-Travel,25,7,1,1,No,0,0.06,Low Risk
+EMP-01387,32,Human Resources,Research Director,Male,Married,7192,4,34,17,2,17,2,1,4,4,No,Travel_Rarely,28,5,3,3,No,0,0.05,Low Risk
+EMP-01388,41,Sales,Sales Executive,Male,Married,11767,4,35,9,9,13,1,2,4,3,No,Travel_Rarely,14,2,1,3,No,0,0.09,Low Risk
+EMP-01389,21,Human Resources,Sales Representative,Female,Married,17528,5,9,16,4,17,6,3,2,1,Yes,Travel_Rarely,13,1,3,2,Yes,1,0.75,High Risk
+EMP-01390,29,Sales,Research Scientist,Male,Married,8507,3,29,14,2,1,2,1,1,4,No,Travel_Frequently,4,4,3,2,Yes,1,0.81,High Risk
+EMP-01391,54,Sales,Sales Executive,Female,Divorced,5857,2,37,5,10,0,5,3,3,3,Yes,Travel_Rarely,4,7,0,1,No,0,0.19,Low Risk
+EMP-01392,54,Sales,Laboratory Technician,Male,Divorced,13118,4,28,15,6,19,6,3,1,3,No,Travel_Rarely,6,5,1,1,Yes,1,0.75,High Risk
+EMP-01393,23,Sales,Manufacturing Director,Male,Divorced,18761,3,38,14,4,33,0,3,1,3,No,Travel_Rarely,24,2,0,2,No,0,0.12,Low Risk
+EMP-01394,56,Research & Development,Manager,Male,Divorced,4146,3,3,7,3,10,4,1,1,3,Yes,Travel_Rarely,19,8,1,4,No,0,0.22,Low Risk
+EMP-01395,41,Sales,Healthcare Representative,Female,Married,18177,1,4,8,11,26,0,2,4,2,No,Travel_Rarely,11,7,1,2,Yes,1,0.71,High Risk
+EMP-01396,28,Sales,Manufacturing Director,Female,Single,6756,4,3,10,2,22,5,4,1,2,No,Travel_Rarely,8,9,2,4,Yes,1,0.73,High Risk
+EMP-01397,30,Human Resources,Research Director,Female,Single,5414,5,35,1,14,37,2,2,2,2,No,Travel_Frequently,14,5,3,1,No,0,0.16,Low Risk
+EMP-01398,51,Research & Development,Manufacturing Director,Female,Single,18494,3,15,12,11,2,6,3,3,3,Yes,Travel_Rarely,8,0,0,3,Yes,1,0.82,High Risk
+EMP-01399,42,Research & Development,Research Scientist,Male,Married,4937,3,24,3,3,11,6,2,3,2,No,Travel_Frequently,14,1,2,3,No,0,0.17,Low Risk
+EMP-01400,24,Research & Development,Laboratory Technician,Female,Divorced,4963,2,13,8,13,29,6,3,1,4,Yes,Travel_Rarely,23,3,1,1,No,0,0.1,Low Risk
+EMP-01401,21,Research & Development,Manager,Female,Married,6897,1,10,4,14,30,3,1,3,3,Yes,Travel_Rarely,7,1,3,1,No,0,0.1,Low Risk
+EMP-01402,25,Sales,Research Director,Female,Single,9974,3,28,18,11,22,4,1,1,4,Yes,Travel_Rarely,21,2,0,3,No,0,0.11,Low Risk
+EMP-01403,37,Research & Development,Research Director,Male,Married,15377,3,33,2,1,0,3,1,4,4,No,Non-Travel,18,7,2,4,No,0,0.1,Low Risk
+EMP-01404,46,Research & Development,Human Resources,Male,Divorced,18500,5,21,2,0,19,1,3,3,2,Yes,Travel_Frequently,12,8,1,1,No,0,0.18,Low Risk
+EMP-01405,27,Sales,Sales Representative,Female,Married,17056,5,13,5,2,5,4,2,4,3,Yes,Travel_Rarely,14,5,2,4,No,0,0.07,Low Risk
+EMP-01406,51,Research & Development,Research Scientist,Female,Divorced,2750,2,23,9,10,10,0,4,4,2,No,Travel_Frequently,15,3,1,4,No,0,0.13,Low Risk
+EMP-01407,43,Sales,Research Director,Male,Divorced,5027,2,38,4,1,34,3,4,2,2,No,Travel_Rarely,18,1,1,3,No,0,0.06,Low Risk
+EMP-01408,58,Sales,Sales Representative,Female,Divorced,12528,2,25,2,0,3,5,1,2,2,Yes,Travel_Rarely,29,6,3,4,Yes,1,0.74,High Risk
+EMP-01409,20,Research & Development,Research Director,Female,Divorced,6745,5,35,6,0,28,1,4,3,3,No,Travel_Rarely,12,9,0,3,No,0,0.06,Low Risk
+EMP-01410,23,Research & Development,Laboratory Technician,Male,Married,10679,5,38,17,1,9,4,3,1,3,No,Travel_Rarely,10,6,3,1,No,0,0.04,Low Risk
+EMP-01411,22,Research & Development,Sales Representative,Female,Single,6938,1,15,7,12,28,6,2,1,2,Yes,Travel_Rarely,12,9,0,2,No,0,0.18,Low Risk
+EMP-01412,22,Research & Development,Human Resources,Male,Single,13150,4,37,0,12,37,5,4,1,4,No,Travel_Frequently,8,8,0,2,No,0,0.09,Low Risk
+EMP-01413,40,Sales,Laboratory Technician,Male,Married,14406,4,31,3,8,0,1,4,1,4,Yes,Travel_Rarely,27,4,1,2,No,0,0.15,Low Risk
+EMP-01414,26,Sales,Manager,Male,Single,18743,1,5,6,12,39,0,2,2,3,Yes,Travel_Frequently,6,9,2,2,Yes,1,0.71,High Risk
+EMP-01415,52,Research & Development,Research Scientist,Male,Divorced,5853,4,33,13,12,7,6,4,1,1,No,Travel_Rarely,24,3,0,2,No,0,0.15,Low Risk
+EMP-01416,37,Research & Development,Research Scientist,Female,Single,19325,5,7,12,4,37,5,2,1,2,Yes,Travel_Rarely,19,9,0,2,No,0,0.19,Low Risk
+EMP-01417,59,Sales,Healthcare Representative,Male,Divorced,4148,4,29,9,8,16,4,3,4,2,Yes,Travel_Frequently,1,5,0,4,No,0,0.21,Low Risk
+EMP-01418,52,Research & Development,Healthcare Representative,Male,Married,17243,5,26,17,7,18,1,3,1,1,No,Travel_Frequently,13,1,0,4,Yes,1,0.82,High Risk
+EMP-01419,35,Sales,Sales Representative,Male,Married,8933,1,6,0,12,32,2,3,1,3,No,Non-Travel,22,1,1,2,No,0,0.04,Low Risk
+EMP-01420,34,Research & Development,Research Scientist,Male,Divorced,10436,2,26,3,10,14,4,1,2,4,No,Travel_Rarely,16,8,3,1,No,0,0.18,Low Risk
+EMP-01421,41,Sales,Sales Representative,Male,Married,18669,1,24,15,5,30,4,3,3,3,No,Travel_Frequently,18,6,2,1,No,0,0.17,Low Risk
+EMP-01422,20,Research & Development,Healthcare Representative,Female,Married,7474,4,14,15,0,20,6,4,4,4,No,Travel_Frequently,12,6,1,4,No,0,0.05,Low Risk
+EMP-01423,49,Research & Development,Manager,Male,Single,15679,5,24,17,9,2,4,1,4,4,No,Travel_Rarely,25,4,1,4,No,0,0.06,Low Risk
+EMP-01424,52,Sales,Research Director,Female,Married,12228,4,21,7,4,1,6,1,3,3,No,Travel_Rarely,5,6,1,2,Yes,1,0.67,High Risk
+EMP-01425,55,Research & Development,Manufacturing Director,Female,Single,1770,4,17,9,11,34,4,1,4,2,No,Travel_Rarely,21,8,0,1,Yes,1,0.73,High Risk
+EMP-01426,30,Research & Development,Sales Representative,Male,Married,2843,2,11,15,0,15,2,3,1,2,No,Travel_Rarely,13,9,2,3,No,0,0.09,Low Risk
+EMP-01427,42,Sales,Manager,Female,Married,1073,4,22,10,6,20,5,1,1,2,Yes,Travel_Rarely,26,4,1,2,No,0,0.27,Low Risk
+EMP-01428,26,Sales,Research Scientist,Male,Married,19044,2,38,5,9,11,5,3,3,4,No,Non-Travel,8,8,1,4,No,0,0.09,Low Risk
+EMP-01429,21,Sales,Research Director,Male,Married,17059,5,24,0,13,27,5,3,2,2,No,Travel_Rarely,6,0,1,4,No,0,0.09,Low Risk
+EMP-01430,31,Sales,Human Resources,Male,Married,9000,5,9,11,10,11,0,1,2,4,No,Travel_Frequently,3,2,0,4,No,0,0.16,Low Risk
+EMP-01431,54,Research & Development,Healthcare Representative,Male,Married,14273,2,29,5,7,32,2,1,4,2,No,Travel_Rarely,25,6,0,3,Yes,1,0.71,High Risk
+EMP-01432,51,Research & Development,Manufacturing Director,Male,Divorced,17121,1,9,12,7,19,2,4,2,3,No,Travel_Rarely,26,3,1,1,No,0,0.09,Low Risk
+EMP-01433,28,Research & Development,Manager,Female,Single,1331,5,33,16,6,39,1,1,2,1,No,Travel_Rarely,20,1,0,4,No,0,0.21,Low Risk
+EMP-01434,58,Sales,Research Director,Male,Married,18805,1,12,0,1,20,3,3,2,4,No,Travel_Rarely,26,2,2,2,No,0,0.06,Low Risk
+EMP-01435,20,Sales,Laboratory Technician,Female,Married,8512,5,28,7,4,38,5,4,2,3,No,Travel_Rarely,4,6,0,3,No,0,0.11,Low Risk
+EMP-01436,45,Sales,Sales Executive,Male,Divorced,5931,5,37,7,3,35,3,4,2,4,No,Non-Travel,12,7,1,1,No,0,0.14,Low Risk
+EMP-01437,46,Research & Development,Manufacturing Director,Female,Married,13742,3,8,10,4,21,1,3,2,4,No,Travel_Rarely,13,8,2,2,No,0,0.16,Low Risk
+EMP-01438,26,Research & Development,Manufacturing Director,Male,Married,14426,4,12,13,9,25,2,1,2,3,No,Travel_Frequently,2,5,0,2,No,0,0.11,Low Risk
+EMP-01439,20,Sales,Sales Executive,Male,Married,6113,4,36,9,8,6,1,1,4,2,No,Travel_Rarely,19,9,1,3,No,0,0.16,Low Risk
+EMP-01440,42,Research & Development,Human Resources,Male,Married,9419,1,13,14,14,6,4,2,1,4,Yes,Travel_Rarely,4,8,3,3,Yes,1,0.81,High Risk
+EMP-01441,51,Research & Development,Laboratory Technician,Male,Single,3881,4,36,6,3,7,1,1,2,1,No,Travel_Rarely,23,3,3,3,Yes,1,0.71,High Risk
+EMP-01442,29,Research & Development,Healthcare Representative,Male,Married,14145,1,8,6,14,25,1,2,1,1,No,Travel_Rarely,13,4,2,4,Yes,1,0.84,High Risk
+EMP-01443,59,Research & Development,Manager,Female,Married,14556,5,7,9,14,23,6,4,3,3,No,Travel_Rarely,19,0,2,1,No,0,0.06,Low Risk
+EMP-01444,26,Research & Development,Research Director,Male,Divorced,3575,3,38,3,11,23,4,4,1,1,No,Travel_Rarely,8,8,2,4,No,0,0.18,Low Risk
+EMP-01445,32,Research & Development,Manager,Female,Married,13714,3,39,17,7,39,6,4,3,3,No,Travel_Rarely,8,8,0,3,No,0,0.06,Low Risk
+EMP-01446,57,Research & Development,Laboratory Technician,Female,Married,7185,5,2,9,7,11,3,2,4,3,Yes,Travel_Frequently,16,8,2,3,Yes,1,0.83,High Risk
+EMP-01447,42,Research & Development,Manager,Female,Single,9656,2,39,18,1,7,4,3,1,4,No,Travel_Rarely,26,2,0,3,Yes,1,0.69,High Risk
+EMP-01448,22,Sales,Sales Executive,Male,Divorced,6741,2,32,13,13,8,0,3,3,3,No,Travel_Rarely,11,9,1,4,No,0,0.08,Low Risk
+EMP-01449,28,Sales,Manufacturing Director,Male,Divorced,17661,4,31,12,5,2,1,4,1,3,No,Travel_Rarely,18,9,0,2,No,0,0.07,Low Risk
+EMP-01450,51,Sales,Manager,Female,Single,1065,1,6,14,4,20,1,2,4,2,No,Travel_Frequently,4,9,0,3,No,0,0.14,Low Risk
+EMP-01451,41,Research & Development,Sales Representative,Female,Single,5262,3,18,15,1,30,6,2,1,4,No,Travel_Frequently,24,7,1,4,No,0,0.21,Low Risk
+EMP-01452,32,Sales,Laboratory Technician,Male,Married,6704,4,33,1,11,23,3,4,3,1,No,Travel_Frequently,1,2,3,3,No,0,0.11,Low Risk
+EMP-01453,55,Human Resources,Human Resources,Male,Single,16355,5,13,3,9,3,6,1,2,2,No,Travel_Rarely,1,5,0,4,Yes,1,0.7,High Risk
+EMP-01454,25,Research & Development,Sales Representative,Male,Single,9594,3,18,17,3,19,2,4,2,2,No,Travel_Rarely,14,4,0,1,Yes,1,0.7,High Risk
+EMP-01455,22,Research & Development,Sales Executive,Male,Single,13175,1,25,16,6,15,4,2,2,4,Yes,Travel_Frequently,4,7,1,1,Yes,1,0.8,High Risk
+EMP-01456,43,Sales,Research Scientist,Female,Single,13696,1,16,9,12,9,2,1,4,4,No,Travel_Rarely,11,2,2,4,No,0,0.11,Low Risk
+EMP-01457,35,Research & Development,Sales Executive,Male,Married,7255,2,27,8,0,25,0,3,2,2,No,Travel_Rarely,18,0,1,3,No,0,0.1,Low Risk
+EMP-01458,23,Research & Development,Human Resources,Male,Married,8441,4,18,14,14,28,4,1,4,4,No,Travel_Rarely,16,8,3,4,Yes,1,0.75,High Risk
+EMP-01459,54,Research & Development,Human Resources,Male,Married,15986,5,26,11,8,4,0,3,2,4,Yes,Travel_Rarely,17,9,2,1,Yes,1,0.78,High Risk
+EMP-01460,30,Sales,Sales Representative,Male,Married,14350,3,18,8,9,10,0,2,4,3,No,Travel_Rarely,24,8,3,4,No,0,0.09,Low Risk
+EMP-01461,45,Research & Development,Laboratory Technician,Female,Single,15440,1,32,13,11,28,0,4,4,4,No,Travel_Rarely,2,2,0,1,No,0,0.05,Low Risk
+EMP-01462,22,Sales,Healthcare Representative,Female,Married,8960,3,6,12,0,14,5,4,1,3,No,Travel_Rarely,4,1,3,1,No,0,0.1,Low Risk
+EMP-01463,30,Sales,Manufacturing Director,Male,Single,18821,5,28,5,14,5,4,4,2,2,No,Travel_Rarely,3,3,3,2,Yes,1,0.78,High Risk
+EMP-01464,34,Research & Development,Sales Representative,Female,Married,14665,3,4,18,11,14,4,4,1,2,No,Non-Travel,15,7,1,3,No,0,0.12,Low Risk
+EMP-01465,57,Research & Development,Human Resources,Male,Married,7629,4,29,3,4,19,5,4,3,1,No,Travel_Rarely,2,5,2,4,No,0,0.08,Low Risk
+EMP-01466,49,Research & Development,Research Scientist,Male,Single,14828,2,7,19,6,33,3,2,2,4,No,Travel_Rarely,24,9,0,3,No,0,0.16,Low Risk
+EMP-01467,46,Research & Development,Research Director,Male,Single,5541,3,11,16,7,1,5,2,2,2,No,Travel_Rarely,19,0,0,3,Yes,1,0.82,High Risk
+EMP-01468,20,Research & Development,Human Resources,Male,Single,8876,2,12,18,1,15,1,4,2,3,No,Travel_Rarely,9,7,0,1,No,0,0.17,Low Risk
+EMP-01469,57,Research & Development,Human Resources,Male,Married,14311,5,25,2,3,18,2,1,2,2,No,Travel_Rarely,10,4,2,1,No,0,0.18,Low Risk
+EMP-01470,51,Sales,Sales Representative,Male,Divorced,15588,2,17,13,1,33,2,4,1,4,Yes,Travel_Rarely,21,5,2,4,No,0,0.17,Low Risk
